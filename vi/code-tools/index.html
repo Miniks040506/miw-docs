@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tìm và sửa chữ trong mã của một trang · Hướng dẫn Miw</title><meta name="description" content="Gõ tên khối bằng gợi ý, sắp lại dòng, đổi hai chữ cùng lúc rồi mở Chia đôi để kiểm ảnh và ghi chú trước khi xem trang.">
+<link rel="alternate" hreflang="en" href="../../en/code-tools/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5r9km0">
+<script src="../../trang.js?my5r9km0" defer></script>
+</head>
+<body data-copy="Chép" data-copied="Đã chép" data-none="Không thấy bài nào khớp.">
+<a class="skip" href="#noi-dung">Tới nội dung</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Mục lục</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Hướng dẫn Miw</a>
+<div class="find"><input type="search" placeholder="Tìm trong hướng dẫn" aria-label="Tìm trong hướng dẫn" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="en" href="../../en/code-tools/">English</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Mục lục"><ol><li><p>Bắt đầu</p><ol><li><a href="../introduction/">Làm quen với Miw và chọn cách viết</a></li><li><a href="../install/">Chạy trang tin Nếp Nhà trên máy của bạn</a></li><li><a href="../tour/">Tìm các nút soạn bài và sắp xếp màn viết</a></li><li><a href="../first-post/">Viết và đăng bài đầu tiên</a></li></ol></li><li><p>Viết nội dung</p><ol><li><a href="../text/">Chia bài thành từng mục và định dạng chữ</a></li><li><a href="../lists-and-tables/">Viết danh sách và lập bảng</a></li><li><a href="../images/">Chèn ảnh, chọn khung cắt và ghép bộ ảnh</a></li><li><a href="../video/">Thêm video từ YouTube hoặc thư viện</a></li><li><a href="../links-and-buttons/">Gắn liên kết vào chữ và sửa nút dẫn sai</a></li></ol></li><li><p>Làm đẹp</p><ol><li><a href="../block-style/">Làm nổi một đoạn văn rồi chép kiểu sang đoạn khác</a></li><li><a href="../size-and-spacing/">Kéo mép khối để đổi chiều rộng, chiều cao và khoảng cách</a></li><li><a href="../site-style/">Đổi màu, phông chữ và góc ảnh cho cả website</a></li></ol></li><li><p>Chia bố cục</p><ol><li><a href="../page-anatomy/">Nhận ra phần nào của trang bạn cần dựng</a></li><li><a href="../columns/">Chia cột để đặt ảnh và chữ cạnh nhau</a></li><li><a href="../grid/">Xếp các thẻ bằng nhau và cho phép bấm cả thẻ</a></li><li><a href="../sections/">Làm ảnh bìa, dải màu và hàng số liệu</a></li><li><a href="../post-lists/">Tạo danh sách bài tự cập nhật theo chuyên mục hoặc thẻ</a></li><li><a href="../free-layout/">Kéo chữ chồng lên một góc ảnh</a></li><li><a href="../screen-sizes/">Đổi cỡ chữ và ẩn đường kẻ trên điện thoại</a></li><li><a href="../patterns/">Lưu một dải màu để dùng lại trên nhiều trang</a></li></ol></li><li><p>Dựng cả website</p><ol><li><a href="../choose-a-layout/">Chọn bố cục cho trang Dịch vụ từ 12 hình mẫu</a></li><li><a href="../nested-layouts/">Đặt danh sách và hai thẻ vào cùng một hàng</a></li><li><a href="../page-templates/">Chọn khung cho trang Dịch vụ</a></li><li><a href="../menus/">Thêm Dịch vụ vào menu và đặt một mục con</a></li><li><a href="../header-and-footer/">Giữ menu trên cùng khi cuộn và chia chân trang thành cột</a></li><li><a href="../sidebar/">Giữ cột chuyên mục bên cạnh bài khi cuộn</a></li><li><a href="../page-with-side-menu/">Làm menu dọc dẫn tới từng mục trong trang</a></li></ol></li><li><p>Thực hành</p><ol><li><a href="../rebuild-a-post/">Dựng lại bài Một mùa hè dưới mái hiên theo ảnh</a></li><li><a href="../build-a-home-page/">Dựng trang chủ Nhà có vườn, vườn có người theo ảnh</a></li></ol></li><li><p>Viết bằng mã</p><ol><li><a href="../code-basics/">Viết bài đầu tiên bằng mã và tự sửa ba lỗi</a></li><li><a href="../code-tools/" aria-current="page">Tìm và sửa chữ trong mã của một trang</a></li><li><a href="../code-layout/">Dựng trang Dịch vụ bằng mã, từ một khung đến ba thẻ</a></li><li><a href="../code-recipes/">Làm sổ tay hiên nhà với 12 công thức chép được ngay</a></li></ol></li><li><p>Lệnh và máy chủ</p><ol><li><a href="../command-line/">Chạy và kiểm tra Miw bằng dòng lệnh</a></li></ol></li><li><p>Tra cứu</p><ol><li><a href="../all-blocks/">Tất cả khối</a></li><li><a href="../all-styles/">Tất cả thuộc tính kiểu</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Tìm và sửa chữ trong mã của một trang</h1><p class="lead">Gõ tên khối bằng gợi ý, sắp lại dòng, đổi hai chữ cùng lúc rồi mở Chia đôi để kiểm ảnh và ghi chú trước khi xem trang.</p>
+<p>Bạn sẽ làm trang <strong>Hai ghế ngoài hiên</strong>. Giữa chừng, bạn đổi ghế thành đôn ở cả tên trang lẫn câu bên dưới. Cuối bài, trang có thêm ảnh và một lời nhắc đo cửa chỉ thấy trong mã.</p>
+<p>Ở mỗi bước, mở <strong>Bằng giao diện</strong> để tìm nút và <strong>Bằng mã</strong> để đối chiếu toàn bộ trang. Các dòng tô màu là phần cần chú ý. Hãy thử gõ ở bước gợi ý thay vì dán sẵn đoạn văn.</p>
+<h2 id="chua-mot-dong-de-go">Chừa một dòng để gõ <a class="anchor" href="#chua-mot-dong-de-go" aria-label="#">#</a></h2><p>Ở <strong>Tổng quan</strong> trong quản trị Nếp Nhà, bấm <strong>Trang mới</strong>. Nhập <strong>Hai ghế ngoài hiên</strong> vào <strong>Tên trang</strong>. Chọn <strong>Trang trống</strong> ở <strong>Bắt đầu từ</strong> và <strong>Trang trắng</strong> ở <strong>Mẫu trang</strong>. Bấm <strong>Tạo bản nháp</strong>.</p>
+<section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Bấm <strong>Mã nguồn</strong> (1). Trong khung mã, nhấn <strong>Ctrl+A</strong> rồi dán cả ví dụ ở tab <strong>Bằng mã</strong> bằng <strong>Ctrl+V</strong>. Bấm dòng trống số 3 (2), ngay trước <code>&lt;/Page&gt;</code>.</p>
+<p><a class="shot" href="../../hinh/vi/code-tools-start.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-tools-start.webp" alt="Mã nguồn (1) và dòng trống bên trong trang (2)" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><div class="code"><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;
+<mark>&lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Hai ghế ngoài hiên&lt;/<b>Heading</b>&gt;</mark>
+
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>Page</code> bao cả trang. <code>schemaVersion=&quot;1&quot;</code> chọn phiên bản cách ghi, <code>locale=&quot;vi&quot;</code> đặt tiếng Việt. <code>id</code> đặt mã để nhận ra từng khối. <code>Heading</code> có <code>level=&quot;1&quot;</code> là tên trang. Để trống một dòng cho đoạn văn sắp thêm.</p>
+</section><h2 id="dung-goi-y-de-viet-doan-van">Dùng gợi ý để viết đoạn văn <a class="anchor" href="#dung-goi-y-de-viet-doan-van" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Gõ <code>&lt;Par</code> rồi dừng tay. Khi <strong>Paragraph</strong> sáng lên, nhấn <strong>Enter</strong> để nhận gợi ý. Nếu thấy <strong>Thẻ chưa viết xong</strong>, cứ hoàn tất dòng này. Gõ tiếp <code> id=&quot;seat&quot;&gt;Kê ghế cạnh cửa.&lt;/Paragraph&gt;</code>. Có một dấu cách trước <code>id</code>. Bạn tự gõ cả thẻ đóng.</p>
+<p><a class="shot" href="../../hinh/vi/code-tools-suggest.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-tools-suggest.webp" alt="Gợi ý Paragraph ở ngay dưới chỗ gõ" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><div class="code"><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;
+&lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Hai ghế ngoài hiên&lt;/<b>Heading</b>&gt;
+<mark>&lt;<b>Paragraph</b> <u>id</u>=<s>&quot;seat&quot;</s>&gt;Kê ghế cạnh cửa.&lt;/<b>Paragraph</b>&gt;</mark>
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>Paragraph</code> chứa câu văn. Mã <code>seat</code> khác <code>title</code> và <code>porch</code> để mỗi khối có tên riêng. Gợi ý đổi theo vị trí con trỏ. Trong thẻ mở, thử tìm tên thuộc tính. Với <code>asset</code>, danh sách giá trị lấy từ thư viện ảnh của website.</p>
+</section><h2 id="sap-lai-dong-roi-tim-khoi-ben-trai">Sắp lại dòng rồi tìm khối bên trái <a class="anchor" href="#sap-lai-dong-roi-tim-khoi-ben-trai" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Bấm <strong>Định dạng</strong> ở góc trên phải của khung mã. Hai dòng bên trong trang cùng lùi vào. Nút này chỉnh cả trang.</p>
+<p><a class="shot" href="../../hinh/vi/code-tools-format.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-tools-format.webp" alt="Định dạng nằm cạnh kính lúp" loading="lazy" width="907" height="567"></a></p>
+<p>Trong <strong>Cấu trúc bài viết</strong>, bấm dòng <strong>Đoạn văn</strong> có chữ “Kê ghế” (1). Nhìn dòng mã được chọn (2). Thanh dưới cùng (3) cho biết mã có đúng cấu trúc không và con trỏ đang ở dòng, cột nào.</p>
+<p><a class="shot" href="../../hinh/vi/code-tools-tree.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-tools-tree.webp" alt="Đoạn văn trong cây (1), dòng tương ứng (2) và vị trí con trỏ (3)" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><div class="code"><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;
+<mark>  &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Hai ghế ngoài hiên&lt;/<b>Heading</b>&gt;</mark>
+<mark>  &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;seat&quot;</s>&gt;Kê ghế cạnh cửa.&lt;/<b>Paragraph</b>&gt;</mark>
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Dòng 2 và 3 thụt vào hai dấu cách vì cả hai cùng nằm trong <code>Page</code>. Thứ tự đọc vẫn là tên trang rồi tới câu văn. Nếu trang dài, bấm mũi tên cạnh khối chứa để gập hoặc mở các dòng bên trong.</p>
+</section><h2 id="thay-mot-tu-o-hai-cho">Thay một từ ở hai chỗ <a class="anchor" href="#thay-mot-tu-o-hai-cho" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Bấm kính lúp <strong>Tìm trong mã</strong>. Bạn cũng có thể bấm trong mã rồi nhấn <strong>Ctrl+F</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/code-tools-find.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-tools-find.webp" alt="Kính lúp trên khung mã" loading="lazy" width="907" height="567"></a></p>
+<p>Nhập <code>ghế</code> vào <strong>Tìm</strong>. Bấm <strong>tiếp</strong> để kiểm một kết quả.</p>
+<p><a class="shot" href="../../hinh/vi/code-tools-next.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-tools-next.webp" alt="Nút tiếp bên cạnh chữ cần tìm" loading="lazy" width="907" height="567"></a></p>
+<p>Nhập <code>đôn</code> vào <strong>Thay bằng</strong>. Nhìn lại cả hai chỗ sáng màu rồi bấm <strong>thay tất cả</strong>. Bấm dấu × để đóng.</p>
+<p><a class="shot" href="../../hinh/vi/code-tools-replace.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-tools-replace.webp" alt="Nút thay tất cả cạnh chữ thay thế" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><div class="code"><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;
+<mark>  &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Hai đôn ngoài hiên&lt;/<b>Heading</b>&gt;</mark>
+<mark>  &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;seat&quot;</s>&gt;Kê đôn cạnh cửa.&lt;/<b>Paragraph</b>&gt;</mark>
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Chỉ hai chữ <code>ghế</code> đổi. Mã <code>seat</code> vẫn nhận ra cùng đoạn văn. Tìm kiếm quét cả thẻ, thuộc tính và ghi chú. Nếu chỉ định đổi một câu, đọc kỹ chỗ đang chọn rồi bấm <strong>thay</strong>.</p>
+</section><table>
+<thead>
+<tr>
+<th>Điều khiển</th>
+<th>Khi vừa mở lần đầu</th>
+<th>Cách dùng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tìm</strong>, <strong>Thay bằng</strong></td>
+<td>Chưa nhập chữ nếu không chọn gì</td>
+<td>Gõ chữ cũ ở trên, chữ mới ở dưới. Để trống ô dưới sẽ xóa phần được thay.</td>
+</tr>
+<tr>
+<td><strong>tiếp</strong>, <strong>trước</strong></td>
+<td>Chưa sửa mã</td>
+<td>Đi qua các kết quả theo hai chiều.</td>
+</tr>
+<tr>
+<td><strong>chọn hết</strong></td>
+<td>Chưa chọn hàng loạt</td>
+<td>Chọn mọi kết quả cùng lúc. Gõ tiếp có thể sửa nhiều chỗ.</td>
+</tr>
+<tr>
+<td><strong>phân biệt hoa thường</strong></td>
+<td>Tắt</td>
+<td>Bật để <code>Ghế</code> và <code>ghế</code> là hai cách viết khác nhau.</td>
+</tr>
+<tr>
+<td><strong>biểu thức</strong></td>
+<td>Tắt</td>
+<td>Bật khi muốn tìm theo mẫu ký tự. Để tắt khi tìm chữ thường ngày.</td>
+</tr>
+<tr>
+<td><strong>cả từ</strong></td>
+<td>Tắt</td>
+<td>Bật để tìm <code>seat</code> mà bỏ qua <code>seating</code>.</td>
+</tr>
+<tr>
+<td><strong>thay</strong>, <strong>thay tất cả</strong></td>
+<td>Chờ bấm</td>
+<td>Thay lần lượt hoặc đổi mọi chỗ khớp trong mã trang hiện tại.</td>
+</tr>
+</tbody>
+</table>
+<p>Các lựa chọn tìm kiếm chỉ phục vụ lúc sửa. Chúng không thêm thuộc tính vào trang.</p>
+<h2 id="xem-hai-phia-khi-ma-dang-sai">Xem hai phía khi mã đang sai <a class="anchor" href="#xem-hai-phia-khi-ma-dang-sai" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Bấm <strong>Chia đôi</strong> (1). Đối chiếu đoạn văn trong mã bên phải (2) với câu bên trái (3). Bạn sẽ thấy chữ “đôn” ở cả hai phía.</p>
+<p><a class="shot" href="../../hinh/vi/code-tools-split.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-tools-split.webp" alt="Chia đôi (1), mã đoạn văn (2) và câu trên giấy (3)" loading="lazy" width="907" height="567"></a></p>
+<p>Thay cả mã bên phải bằng ví dụ thiếu tệp ở tab <strong>Bằng mã</strong>. Khi thấy <strong>Dòng 5 · &lt;Image&gt; thiếu asset</strong>, bấm <strong>Đến dòng 5</strong> (1). Nhìn thẻ ảnh (2). Bên trái vẫn là bản hợp lệ gần nhất. Bạn tạm thời không sửa được chữ trên giấy.</p>
+<p><a class="shot" href="../../hinh/vi/code-tools-error.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-tools-error.webp" alt="Đến dòng 5 (1) và thẻ Image bị thiếu thuộc tính (2)" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><div class="code wrong"><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;
+  &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Hai đôn ngoài hiên&lt;/<b>Heading</b>&gt;
+  &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;seat&quot;</s>&gt;Kê đôn cạnh cửa.&lt;/<b>Paragraph</b>&gt;
+  <i>&lt;!-- Đo lại bề rộng cửa. --&gt;</i>
+<mark>  &lt;<b>Image</b> <u>id</u>=<s>&quot;photo&quot;</s> <u>alt</u>=<s>&quot;Nhà mái ngói&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;</mark>
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>&lt;!--</code> mở ghi chú, <code>--&gt;</code> kết thúc ghi chú. Lời nhắc trên dòng 4 nằm trong mã. Dòng 5 mới là chỗ sai. <code>id=&quot;photo&quot;</code> chỉ đặt tên khối. <code>alt</code> tả cảnh và <code>ratio=&quot;2-1&quot;</code> chọn khung rộng gấp đôi chiều cao. Chưa có gì cho biết phải lấy tệp nào.</p>
+</section><h2 id="sua-anh-va-kiem-trang-hoan-chinh">Sửa ảnh và kiểm trang hoàn chỉnh <a class="anchor" href="#sua-anh-va-kiem-trang-hoan-chinh" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Dán cả bản đúng ở <strong>Bằng mã</strong> vào khung bên phải. Ảnh hiện trên giấy. Dòng ghi chú (1) vẫn ở bên phải. Bấm <strong>Xem trước</strong> (2) rồi chọn <strong>Máy tính bảng</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/code-tools-note.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-tools-note.webp" alt="Lời nhắc trong mã (1) và Xem trước (2)" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><div class="code"><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;
+  &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Hai đôn ngoài hiên&lt;/<b>Heading</b>&gt;
+  &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;seat&quot;</s>&gt;Kê đôn cạnh cửa.&lt;/<b>Paragraph</b>&gt;
+<mark>  <i>&lt;!-- Đo lại bề rộng cửa. --&gt;</i></mark>
+<mark>  &lt;<b>Image</b> <u>id</u>=<s>&quot;photo&quot;</s> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;Nhà mái ngói&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;</mark>
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>asset=&quot;mai-hien&quot;</code> lấy đúng ảnh trong thư viện Nếp Nhà. Tên này không có đuôi tệp. Người đọc không thấy lời nhắc nhưng người mở mã có thể đọc được. Chỉ ghi việc biên tập ở đây.</p>
+</section><p>Tên trang và câu văn đều đã đổi. Sau câu văn là ảnh, không có dòng nhắc đo cửa.</p>
+<p><a class="shot" href="../../hinh/vi/code-tools-result.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-tools-result.webp" alt="Tên trang và câu đã sửa nằm ngay trước ảnh trên máy tính bảng" loading="lazy" width="907" height="567"></a></p>
+<h2 id="khi-khong-nhu-y">Khi không như ý <a class="anchor" href="#khi-khong-nhu-y" aria-label="#">#</a></h2><ul>
+<li><strong>Báo Thẻ chưa viết xong khi vừa gõ vài chữ.</strong> Viết nốt dấu <code>&gt;</code>, nội dung và thẻ đóng. Đợi dòng <strong>Đúng cấu trúc</strong>.</li>
+<li><strong>Mất cây bên trái.</strong> Về <strong>Mã nguồn</strong> trên màn hình rộng. Nhấn <strong>Alt+1</strong> nếu đã thu bảng. Khi cửa sổ hẹp, hãy mở rộng để thấy cả <strong>Chia đôi</strong>.</li>
+<li><strong>Đổi cả chỗ không muốn sửa.</strong> Bấm trong mã rồi nhấn <strong>Ctrl+Z</strong>. Tìm lại và dùng <strong>thay</strong> từng lần.</li>
+<li><strong>Định dạng không sửa lỗi.</strong> Nút chỉ sắp lại mã. Bấm nút đến dòng báo lỗi, sửa thẻ rồi thử lại.</li>
+</ul>
+<aside class="box try"><p class="box-name">Tự làm</p><p>Bấm <strong>Về màn viết</strong>. Đổi riêng lời nhắc thành <code>&lt;!-- Kiểm tra ảnh. --&gt;</code>. Bạn làm đúng khi dòng 4 lưu lời nhắc mới, còn bên giấy vẫn chỉ có tên trang, câu văn và ảnh.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../code-basics/"><small>Bài trước</small>Viết bài đầu tiên bằng mã và tự sửa ba lỗi</a><a rel="next" href="../code-layout/"><small>Bài tiếp</small>Dựng trang Dịch vụ bằng mã, từ một khung đến ba thẻ</a></nav></main>
+<aside class="inside"><p>Trong bài này</p><ul><li class="h2"><a href="#chua-mot-dong-de-go">Chừa một dòng để gõ</a></li><li class="h2"><a href="#dung-goi-y-de-viet-doan-van">Dùng gợi ý để viết đoạn văn</a></li><li class="h2"><a href="#sap-lai-dong-roi-tim-khoi-ben-trai">Sắp lại dòng rồi tìm khối bên trái</a></li><li class="h2"><a href="#thay-mot-tu-o-hai-cho">Thay một từ ở hai chỗ</a></li><li class="h2"><a href="#xem-hai-phia-khi-ma-dang-sai">Xem hai phía khi mã đang sai</a></li><li class="h2"><a href="#sua-anh-va-kiem-trang-hoan-chinh">Sửa ảnh và kiểm trang hoàn chỉnh</a></li><li class="h2"><a href="#khi-khong-nhu-y">Khi không như ý</a></li></ul></aside>
+</div>
+</body>
+</html>

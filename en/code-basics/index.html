@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Write your first post in source and fix three mistakes · Miw Guide</title><meta name="description" content="Start Noon under the palms with five lines of XML. Read tags, name blocks, add bold text and a photo, and use Miw’s messages to find the line to fix.">
+<link rel="alternate" hreflang="vi" href="../../vi/code-basics/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5r9km0">
+<script src="../../trang.js?my5r9km0" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/code-basics/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colours, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a coloured band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a coloured band to reuse across pages</a></li></ol></li><li><p>Building a whole site</p><ol><li><a href="../choose-a-layout/">Choose a service page layout from 12 examples</a></li><li><a href="../nested-layouts/">Put a list and two cards in one row</a></li><li><a href="../page-templates/">Choose a template for a services page</a></li><li><a href="../menus/">Add Services to the menu and nest a link under it</a></li><li><a href="../header-and-footer/">Keep the menu in view and arrange the footer in columns</a></li><li><a href="../sidebar/">Keep categories in view as readers scroll</a></li><li><a href="../page-with-side-menu/">Build a side menu that jumps to sections</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li></ol></li><li><p>Working in code</p><ol><li><a href="../code-basics/" aria-current="page">Write your first post in source and fix three mistakes</a></li><li><a href="../code-tools/">Find and edit text in a page’s source</a></li><li><a href="../code-layout/">Build a service page in source, from one section to three cards</a></li><li><a href="../code-recipes/">Build a porch notebook with 12 ready-to-use recipes</a></li></ol></li><li><p>Commands and servers</p><ol><li><a href="../command-line/">Start and check Miw from the command line</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Write your first post in source and fix three mistakes</h1><p class="lead">Start Noon under the palms with five lines of XML. Read tags, name blocks, add bold text and a photo, and use Miw’s messages to find the line to fix.</p>
+<p>You can <a href="../first-post/">write a post in Design</a>. This time you’ll write the entire post in <strong>Source</strong>. You’ll finish with a draft in Gardens, with a title, an introduction, a sentence that starts in bold and a photo of the palms.</p>
+<p>XML uses markers called <strong>tags</strong> to describe content. For example, <code>&lt;Paragraph&gt;</code> starts a paragraph and <code>&lt;/Paragraph&gt;</code> ends it. Readers see the words in between. Try the mistakes in this draft, or go straight to the complete post at the end.</p>
+<h2 id="open-the-source-of-a-new-post">Open the source of a new post <a class="anchor" href="#open-the-source-of-a-new-post" aria-label="#">#</a></h2><p>In the admin menu, choose <strong>Dashboard</strong>. Click <strong>New post</strong> at the top right.</p>
+<p><a class="shot" href="../../hinh/en/code-basics-new.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-basics-new.webp" alt="New post at the top of the Dashboard" loading="lazy" width="907" height="567"></a></p>
+<p>Click <strong>Source</strong> (1). Find the line that starts with <code>&lt;Heading</code> (2). Miw has left room here for the title. The numbers on the left count the lines. Leave them out when you type.</p>
+<p><a class="shot" href="../../hinh/en/code-basics-source.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-basics-source.webp" alt="Source (1) and the line for your title (2)" loading="lazy" width="907" height="567"></a></p>
+<p>Click inside that line. Press <strong>Ctrl+A</strong>, then <strong>Ctrl+V</strong> to paste. Each example replaces <strong>all</strong> the source in this practice draft. Highlighted lines show what changed. Pasting after <code>&lt;/Page&gt;</code> would give you two pages in one file.</p>
+<h2 id="read-five-lines-from-the-outside-in">Read five lines from the outside in <a class="anchor" href="#read-five-lines-from-the-outside-in" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Paste the first example from <strong>In code</strong>. Look at the bottom right. <strong>Valid structure</strong> means Miw can read the blocks. Wait for <strong>Saved at</strong> in the top bar. The outline on the left says <strong>Heading 2</strong>. That’s valid, but we want level 1 for the title. We’ll change it next.</p>
+<p><a class="shot" href="../../hinh/en/code-basics-ok.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-basics-ok.webp" alt="Valid structure beside the line and column numbers at the bottom" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>First draft</p><pre><code><mark>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;</mark>
+<mark>  &lt;<b>Article</b> <u>id</u>=<s>&quot;story&quot;</s> <u>category</u>=<s>&quot;san-vuon&quot;</s>&gt;</mark>
+<mark>    &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;2&quot;</s>&gt;Noon under the palms&lt;/<b>Heading</b>&gt;</mark>
+<mark>  &lt;/<b>Article</b>&gt;</mark>
+<mark>&lt;/<b>Page</b>&gt;</mark></code></pre></div><ol>
+<li><code>Page</code> wraps everything. <code>id=&quot;porch&quot;</code> gives it a name. <code>schemaVersion=&quot;1&quot;</code> tells Miw how to read the file. <code>locale=&quot;en&quot;</code> sets the language of the content to English.</li>
+<li><code>Article</code> sits inside <code>Page</code> and holds the post. <code>category=&quot;san-vuon&quot;</code> selects Gardens by its code on the sample site.</li>
+<li><code>Heading</code> holds the title. <code>level=&quot;2&quot;</code> is an <strong>attribute</strong>, a setting inside the opening tag. Write its name, an equals sign and the value in straight quotes. The words after <code>&gt;</code> appear on the page. <code>&lt;/Heading&gt;</code> ends the title on the same line.</li>
+<li><code>&lt;/Article&gt;</code> ends the post. Close the innermost open tag first.</li>
+<li><code>&lt;/Page&gt;</code> ends the file. Spaces at the start of a line help you see which block sits inside which.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>If omitted</th>
+<th>What to choose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Block ID <code>id</code></td>
+<td>Required on <code>Page</code>. Miw can assign IDs to the blocks inside it</td>
+<td>Pick a memorable ID for a <a href="../page-with-side-menu/">link to a section</a></td>
+</tr>
+<tr>
+<td>Version <code>schemaVersion</code></td>
+<td>Required</td>
+<td>Keep <code>1</code> for this version of Miw</td>
+</tr>
+<tr>
+<td>Language <code>locale</code></td>
+<td>Required</td>
+<td>Choose <code>en</code> or <code>vi</code>. Changing the language leaves the words you wrote as they are</td>
+</tr>
+<tr>
+<td>Category <code>category</code></td>
+<td>The source specifies no category</td>
+<td>Use a code from your site to display its category name</td>
+</tr>
+<tr>
+<td>Heading level <code>level</code></td>
+<td><code>2</code></td>
+<td>Use <code>1</code> for the title and <code>2</code> through <code>4</code> for successively smaller sections</td>
+</tr>
+</tbody>
+</table>
+</section><h2 id="change-the-heading-level-and-fix-the-quotes">Change the heading level and fix the quotes <a class="anchor" href="#change-the-heading-level-and-fix-the-quotes" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Try the example with missing quotes under <strong>In code</strong>. Pause for a moment. Below the source, Miw says <strong>Line 3 · Value needs quotes</strong> and <code>Put the value between &quot; and &quot;.</code></p>
+<p>Click <strong>Go to line 3</strong> (1). Find the <code>1</code> after the equals sign (2). Put a straight <code>&quot;</code> on either side of the number or paste the correction. The message disappears.</p>
+<p><a class="shot" href="../../hinh/en/code-basics-quotes.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-basics-quotes.webp" alt="Go to line 3 (1) points to the unquoted heading level (2)" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>Change <code>2</code> to <code>1</code> and leave out both quotes for a moment.</p>
+<div class="code wrong"><p>Missing quotes</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Article</b> <u>id</u>=<s>&quot;story&quot;</s> <u>category</u>=<s>&quot;san-vuon&quot;</s>&gt;
+<mark>    &lt;Heading id=&quot;title&quot; level=1&gt;Noon under the palms&lt;/<b>Heading</b>&gt;</mark>
+  &lt;/<b>Article</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Even a number needs quotes. Change only the part after <code>level=</code>. Keep the title and closing tag.</p>
+<div class="code"><p>Set the heading level</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Article</b> <u>id</u>=<s>&quot;story&quot;</s> <u>category</u>=<s>&quot;san-vuon&quot;</s>&gt;
+<mark>    &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Noon under the palms&lt;/<b>Heading</b>&gt;</mark>
+  &lt;/<b>Article</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div></section><h2 id="nest-bold-words-in-a-paragraph-and-fix-the-closing-tag">Nest bold words in a paragraph and fix the closing tag <a class="anchor" href="#nest-bold-words-in-a-paragraph-and-fix-the-closing-tag" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Paste the broken example. Miw says <strong>Line 5 · Mismatched closing tag</strong>. Click <strong>Go to line 5</strong> (1). Compare the tags at either end of the line (2). Follow the hint, <code>Replace &lt;/Intro&gt; with &lt;/Paragraph&gt;.</code> Leave line 4 alone.</p>
+<p><a class="shot" href="../../hinh/en/code-basics-close.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-basics-close.webp" alt="Go to line 5 (1) and the paragraph ending with the wrong tag (2)" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code wrong"><p>Wrong closing tag</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Article</b> <u>id</u>=<s>&quot;story&quot;</s> <u>category</u>=<s>&quot;san-vuon&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Noon under the palms&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Intro</b> <u>id</u>=<s>&quot;lead&quot;</s>&gt;The shade has just reached the steps.&lt;/<b>Intro</b>&gt;</mark>
+<mark>    &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;shade&quot;</s>&gt;&lt;<b>Strong</b>&gt;Two chairs&lt;/<b>Strong</b>&gt; sit side by side under the palms.&lt;/<b>Intro</b>&gt;</mark>
+  &lt;/<b>Article</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><ul>
+<li>Line 4 opens and closes <code>Intro</code>. This is the sentence below the title. It ends on this line.</li>
+<li>Line 5 opens <code>Paragraph</code>, then opens <code>Strong</code> inside it. Close <code>&lt;/Strong&gt;</code> after “Two chairs” so the rest stays in regular type. At the end of the sentence only <code>Paragraph</code> is still open inside the post.</li>
+<li>Lines 6 and 7 still close the post and the page. Leave them in place when fixing line 5.</li>
+</ul>
+<div class="code"><p>The complete paragraph</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Article</b> <u>id</u>=<s>&quot;story&quot;</s> <u>category</u>=<s>&quot;san-vuon&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Noon under the palms&lt;/<b>Heading</b>&gt;
+    &lt;<b>Intro</b> <u>id</u>=<s>&quot;lead&quot;</s>&gt;The shade has just reached the steps.&lt;/<b>Intro</b>&gt;
+<mark>    &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;shade&quot;</s>&gt;&lt;<b>Strong</b>&gt;Two chairs&lt;/<b>Strong</b>&gt; sit side by side under the palms.&lt;/<b>Paragraph</b>&gt;</mark>
+  &lt;/<b>Article</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div></section><h2 id="add-a-photo-and-find-two-blocks-with-the-same-id">Add a photo and find two blocks with the same ID <a class="anchor" href="#add-a-photo-and-find-two-blocks-with-the-same-id" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Paste the example with a photo. Miw says <strong>Line 6 · ID shade is already used</strong>. Click <strong>Go to line 6</strong> (1). Compare the image <code>id</code> (2) with the paragraph on line 5. The hint reads <strong>Line 5 has the same ID. Change or remove this one.</strong> Give the image the ID <code>photo</code> as shown in the complete post below.</p>
+<p><a class="shot" href="../../hinh/en/code-basics-id.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-basics-id.webp" alt="Go to line 6 (1) and the image ID shade (2) repeated from the paragraph" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code wrong"><p>Duplicate ID</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Article</b> <u>id</u>=<s>&quot;story&quot;</s> <u>category</u>=<s>&quot;san-vuon&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Noon under the palms&lt;/<b>Heading</b>&gt;
+    &lt;<b>Intro</b> <u>id</u>=<s>&quot;lead&quot;</s>&gt;The shade has just reached the steps.&lt;/<b>Intro</b>&gt;
+    &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;shade&quot;</s>&gt;&lt;<b>Strong</b>&gt;Two chairs&lt;/<b>Strong</b>&gt; sit side by side under the palms.&lt;/<b>Paragraph</b>&gt;
+<mark>    &lt;<b>Image</b> <u>id</u>=<s>&quot;shade&quot;</s> <u>asset</u>=<s>&quot;tan-co&quot;</s> <u>alt</u>=<s>&quot;Palm leaves against a blue sky&quot;</s> <u>ratio</u>=<s>&quot;5-2&quot;</s> /&gt;</mark>
+  &lt;/<b>Article</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Line 6 has no words inside the image, so <code>/&gt;</code> ends the tag on the spot. This is a self-closing tag. <code>id</code> names this particular use of the photo. <code>asset</code> picks the file. Two blocks can use the same file with different IDs.</p>
+<table>
+<thead>
+<tr>
+<th>Image field</th>
+<th>Attribute and default</th>
+<th>How line 6 uses it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>File</td>
+<td><code>asset</code> needs an image code</td>
+<td><code>tan-co</code> points to the sample photo. Leave off the file extension</td>
+</tr>
+<tr>
+<td>Alt text</td>
+<td>Omitting <code>alt</code> leaves the photo without a description</td>
+<td>Describe what matters for a reader who cannot see the photo</td>
+</tr>
+<tr>
+<td>Aspect ratio</td>
+<td><code>ratio</code> defaults to <code>original</code>, the file’s own proportions</td>
+<td><code>5-2</code> makes a wide frame five units across and two high. <a href="../images/">Adjust the frame</a> if a detail disappears</td>
+</tr>
+</tbody>
+</table>
+<p>Use each <code>id</code> once per file. Use 1 to 64 characters. Start with A–Z or a–z. After that you can also use digits, <code>-</code> and <code>_</code>.</p>
+</section><h2 id="copy-the-complete-post-and-check-the-result">Copy the complete post and check the result <a class="anchor" href="#copy-the-complete-post-and-check-the-result" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Paste the last example from <strong>In code</strong>. Wait for <strong>Saved at</strong> and click <strong>Design</strong>.</p>
+<p><a class="shot" href="../../hinh/en/code-basics-fixed.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-basics-fixed.webp" alt="Design above the corrected source" loading="lazy" width="907" height="567"></a></p>
+<p>Look for Gardens, a large title, the introduction, two bold words and the photo below them. This is still a draft. When you’re ready, check and publish the post.</p>
+<p><a class="shot" href="../../hinh/en/code-basics-result.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-basics-result.webp" alt="Noon under the palms with Two chairs in bold and the photo at the bottom" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>The complete post</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Article</b> <u>id</u>=<s>&quot;story&quot;</s> <u>category</u>=<s>&quot;san-vuon&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Noon under the palms&lt;/<b>Heading</b>&gt;
+    &lt;<b>Intro</b> <u>id</u>=<s>&quot;lead&quot;</s>&gt;The shade has just reached the steps.&lt;/<b>Intro</b>&gt;
+    &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;shade&quot;</s>&gt;&lt;<b>Strong</b>&gt;Two chairs&lt;/<b>Strong</b>&gt; sit side by side under the palms.&lt;/<b>Paragraph</b>&gt;
+<mark>    &lt;<b>Image</b> <u>id</u>=<s>&quot;photo&quot;</s> <u>asset</u>=<s>&quot;tan-co&quot;</s> <u>alt</u>=<s>&quot;Palm leaves against a blue sky&quot;</s> <u>ratio</u>=<s>&quot;5-2&quot;</s> /&gt;</mark>
+  &lt;/<b>Article</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Only the <code>id</code> changes on line 6. Lines 7 and 8 close the two remaining tags. To put the photo above the paragraph, move all of line 6 before line 5, keeping it inside <code>Article</code>.</p>
+</section><h2 id="if-something-looks-wrong">If something looks wrong <a class="anchor" href="#if-something-looks-wrong" aria-label="#">#</a></h2><ul>
+<li><strong>You need a literal &amp; or &lt;.</strong> Type <code>&amp;amp;</code> to display <code>&amp;</code> and <code>&amp;lt;</code> to display <code>&lt;</code>. Otherwise Miw may read the character as the start of a character code or tag.</li>
+<li><strong>Pasting HTML or CSS doesn’t change the page.</strong> Miw reads <a href="../all-blocks/">defined blocks</a> and their <a href="../all-styles/">style attributes</a>. It can keep an unfamiliar tag until a package supports it. Use <code>Strong</code> for bold words and <code>textColor</code> on blocks that support text colour.</li>
+<li><strong>Design still shows the previous version.</strong> Miw keeps the last readable version on screen while the source has errors. Fix the first message in <strong>Source</strong> and read the next one. <strong>Restore saved version</strong> replaces what you’re editing. Copy any changes you want to keep before using it.</li>
+</ul>
+<aside class="box try"><p class="box-name">Try it</p><p>Return to <strong>Source</strong>. Replace “Two chairs” with “Three chairs” inside <code>Strong</code>. Open <strong>Design</strong>. Only “Three chairs” should be bold. The rest of the sentence should be in regular type and the photo should still be there.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../build-a-home-page/"><small>Previous</small>Build a home page for gardens and gardeners</a><a rel="next" href="../code-tools/"><small>Next</small>Find and edit text in a page’s source</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#open-the-source-of-a-new-post">Open the source of a new post</a></li><li class="h2"><a href="#read-five-lines-from-the-outside-in">Read five lines from the outside in</a></li><li class="h2"><a href="#change-the-heading-level-and-fix-the-quotes">Change the heading level and fix the quotes</a></li><li class="h2"><a href="#nest-bold-words-in-a-paragraph-and-fix-the-closing-tag">Nest bold words in a paragraph and fix the closing tag</a></li><li class="h2"><a href="#add-a-photo-and-find-two-blocks-with-the-same-id">Add a photo and find two blocks with the same ID</a></li><li class="h2"><a href="#copy-the-complete-post-and-check-the-result">Copy the complete post and check the result</a></li><li class="h2"><a href="#if-something-looks-wrong">If something looks wrong</a></li></ul></aside>
+</div>
+</body>
+</html>

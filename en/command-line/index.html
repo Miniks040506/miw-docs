@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start and check Miw from the command line · Miw Guide</title><meta name="description" content="Open Nếp Nhà, diagnose settings, set up an owner, transfer posts, back up the site and prepare a staging copy.">
+<link rel="alternate" hreflang="vi" href="../../vi/command-line/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5r9km0">
+<script src="../../trang.js?my5r9km0" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/command-line/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colours, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a coloured band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a coloured band to reuse across pages</a></li></ol></li><li><p>Building a whole site</p><ol><li><a href="../choose-a-layout/">Choose a service page layout from 12 examples</a></li><li><a href="../nested-layouts/">Put a list and two cards in one row</a></li><li><a href="../page-templates/">Choose a template for a services page</a></li><li><a href="../menus/">Add Services to the menu and nest a link under it</a></li><li><a href="../header-and-footer/">Keep the menu in view and arrange the footer in columns</a></li><li><a href="../sidebar/">Keep categories in view as readers scroll</a></li><li><a href="../page-with-side-menu/">Build a side menu that jumps to sections</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li></ol></li><li><p>Working in code</p><ol><li><a href="../code-basics/">Write your first post in source and fix three mistakes</a></li><li><a href="../code-tools/">Find and edit text in a page’s source</a></li><li><a href="../code-layout/">Build a service page in source, from one section to three cards</a></li><li><a href="../code-recipes/">Build a porch notebook with 12 ready-to-use recipes</a></li></ol></li><li><p>Commands and servers</p><ol><li><a href="../command-line/" aria-current="page">Start and check Miw from the command line</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Start and check Miw from the command line</h1><p class="lead">Open Nếp Nhà, diagnose settings, set up an owner, transfer posts, back up the site and prepare a staging copy.</p>
+<p>Start Nếp Nhà on your computer and answer two questions. Is the right version running? Can it read the database? Use the later sections separately when moving posts or recovering a site.</p>
+<aside class="box note"><p class="box-name">Note</p><p>Open PowerShell in the <strong>project root</strong>, the folder containing <code>Cargo.toml</code>, <code>scripts</code> and <code>web</code>. Stay there unless a step says otherwise. Examples use the compiled Windows program in <code>target\debug</code>. Substitute <code>release</code> for <code>debug</code> for a release build in this checkout. The Linux installer provides a separate set of commands.
+Dashed boxes show actual output. For operations requiring Docker, a separate database or secrets, the checks below come from the code. Those operations were not run here. Use your own isolated installation.</p>
+</aside><h2 id="identify-your-copy">Identify your copy <a class="anchor" href="#identify-your-copy" aria-label="#">#</a></h2><div class="code"><pre><code>.\target\debug\miw.exe version</code></pre></div><div class="code out"><pre><code>0.1.0</code></pre></div><p><code>--version</code> prints the same number. If PowerShell cannot find the file, check your working folder and the location of <code>miw.exe</code>. Use <code>-h</code>, <code>--help</code> or <code>help</code> to see the commands this copy understands. Here are the first three lines.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe -h</code></pre></div><div class="code out"><pre><code>Miw
+
+Usage: miw [command]</code></pre></div><p><code>[command]</code> means the command is optional. Omitting it starts the server. If you see <code>unknown command</code>, check the spelling against the list and leave out the brackets.</p>
+<h2 id="open-the-magazine-locally">Open the magazine locally <a class="anchor" href="#open-the-magazine-locally" aria-label="#">#</a></h2><p>For the quick start from source, have Rust, Node.js 22 or later and Docker running. See <a href="../install/">Installation</a> for first use. Choose <strong>one</strong> command in the root.</p>
+<div class="code"><pre><code>node scripts/mo-thu.mjs --tin</code></pre></div><p><code>node</code> runs the script. <code>--tin</code> selects the <code>miw_tin</code> database and <code>miw-data/trang-tin</code> folder. The script builds Miw, updates the database structure and loads the magazine if there is no content. Look for the reader address and an owner link or sign-in prompt. Keep this window open. <strong>Ctrl+C</strong> stops the server. Your posts survive a restart.</p>
+<table>
+<thead>
+<tr>
+<th>Other commands in the root</th>
+<th>First start without posts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>node scripts/mo-thu.mjs</code></td>
+<td>Uses <code>miw</code>. Imports old data if <code>data/posts</code> exists, otherwise loads the default sample.</td>
+</tr>
+<tr>
+<td><code>node scripts/mo-thu.mjs --mau</code></td>
+<td>Also uses <code>miw</code> but skips the old folder. It won't replace a populated site.</td>
+</tr>
+</tbody>
+</table>
+<p>If Docker is unavailable, wait for it to finish starting and retry. Both samples use port 43180. Stop one before switching. The script sets the port and connection details for its child processes. A second window does not inherit those settings.</p>
+<h2 id="check-the-running-site">Check the running site <a class="anchor" href="#check-the-running-site" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Sign in at <code>http://127.0.0.1:43180/admin/</code>. Open <strong>Tools</strong> (1). On <strong>Site health</strong>, click <strong>Check again</strong> (2). Look for <strong>Online</strong> next to <strong>Database</strong> (3). Compare <strong>Current version</strong> (4) with the number above. HTTPS is off in this local example.</p>
+<p><a class="shot" href="../../hinh/en/command-line-health.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/command-line-health.webp" alt="Tools, the refresh button, PostgreSQL status and Miw version" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>Open a second PowerShell window in the root. <code>MIW_ADDR</code> names the listening address and port. Substitute your port for 43180. <code>health</code> uses just the port, calls <code>/api/ready</code> on <code>127.0.0.1</code> and waits up to eight seconds.</p>
+<div class="code"><pre><code>$env:MIW_ADDR = &quot;127.0.0.1:43180&quot;
+.\target\debug\miw.exe health</code></pre></div><div class="code out"><pre><code>ready</code></pre></div><p>If nothing answers, check the first window and port. If the server responds but the database is unavailable, use <code>check</code> with the server's own settings. <code>ready</code> alone cannot tell you whether readers have access.</p>
+</section><h2 id="see-interface-changes-as-you-work">See interface changes as you work <a class="anchor" href="#see-interface-changes-as-you-work" aria-label="#">#</a></h2><p>Leave the server running. Open PowerShell <strong>inside <code>web</code></strong>, next to <code>package.json</code>. <code>npm.cmd</code> runs the tasks listed in that file on Windows.</p>
+<div class="code"><pre><code>$env:MIW_ADDR = &quot;127.0.0.1:43180&quot;
+npm.cmd run dev</code></pre></div><p><code>dev</code> builds the browser core and starts Vite. Vite reloads the interface when you edit <code>web/src</code>. Open the address it reports, adding <code>/admin/</code> if needed. If sign-in fails, check the Miw port in both windows. After editing <code>crates/core</code>, stop Vite and rebuild from <code>web</code>.</p>
+<div class="code"><pre><code>npm.cmd run wasm</code></pre></div><p><code>wasm</code> rebuilds just the browser core. Wait for it to finish without errors. For missing Rust tools, check the toolchain in <code>rust-toolchain.toml</code>. Restart <code>dev</code>. If you changed the server, rerun the magazine script from the root.</p>
+<h2 id="configure-a-separate-installation">Configure a separate installation <a class="anchor" href="#configure-a-separate-installation" aria-label="#">#</a></h2><p>From here on, run <code>miw.exe</code> independently of the sample launcher. Environment variables are settings your terminal passes to a program. Try this mistake in a fresh window at the project root, then close that window.</p>
+<div class="code"><pre><code>$env:MIW_ADDR = &quot;43180&quot;
+.\target\debug\miw.exe check</code></pre></div><div class="code out"><pre><code>Miw: MIW_ADDR is &quot;43180&quot;, expected something like 127.0.0.1:43180</code></pre></div><p>Add the address before the port. Prepare a private PostgreSQL 18 database and a connection file from its administrator. The example keeps that file outside the project. Substitute its path and repeat this group in every window for this installation.</p>
+<div class="code"><pre><code>$env:MIW_ADDR = &quot;127.0.0.1:43181&quot;
+$env:MIW_PUBLIC_URL = &quot;http://localhost:43181&quot;
+$env:MIW_DATABASE_URL_FILE = &quot;C:\Miw\private\database.txt&quot;
+$env:MIW_DATA = &quot;C:\Miw\news&quot;
+.\target\debug\miw.exe check</code></pre></div><p><code>check</code> validates settings, looks for <code>index.html</code>, connects and checks the database structure, then exits. On success compare the admin address with <code>http://127.0.0.1:43181</code>. If tables need updating, see the next step. With an incomplete database address such as <code>example.com</code>, it stops early.</p>
+<div class="code out"><pre><code>Miw: MIW_DATABASE_URL must start with postgres://</code></pre></div><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Default</th>
+<th>When to change it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>MIW_ADDR</code></td>
+<td><code>127.0.0.1:43180</code></td>
+<td>IP and port for Miw. Pick a free port if occupied.</td>
+</tr>
+<tr>
+<td><code>MIW_ADMIN_URL</code></td>
+<td>Local listener over HTTP</td>
+<td>Required for a non-local listener. Use the HTTPS origin without <code>/admin/</code>.</td>
+</tr>
+<tr>
+<td><code>MIW_PUBLIC_URL</code></td>
+<td>Preview only</td>
+<td>Reader origin. Use a different host from admin. Only <code>localhost</code> and <code>127.0.0.1</code> allow HTTP in explicit URLs.</td>
+</tr>
+<tr>
+<td><code>MIW_BEHIND_PROXY</code></td>
+<td><code>0</code></td>
+<td>Enable behind a trusted proxy forwarding visitor addresses via <code>X-Forwarded-For</code>.</td>
+</tr>
+<tr>
+<td><code>MIW_DATABASE_URL</code> or <code>MIW_DATABASE_URL_FILE</code></td>
+<td>Required</td>
+<td><code>postgres://miw@127.0.0.1:5432/news</code> gives user, host, port and database. <code>postgresql://</code> also works.</td>
+</tr>
+<tr>
+<td><code>MIW_DATABASE_PASSWORD</code> or <code>MIW_DATABASE_PASSWORD_FILE</code></td>
+<td>Nothing added</td>
+<td>Use with a username and no password in the URL.</td>
+</tr>
+<tr>
+<td><code>MIW_DATA</code></td>
+<td><code>miw-data</code></td>
+<td>Private folder for <code>media</code> and installation files. Give each site its own.</td>
+</tr>
+<tr>
+<td><code>MIW_WEB</code></td>
+<td><code>web/dist</code></td>
+<td>Point to the built interface folder containing <code>index.html</code>.</td>
+</tr>
+<tr>
+<td><code>MIW_KEY</code> or <code>MIW_KEY_FILE</code></td>
+<td><code>miw.key</code> in <code>MIW_DATA</code></td>
+<td>Installation key protecting mail and authentication data. If supplied, use 32 bytes in unpadded base64url. Keep it stable.</td>
+</tr>
+<tr>
+<td><code>MIW_BACKUPS</code></td>
+<td><code>backups</code> in <code>MIW_DATA</code></td>
+<td>Choose another writable backup folder.</td>
+</tr>
+<tr>
+<td><code>MIW_RECOVERY_KEY_FILE</code></td>
+<td>Prompt on restore</td>
+<td>Private file for opening a backup. Separate from the installation key.</td>
+</tr>
+<tr>
+<td><code>MIW_STAGING</code></td>
+<td><code>0</code></td>
+<td><code>1</code> on staging. Requires sign-in, ignores the public origin and holds mail.</td>
+</tr>
+<tr>
+<td><code>MIW_HOLD_MAIL</code></td>
+<td><code>0</code></td>
+<td><code>1</code> holds outgoing mail during rehearsal. Staging holds mail even with this off.</td>
+</tr>
+</tbody>
+</table>
+<p>For the three paired settings, the <code>_FILE</code> path takes priority. Restrict file access to the account running Miw. Switches accept <code>1</code>, <code>true</code>, <code>0</code> or <code>false</code>. Setting <code>MIW_STAGING</code> to <code>yes</code> during a check gives this error.</p>
+<div class="code out"><pre><code>Miw: MIW_STAGING is &quot;yes&quot;, expected 1 or 0</code></pre></div><h2 id="prepare-tables-and-load-the-first-stories">Prepare tables and load the first stories <a class="anchor" href="#prepare-tables-and-load-the-first-stories" aria-label="#">#</a></h2><p>Stay in the root with the settings above. Use a new database dedicated to Nếp Nhà. For an existing site, back up first and rehearse the upgrade elsewhere.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe migrate
+.\target\debug\miw.exe check</code></pre></div><p>Run one line at a time and stop on errors. <code>migrate</code> creates or updates tables and reports how many steps it applied or that none remain. The PostgreSQL database must already exist. If table creation fails, have the administrator check the database name and permissions. Once <code>check</code> passes, choose one source.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe sample magazine vi</code></pre></div><p><code>sample</code> loads a sample and reports completion. <code>magazine</code> selects the news site. <code>vi</code> selects Vietnamese, also the default for <code>sample magazine</code>. Use <code>sample magazine en</code> for English. <code>sample</code> alone loads a different default site. For a language error, check <code>vi</code> or <code>en</code>. If posts, media, categories or site settings already exist, choose another empty database. Skip samples entirely for an import.</p>
+<h2 id="start-the-server-and-create-the-owner">Start the server and create the owner <a class="anchor" href="#start-the-server-and-create-the-owner" aria-label="#">#</a></h2><p>In the configured window at the root, run the following. Running <code>.\target\debug\miw.exe</code> alone does the same thing.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe serve</code></pre></div><p><code>serve</code> checks the interface and tables, opens the port, reports the admin address and stays running. For a busy port, update <code>MIW_ADDR</code> and the ports in any explicit URLs. Leave this window open. In a second window at the root, set the same four variables and issue the invitation.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe owner invite</code></pre></div><p><code>invite</code> prints a link to create the first owner. Open it once within 15 minutes. Run it again if it expires. If an owner exists, sign in. For a locked-out owner, use recovery instead.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe owner recover nep-nha</code></pre></div><p>Replace <code>nep-nha</code> with the owner's login. <code>recover</code> prints a private, single-use password reset link valid for 15 minutes. Set up two-step sign-in again. If the owner is missing, verify the login and selected site. Never share a screenshot of the link.</p>
+<h2 id="transfer-older-posts-and-assign-an-account">Transfer older posts and assign an account <a class="anchor" href="#transfer-older-posts-and-assign-an-account" aria-label="#">#</a></h2><p>This path replaces <code>sample</code>. From the root, use an empty database prepared with <code>migrate</code>. Try leaving out the folder name.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe import</code></pre></div><div class="code out"><pre><code>Miw: name one folder, for example: miw import ./data</code></pre></div><p>Close the old Miw installation and keep a copy of its phase 1 folder. Supply <strong>one</strong> directory containing <code>site.json</code>. Check the required files.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe import .\data</code></pre></div><p>Compare post, page, revision, unfinished edit, image and category counts against the source. Replace damaged files first. Only if you accept omissions, retry on an empty target with this flag.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe import .\data --accept-damaged</code></pre></div><p>Review every omission. The flag cannot repair a file. Once the destination account exists, assign posts by the original author name.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe users claim nep-nha &quot;Nếp Nhà&quot;</code></pre></div><p><code>claim</code> takes a login or email followed by the exact author name. Quotes keep the words together. Check the number assigned. If zero, check accents and spaces. Posts already linked to an account keep their owner.</p>
+<h2 id="make-a-recoverable-backup">Make a recoverable backup <a class="anchor" href="#make-a-recoverable-backup" aria-label="#">#</a></h2><p>From the root with the source site's settings, create a recovery key only if backups have never been configured. The server installer normally does this for you.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe backup key</code></pre></div><p><code>key</code> displays the recovery key once. Store it separately off the machine. If one exists, locate it first. Only after losing it should you replace it. <code>--replace</code> changes the key for future backups. Older backups still require the old key.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe backup key --replace</code></pre></div><p>Store the new key and take a backup immediately. Use the same backup command for subsequent copies.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe backup</code></pre></div><p><code>backup</code> writes an encrypted file and reports its path. Read to the end. Missing or damaged images can cause an error even after the file was saved. Restore good originals under <code>MIW_DATA</code> in <code>media</code> and retry. To accept a partial backup use the following command. It can succeed with a warning.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe backup --allow-missing-images</code></pre></div><p><strong>Switch machines first.</strong> In the destination checkout's root, use an empty database, a fresh data directory and <code>MIW_HOLD_MAIL=1</code> for rehearsal. Supply the full path to the private backup outside the checkout.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe restore &quot;C:\Miw\private\news.tar.gz.age&quot;</code></pre></div><p><code>restore</code> takes one file. Supply <code>MIW_RECOVERY_KEY_FILE</code> or enter the key at the prompt in private. The direct executable may echo your input. If a website exists, choose a fresh target. Review table counts, image totals and any missing images. Start <code>serve</code> again, sign back in and reissue unused invitations when ready.</p>
+<p>Run this at the root on each machine before editing to compare the two.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe fingerprint</code></pre></div><p>Each line pairs a digest with an item name. Compare posts, images, categories, site settings and members line by line. Miw rereads image files from disk. For a difference, locate the right original and version before switching. This list does not cover every table.</p>
+<h2 id="send-a-copy-to-staging">Send a copy to staging <a class="anchor" href="#send-a-copy-to-staging" aria-label="#">#</a></h2><p>Use two separate installations, each in its own project root. Give staging its own database, data folder and installation key. Set <code>MIW_STAGING=1</code> there. For an installed Linux server use the shorter staging procedure.</p>
+<ol>
+<li>On the <strong>source</strong>, request the size in bytes. If that fails, check the connection with <code>check</code>. Compare the result with free space on staging before copying.</li>
+</ol>
+<div class="code"><pre><code>.\target\debug\miw.exe staging size</code></pre></div><ol start="2">
+<li>On <strong>staging</strong>, obtain the recipient for encryption. Preserve the data directory after this step. If refused, check that this is the staging instance and its switch is on.</li>
+</ol>
+<div class="code"><pre><code>.\target\debug\miw.exe staging recipient</code></pre></div><ol start="3">
+<li>On the <strong>source</strong>, open <strong>cmd.exe</strong> at the root with the source settings. Use cmd.exe for both file transfers to preserve binary data. Replace <code>RECIPIENT</code> with the line from step 2. Choose a new filename because <code>&gt;</code> overwrites an existing file.</li>
+</ol>
+<div class="code"><pre><code>.\target\debug\miw.exe staging copy RECIPIENT &gt; news-copy.age</code></pre></div><p><code>copy</code> writes encrypted bytes to the file and separately reports record and image counts on screen. If the recipient is invalid or copying fails, discard the partial copy and repeat with the correct recipient. Transfer the file privately to the staging root.</p>
+<ol start="4">
+<li>On <strong>staging only</strong>, pause edits and save anything you need separately. This <strong>replaces staging content</strong>. In cmd.exe with staging settings, <code>&lt;</code> feeds the file to <code>load</code>.</li>
+</ol>
+<div class="code"><pre><code>.\target\debug\miw.exe staging load &lt; news-copy.age</code></pre></div><p>Compare record and image totals. If opening fails, check for a complete transfer and the original recipient installation. After restarting Miw, inspect held mail privately from the root.</p>
+<div class="code"><pre><code>.\target\debug\miw.exe letters</code></pre></div><p><code>letters</code> displays up to five recent messages with recipient, subject and body. An empty inbox may print nothing. If mail is being delivered, Miw refuses this command. Check the selected installation. Messages can contain access links.</p>
+<h2 id="troubleshooting">Troubleshooting <a class="anchor" href="#troubleshooting" aria-label="#">#</a></h2><ul>
+<li>If <code>check</code> cannot find the interface, resolve <code>MIW_WEB</code> from your working directory. Look for <code>index.html</code>.</li>
+<li>If <code>health</code> passes but the version differs, check the port and compare the <code>debug</code> and <code>release</code> executables.</li>
+<li>If preview works but the public site does not, check <code>MIW_PUBLIC_URL</code>, then <strong>Settings</strong> → <strong>General</strong> → <strong>Open the site to readers</strong> → <strong>Save changes</strong>.</li>
+</ul>
+<aside class="box try"><p class="box-name">Try it</p><p>With Nếp Nhà running, open a new window at the project root. Set the port, run <code>health</code>, then <code>version</code>. Look for <code>ready</code> and the same number as in <strong>Tools</strong> → <strong>Site health</strong>.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../code-recipes/"><small>Previous</small>Build a porch notebook with 12 ready-to-use recipes</a><a rel="next" href="../all-blocks/"><small>Next</small>All blocks</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#identify-your-copy">Identify your copy</a></li><li class="h2"><a href="#open-the-magazine-locally">Open the magazine locally</a></li><li class="h2"><a href="#check-the-running-site">Check the running site</a></li><li class="h2"><a href="#see-interface-changes-as-you-work">See interface changes as you work</a></li><li class="h2"><a href="#configure-a-separate-installation">Configure a separate installation</a></li><li class="h2"><a href="#prepare-tables-and-load-the-first-stories">Prepare tables and load the first stories</a></li><li class="h2"><a href="#start-the-server-and-create-the-owner">Start the server and create the owner</a></li><li class="h2"><a href="#transfer-older-posts-and-assign-an-account">Transfer older posts and assign an account</a></li><li class="h2"><a href="#make-a-recoverable-backup">Make a recoverable backup</a></li><li class="h2"><a href="#send-a-copy-to-staging">Send a copy to staging</a></li><li class="h2"><a href="#troubleshooting">Troubleshooting</a></li></ul></aside>
+</div>
+</body>
+</html>

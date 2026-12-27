@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build a porch notebook with 12 ready-to-use recipes · Miw Guide</title><meta name="description" content="Fix a missing photo reference, try each layout in a draft and combine three cards with a contact invitation on a complete page.">
+<link rel="alternate" hreflang="vi" href="../../vi/code-recipes/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5r9km0">
+<script src="../../trang.js?my5r9km0" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/code-recipes/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colours, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a coloured band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a coloured band to reuse across pages</a></li></ol></li><li><p>Building a whole site</p><ol><li><a href="../choose-a-layout/">Choose a service page layout from 12 examples</a></li><li><a href="../nested-layouts/">Put a list and two cards in one row</a></li><li><a href="../page-templates/">Choose a template for a services page</a></li><li><a href="../menus/">Add Services to the menu and nest a link under it</a></li><li><a href="../header-and-footer/">Keep the menu in view and arrange the footer in columns</a></li><li><a href="../sidebar/">Keep categories in view as readers scroll</a></li><li><a href="../page-with-side-menu/">Build a side menu that jumps to sections</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li></ol></li><li><p>Working in code</p><ol><li><a href="../code-basics/">Write your first post in source and fix three mistakes</a></li><li><a href="../code-tools/">Find and edit text in a page’s source</a></li><li><a href="../code-layout/">Build a service page in source, from one section to three cards</a></li><li><a href="../code-recipes/" aria-current="page">Build a porch notebook with 12 ready-to-use recipes</a></li></ol></li><li><p>Commands and servers</p><ol><li><a href="../command-line/">Start and check Miw from the command line</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Build a porch notebook with 12 ready-to-use recipes</h1><p class="lead">Fix a missing photo reference, try each layout in a draft and combine three cards with a contact invitation on a complete page.</p>
+<p>Each recipe is a separate page for the <strong>Porch notebook</strong>. Try them in the same draft. Pasting the next recipe replaces the previous page. To keep a version, start another draft.</p>
+<h2 id="find-the-missing-photo-reference">Find the missing photo reference <a class="anchor" href="#find-the-missing-photo-reference" aria-label="#">#</a></h2><p>In the Nếp Nhà admin, go to <strong>Dashboard</strong> → <strong>New page</strong>. Enter <strong>Porch notebook</strong> under <strong>Page title</strong>. Set <strong>Start with</strong> to <strong>A blank page</strong> and <strong>Template</strong> to <strong>Blank canvas</strong> to see just your work. Click <strong>Create draft</strong>, then <strong>Source</strong>.</p>
+<p>Click inside the code. Press <strong>Ctrl+A</strong> and <strong>Ctrl+V</strong> to replace everything with this deliberately broken example.</p>
+<div class="code wrong"><p>Image without a file</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;morning&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>padding</u>=<s>&quot;36 48 36 48&quot;</s>&gt;
+    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;45 55&quot;</s> <u>gap</u>=<s>&quot;28&quot;</s> <u>items</u>=<s>&quot;center&quot;</s>&gt;
+      &lt;<b>Section</b>&gt;
+<mark>        &lt;<b>Image</b> <u>alt</u>=<s>&quot;A two-storey house with deep eaves&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;</mark>
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Morning on the porch&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Sunlight reaches the tiles before the courtyard.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Columns</b>&gt;
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Miw reports <strong>Line 5 · &lt;Image&gt; needs asset</strong>. Click <strong>Go to line 5</strong> (1). The image line (2) describes the scene but gives no file ID.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-error.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-error.webp" alt="Go to line 5 (1) and the image tag missing its file ID (2)" loading="lazy" width="907" height="567"></a></p>
+<p>Open <strong>In code</strong> for recipe 1 and paste the whole example to fix the error. Switch to <strong>In the editor</strong> to see the result. From now on, after each paste, wait for <strong>Saved at</strong>, click <strong>Preview</strong> and compare with the picture. Click <strong>Back to editor</strong> before trying another recipe. Recent stories and their order can vary on your site.</p>
+<p>Each <code>Page</code> wraps a whole page. <code>id</code> identifies a block, <code>schemaVersion=&quot;1&quot;</code> selects the format version and <code>locale=&quot;en&quot;</code> sets English. A <code>Section</code> holds blocks. The four <code>padding</code> numbers give the space inside the top, right, bottom and left edges in pixels. A <code>Heading</code> at level <code>1</code> names the page. Level <code>2</code> introduces a section. <code>Paragraph</code> holds a paragraph. See <a href="../code-basics/">how to read tags</a> for a refresher.</p>
+<h2 id="1-place-a-photo-beside-the-opening-lines">1. Place a photo beside the opening lines <a class="anchor" href="#1-place-a-photo-beside-the-opening-lines" aria-label="#">#</a></h2><p>Use a pair of columns when the photo shows the shape of the roof and the sentence describes the light. Line 5 now names the file.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>In <strong>Preview</strong>, compare the top of the photo with the title. The title sits lower because the text group is centred vertically. See <a href="../columns/">how to drag the divider</a> for a visual adjustment.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-1.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-1.webp" alt="House on the left with the introduction halfway up the photo" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Morning on the porch</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;morning&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>padding</u>=<s>&quot;36 48 36 48&quot;</s>&gt;
+<mark>    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;45 55&quot;</s> <u>gap</u>=<s>&quot;28&quot;</s> <u>items</u>=<s>&quot;center&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;A two-storey house with deep eaves&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Morning on the porch&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Sunlight reaches the tiles before the courtyard.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;/<b>Columns</b>&gt;</mark>
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>Columns</code> treats each child <code>Section</code> as one column. After reserving a <code>gap</code> of 28 pixels, <code>widths=&quot;45 55&quot;</code> splits the remaining space. <code>items=&quot;center&quot;</code> centres the two vertically. <code>Image</code> uses <code>asset</code> to find the file, <code>alt</code> to describe it and <code>ratio</code> to crop it twice as wide as it is tall.</p>
+</section><table>
+<thead>
+<tr>
+<th>What to edit</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>asset</code> and <code>alt</code></td>
+<td>Choose a different image ID and describe the new scene.</td>
+</tr>
+<tr>
+<td><code>widths</code></td>
+<td>Try <code>60 40</code> for a larger photo. Omit it for equal widths.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Watch for mistakes.</strong> The numbers must add up to 100. If the roof disappears, remove <code>ratio</code> to keep the original proportions.</p>
+<h2 id="2-turn-three-tasks-into-cards">2. Turn three tasks into cards <a class="anchor" href="#2-turn-three-tasks-into-cards" aria-label="#">#</a></h2><p>Use cards when each task has a name and a short instruction. Read each card from top to bottom.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Count three pale backgrounds. The page title sits above the row and each task name sits in its own cell. A <a href="../grid/">grid</a> keeps the cells equally wide.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-2.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-2.webp" alt="Three equal cards for Path, Seating and Shade" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Three cards</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;steps&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>padding</u>=<s>&quot;36 48 36 48&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Before you place the chairs&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Grid</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;20&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;2&quot;</s>&gt;Path&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Open the door and mark its swing.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;2&quot;</s>&gt;Seating&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Set two chairs against the wall.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;2&quot;</s>&gt;Shade&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Check how far the sun reaches at noon.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;/<b>Grid</b>&gt;</mark>
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>Grid</code> puts each direct child <code>Section</code> in its own cell. <code>columns=&quot;3&quot;</code> fits three across instead of the default two. <code>gap</code> leaves 20 pixels between cells. <code>bg=&quot;tint&quot;</code> picks a pale site colour. <code>padding</code> leaves 24 pixels inside each edge and <code>radius</code> rounds the corners by 12 pixels.</p>
+</section><table>
+<thead>
+<tr>
+<th>What to edit</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Heading</code> and <code>Paragraph</code></td>
+<td>Change both the task and its instruction inside one card.</td>
+</tr>
+<tr>
+<td><code>columns</code></td>
+<td>Use <code>2</code> to wrap the third card. For a fourth card, copy a whole <code>Section</code> before <code>&lt;/Grid&gt;</code>.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Watch for mistakes.</strong> Increasing the column count creates no new content. Keep each paragraph inside its card.</p>
+<h2 id="3-open-with-a-cover-photo">3. Open with a cover photo <a class="anchor" href="#3-open-with-a-cover-photo" aria-label="#">#</a></h2><p>To invite readers into a whole category, give them one button over the photo.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Look on the left of the picture for <strong>Browse garden stories</strong> below the title. If the image sits above the button in a separate row, check the <a href="../sections/">section layout</a>.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-3.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-3.webp" alt="White title and Browse garden stories button over palms" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Cover photo</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;cover&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+<mark>  &lt;<b>Section</b> <u>layout</u>=<s>&quot;cover&quot;</s>&gt;</mark>
+<mark>    &lt;<b>Image</b> <u>asset</u>=<s>&quot;tan-co&quot;</s> <u>alt</u>=<s>&quot;Palms against the sky&quot;</s> /&gt;</mark>
+<mark>    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Green beyond the door&lt;/<b>Heading</b>&gt;</mark>
+<mark>    &lt;<b>Button</b> <u>href</u>=<s>&quot;term:san-vuon&quot;</s>&gt;Browse garden stories&lt;/<b>Button</b>&gt;</mark>
+<mark>  &lt;/<b>Section</b>&gt;</mark>
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>layout=&quot;cover&quot;</code> switches a <code>Section</code> from its usual vertical stack to a cover. The first <code>Image</code> supplies the photo. The heading and <code>Button</code> sit over it. <code>href</code> gives the destination. The <code>term:</code> prefix points to the category identified by <code>san-vuon</code>.</p>
+</section><table>
+<thead>
+<tr>
+<th>What to edit</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tan-co</code></td>
+<td>Pick a photo with space on the left and update <code>alt</code>.</td>
+</tr>
+<tr>
+<td><code>term:san-vuon</code></td>
+<td>Try <code>term:nha-o</code> and change the words between the button tags too.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Watch for mistakes.</strong> Keep the image first inside the cover. If the title obscures the subject, choose a different shot or use two columns.</p>
+<h2 id="4-highlight-an-invitation-with-a-band-of-colour">4. Highlight an invitation with a band of colour <a class="anchor" href="#4-highlight-an-invitation-with-a-band-of-colour" aria-label="#">#</a></h2><p>Use a band when readers need two things, what to send and where to send it.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Check both edges of the band. The colour reaches the sides while the text and <strong>Contact Nếp Nhà</strong> button share an inset.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-4.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-4.webp" alt="Accent band with an invitation and a Contact Nếp Nhà button" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Colour band</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;invite&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+<mark>  &lt;<b>Section</b> <u>background</u>=<s>&quot;accent&quot;</s> <u>padding</u>=<s>&quot;40 48 40 48&quot;</s>&gt;</mark>
+<mark>    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Share your porch story&lt;/<b>Heading</b>&gt;</mark>
+<mark>    &lt;<b>Paragraph</b>&gt;Pick a favourite corner and tell us why.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>    &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Contact Nếp Nhà&lt;/<b>Button</b>&gt;</mark>
+<mark>  &lt;/<b>Section</b>&gt;</mark>
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>background=&quot;accent&quot;</code> fills the section with the site accent. A section normally has no background of its own. <code>padding</code> allows 40 pixels above and below and 48 at each side. In <code>href</code>, <code>content:</code> identifies a post or page by ID.</p>
+</section><table>
+<thead>
+<tr>
+<th>What to edit</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Paragraph</code></td>
+<td>Give one specific instruction, such as sending a view from the door.</td>
+</tr>
+<tr>
+<td><code>content:lien-he</code></td>
+<td>For an introduction, use <code>content:gioi-thieu</code> and update the button label.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Watch for mistakes.</strong> Editing the label leaves the destination unchanged. Check the ID after <code>content:</code>.</p>
+<h2 id="5-put-measurements-beside-counts">5. Put measurements beside counts <a class="anchor" href="#5-put-measurements-beside-counts" aria-label="#">#</a></h2><p>Let readers see at a glance how deep the porch is and how many chairs fit.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Read down each column. Depth belongs under 2 m. If the figures bunch up, check which section holds all three.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-5.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-5.webp" alt="Three groups showing depth, chairs and tables" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Key figures</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;measure&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>padding</u>=<s>&quot;36 48 36 48&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Notes from one porch&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Section</b> <u>layout</u>=<s>&quot;figures&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;2 m&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Depth&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;2&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Chairs&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;1&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Small table&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;/<b>Section</b>&gt;</mark>
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>layout=&quot;figures&quot;</code> arranges groups of figures in a row. Each inner <code>Section</code> pairs a level 3 <code>Heading</code> containing a figure with a <code>Paragraph</code> explaining it underneath. You type the unit yourself.</p>
+</section><table>
+<thead>
+<tr>
+<th>What to edit</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>2 m</code></td>
+<td>Keep the unit with the measurement to distinguish it from the chair count.</td>
+</tr>
+<tr>
+<td>Inner <code>Section</code></td>
+<td>Move the number and its label together to reorder the groups.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Watch for mistakes.</strong> These figures are manual. Adding a chair means updating the number in the heading too.</p>
+<h2 id="6-bring-new-stories-into-the-notebook">6. Bring new stories into the notebook <a class="anchor" href="#6-bring-new-stories-into-the-notebook" aria-label="#">#</a></h2><p>Use this when the notebook should change each time you publish a story about homes.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Compare the two titles with your Homes posts. The <a href="../post-lists/">post list</a> supplies both photos and titles. You don’t need two image blocks.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-6.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-6.webp" alt="Two Homes stories with photos and titles but no summaries" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Posts by category</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;stories&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>padding</u>=<s>&quot;36 48 36 48&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;More stories about homes&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>PostList</b> <u>category</u>=<s>&quot;nha-o&quot;</s> <u>limit</u>=<s>&quot;2&quot;</s> <u>columns</u>=<s>&quot;2&quot;</s> <u>excerpt</u>=<s>&quot;false&quot;</s> /&gt;</mark>
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>PostList</code> shows newest first by default. <code>category</code> filters by category code. <code>limit</code> caps the list at 2 posts instead of 6. <code>columns</code> puts 2 across instead of 3. <code>excerpt=&quot;false&quot;</code> hides the summaries normally shown.</p>
+</section><table>
+<thead>
+<tr>
+<th>What to edit</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>category</code></td>
+<td>Try <code>san-vuon</code> or remove the filter to include every category.</td>
+</tr>
+<tr>
+<td><code>limit</code> and <code>columns</code></td>
+<td>Use <code>4</code> and <code>2</code> for two rows when enough posts qualify.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Watch for mistakes.</strong> If you see one story, count the published posts in that category. Two columns do not guarantee two stories.</p>
+<h2 id="7-build-a-side-menu-for-sections">7. Build a side menu for sections <a class="anchor" href="#7-build-a-side-menu-for-sections" aria-label="#">#</a></h2><p>For a long notebook, put a list on the left and the instructions on the right. In <strong>Preview</strong>, click <strong>Measure the path</strong> and <strong>Place the chairs</strong>. Both targets may already be visible on a short page.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Find <strong>Place the chairs</strong> on each side. The underlined words on the left are clickable. The heading on the right introduces the instructions.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-7.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-7.webp" alt="Two links on the left corresponding to two headings on the right" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Side menu</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;guide&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>padding</u>=<s>&quot;36 48 36 48&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Plan your porch&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;25 75&quot;</s> <u>gap</u>=<s>&quot;32&quot;</s>&gt;</mark>
+      &lt;<b>Section</b> <u>background</u>=<s>&quot;soft&quot;</s>&gt;
+        &lt;<b>List</b>&gt;
+<mark>          &lt;<b>Item</b>&gt;&lt;<b>Link</b> <u>href</u>=<s>&quot;#path&quot;</s>&gt;Measure the path&lt;/<b>Link</b>&gt;&lt;/<b>Item</b>&gt;</mark>
+<mark>          &lt;<b>Item</b>&gt;&lt;<b>Link</b> <u>href</u>=<s>&quot;#seat&quot;</s>&gt;Place the chairs&lt;/<b>Link</b>&gt;&lt;/<b>Item</b>&gt;</mark>
+        &lt;/<b>List</b>&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b>&gt;
+<mark>        &lt;<b>Heading</b> <u>id</u>=<s>&quot;path&quot;</s>&gt;Measure the path&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Measure from the doorstep to the edge of the porch.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>id</u>=<s>&quot;seat&quot;</s>&gt;Place the chairs&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Sit down and ask someone to walk past.&lt;/<b>Paragraph</b>&gt;</mark>
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Columns</b>&gt;
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>widths=&quot;25 75&quot;</code> gives the menu a quarter of the space left after the <code>gap</code>. <code>background=&quot;soft&quot;</code> gives it a subtle background. Each <code>Item</code> in the <code>List</code> holds a <code>Link</code>. <code>href=&quot;#path&quot;</code> finds <code>id=&quot;path&quot;</code> on this page. Headings default to level 2.</p>
+</section><table>
+<thead>
+<tr>
+<th>What to edit</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Item</code></td>
+<td>Edit the words between the <code>Link</code> tags to describe the destination.</td>
+</tr>
+<tr>
+<td><code>#seat</code> and <code>seat</code></td>
+<td>Rename both together. Only <code>href</code> takes the <code>#</code>.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Watch for mistakes.</strong> This menu scrolls with the text. See <a href="../page-with-side-menu/">a page with a side menu</a> to add a destination on another page.</p>
+<h2 id="8-compare-three-service-options">8. Compare three service options <a class="anchor" href="#8-compare-three-service-options" aria-label="#">#</a></h2><p>Keep the same reading order on each card. Give the service name, what is included, how to get a quote and the next action.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Scan across the <strong>Request a quote</strong> buttons. Each option gets one button below its pricing note.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-8.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-8.webp" alt="Three service cards with a Request a quote button each" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Three options</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;quotes&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>padding</u>=<s>&quot;36 48 36 48&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Service pricing&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Grid</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;20&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;2&quot;</s>&gt;Photo review&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Written feedback.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;&lt;<b>Strong</b>&gt;Price on request&lt;/<b>Strong</b>&gt;&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Request a quote&lt;/<b>Button</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;2&quot;</s>&gt;Porch plan&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Includes a seating plan.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;&lt;<b>Strong</b>&gt;Price on request&lt;/<b>Strong</b>&gt;&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Request a quote&lt;/<b>Button</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;2&quot;</s>&gt;Courtyard and porch&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Includes a planting plan.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;&lt;<b>Strong</b>&gt;Price on request&lt;/<b>Strong</b>&gt;&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Request a quote&lt;/<b>Button</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;/<b>Grid</b>&gt;</mark>
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>Grid</code> sets three columns 20 pixels apart. Each section has a <code>tint</code> background, 24 pixels of padding and a 12-pixel corner radius. <code>Strong</code> emphasises part of a paragraph. Each <code>Button</code> has its own <code>href</code> pointing to the contact page.</p>
+</section><table>
+<thead>
+<tr>
+<th>What to edit</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Heading level=&quot;2&quot;</code></td>
+<td>Name the service and edit the description just below.</td>
+</tr>
+<tr>
+<td><code>Button</code></td>
+<td>Change the invitation and check the destination on every card.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Watch for mistakes.</strong> The buttons open the contact page. They do not send the service name. Ask readers to include it in their message.</p>
+<h2 id="9-answer-questions-before-readers-send-photos">9. Answer questions before readers send photos <a class="anchor" href="#9-answer-questions-before-readers-send-photos" aria-label="#">#</a></h2><p>Choose this when readers should see each answer immediately without a click.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Find “What should I measure?”. Its answer sits directly below in the same panel, separate from the question about timing.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-9.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-9.webp" alt="Separate pale panels for timing and measurements" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Questions and answers</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;questions&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>padding</u>=<s>&quot;36 48 36 48&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Before sending photos&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Section</b> <u>background</u>=<s>&quot;soft&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Heading</b> <u>level</u>=<s>&quot;2&quot;</s>&gt;When should I take photos?&lt;/<b>Heading</b>&gt;</mark>
+<mark>      &lt;<b>Paragraph</b>&gt;Take the same view in the morning and at noon.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>    &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;<b>Section</b> <u>background</u>=<s>&quot;soft&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Heading</b> <u>level</u>=<s>&quot;2&quot;</s>&gt;What should I measure?&lt;/<b>Heading</b>&gt;</mark>
+<mark>      &lt;<b>Paragraph</b>&gt;Note the porch depth and the door width.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>    &lt;/<b>Section</b>&gt;</mark>
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>Heading level=&quot;1&quot;</code> names the set. Each <code>Section</code> with <code>background=&quot;soft&quot;</code> groups one level 2 question with its answer paragraph. The two sections stack vertically.</p>
+</section><table>
+<thead>
+<tr>
+<th>What to edit</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Heading level=&quot;2&quot;</code></td>
+<td>Use the question a reader would actually ask.</td>
+</tr>
+<tr>
+<td><code>Paragraph</code></td>
+<td>Write the answer. Duplicate the entire inner section for another question.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Watch for mistakes.</strong> If both answers share one panel, check for <code>&lt;/Section&gt;</code> after the first answer. Both answers stay expanded.</p>
+<h2 id="10-let-readers-enlarge-individual-photos">10. Let readers enlarge individual photos <a class="anchor" href="#10-let-readers-enlarge-individual-photos" aria-label="#">#</a></h2><p>Use a gallery for three views. In the preview, click the house, then close the enlarged photo to return to the row.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Look for the pool on the right. If it comes first, check the order of the three photos in the <a href="../images/">gallery</a>.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-10.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-10.webp" alt="Porch, palm and pool in a single row" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Gallery</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;photos&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>padding</u>=<s>&quot;36 48 36 48&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Three outdoor views&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Gallery</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;12&quot;</s> <u>zoom</u>=<s>&quot;true&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;A two-storey house with deep eaves&quot;</s> /&gt;</mark>
+<mark>      &lt;<b>Image</b> <u>asset</u>=<s>&quot;tan-co&quot;</s> <u>alt</u>=<s>&quot;Palms against the sky&quot;</s> /&gt;</mark>
+<mark>      &lt;<b>Image</b> <u>asset</u>=<s>&quot;be-boi&quot;</s> <u>alt</u>=<s>&quot;Pool beside a wooden deck&quot;</s> /&gt;</mark>
+<mark>    &lt;/<b>Gallery</b>&gt;</mark>
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>Gallery</code> uses <code>columns</code> for three photos across and <code>gap</code> for 12 pixels between them. <code>zoom=&quot;true&quot;</code> opens a larger view. Three columns and zoom are the defaults. Give each <code>Image</code> its own <code>asset</code> ID and <code>alt</code> description.</p>
+</section><table>
+<thead>
+<tr>
+<th>What to edit</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>columns</code></td>
+<td>Choose <code>1</code> to <code>4</code>. At <code>2</code> the pool wraps to a second row.</td>
+</tr>
+<tr>
+<td><code>zoom</code></td>
+<td>Set it to <code>false</code> to keep the photos in the row.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Watch for mistakes.</strong> Put a shared introductory <code>Paragraph</code> before <code>Gallery</code>. Only image blocks belong inside.</p>
+<h2 id="11-set-white-text-against-palm-leaves">11. Set white text against palm leaves <a class="anchor" href="#11-set-white-text-against-palm-leaves" aria-label="#">#</a></h2><p>Use a decorative background when the sentence makes sense without the photo. This version gives you control over darkness and spacing.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Check the smaller line against the bright sky too. It should be easy to read even at a glance.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-11.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-11.webp" alt="White title and introduction over darkened palms" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Text over a background</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;evening&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+<mark>  &lt;<b>Section</b> <u>bgImage</u>=<s>&quot;tan-co&quot;</s> <u>bgShade</u>=<s>&quot;60&quot;</s> <u>padding</u>=<s>&quot;120 48 120 48&quot;</s>&gt;</mark>
+<mark>    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s> <u>textColor</u>=<s>&quot;#FFFFFF&quot;</s>&gt;Under the palms&lt;/<b>Heading</b>&gt;</mark>
+<mark>    &lt;<b>Paragraph</b> <u>textColor</u>=<s>&quot;#FFFFFF&quot;</s>&gt;Look up at the blue sky from the porch.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>  &lt;/<b>Section</b>&gt;</mark>
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>bgImage</code> names the section background image. <code>bgShade=&quot;60&quot;</code> darkens it at 60 on a scale of 0 to 90. <code>padding</code> leaves 120 pixels above and below and 48 at each side. <code>textColor=&quot;#FFFFFF&quot;</code> sets each text block to white.</p>
+</section><table>
+<thead>
+<tr>
+<th>What to edit</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bgImage</code></td>
+<td>Swap <code>tan-co</code> for <code>mai-hien</code> and check the brightest area behind the words.</td>
+</tr>
+<tr>
+<td><code>bgShade</code></td>
+<td>Raise it if the words are hard to read. Lower it if the leaves lose detail.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Watch for mistakes.</strong> If only the title turns white, check <code>textColor</code> on the paragraph. Use an <code>Image</code> with <code>alt</code> for an informative photo.</p>
+<h2 id="12-finish-a-complete-page-with-an-invitation">12. Finish a complete page with an invitation <a class="anchor" href="#12-finish-a-complete-page-with-an-invitation" aria-label="#">#</a></h2><p>Keep the three tasks from recipe 2. Add an opening sentence and end by asking for photos. Copy the whole page in one go.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Read from the title through the three cards. The divider should span the row. <strong>Open the contact page</strong> belongs in a separate band below it.</p>
+<p><a class="shot" href="../../hinh/en/code-recipes-12.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-recipes-12.webp" alt="Contact band spanning the row below three cards and a divider" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Full page with contact details</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;contact&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>padding</u>=<s>&quot;36 48 36 48&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;A porch for two&lt;/<b>Heading</b>&gt;
+    &lt;<b>Paragraph</b>&gt;We started with two chairs and a clear path.&lt;/<b>Paragraph</b>&gt;
+    &lt;<b>Grid</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;20&quot;</s>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;2&quot;</s>&gt;Path&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Open the door and mark its swing.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;2&quot;</s>&gt;Seating&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Set two chairs against the wall.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;2&quot;</s>&gt;Shade&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Check how far the sun reaches at noon.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Grid</b>&gt;
+<mark>    &lt;<b>Divider</b> /&gt;</mark>
+<mark>    &lt;<b>Section</b> <u>background</u>=<s>&quot;accent&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Heading</b> <u>level</u>=<s>&quot;2&quot;</s>&gt;What about your porch?&lt;/<b>Heading</b>&gt;</mark>
+<mark>      &lt;<b>Paragraph</b>&gt;Share your measurements and a view from the door.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Open the contact page&lt;/<b>Button</b>&gt;</mark>
+<mark>    &lt;/<b>Section</b>&gt;</mark>
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>The outer section keeps the page inset. <code>Grid</code> ends after the third card. <code>Divider</code> draws a horizontal line by default. Then <code>background=&quot;accent&quot;</code> highlights the contact section. The invitation uses level 2 because the page already has a level 1 title.</p>
+</section><table>
+<thead>
+<tr>
+<th>What to edit</th>
+<th>What to try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Grid</code></td>
+<td>Edit the three tasks from left to right. Keep the line after <code>&lt;/Grid&gt;</code>.</td>
+</tr>
+<tr>
+<td><code>content:lien-he</code></td>
+<td>Choose the contact page and say what to send in the paragraph above the button.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Watch for mistakes.</strong> If the invitation becomes a fourth card, move its entire section below the divider. It belongs to this page alone.</p>
+<h2 id="if-something-looks-wrong">If something looks wrong <a class="anchor" href="#if-something-looks-wrong" aria-label="#">#</a></h2><ul>
+<li><strong>The image is still missing.</strong> Look for <code>asset=&quot;mai-hien&quot;</code> on line 5. Leave off <code>.jpg</code>. On another site, use a file ID from its library.</li>
+<li><strong>Two introductions appear.</strong> Select all the code in the draft and paste one recipe from <code>&lt;Page</code> through <code>&lt;/Page&gt;</code>.</li>
+<li><strong>A menu link goes astray.</strong> Match each letter after <code>#</code> to the <code>id</code> on the right. Give each target a unique ID.</li>
+</ul>
+<aside class="box try"><p class="box-name">Try it</p><p>Paste recipe 7 again. Change <code>href=&quot;#seat&quot;</code> to <code>href=&quot;#chairs&quot;</code> and <code>id=&quot;seat&quot;</code> to <code>id=&quot;chairs&quot;</code>. Preview and click <strong>Place the chairs</strong>. It should target the <strong>Place the chairs</strong> heading and leave <strong>Measure the path</strong> unchanged. If the page fits on screen, check the pair in the code as the page may not scroll.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../code-layout/"><small>Previous</small>Build a service page in source, from one section to three cards</a><a rel="next" href="../command-line/"><small>Next</small>Start and check Miw from the command line</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#find-the-missing-photo-reference">Find the missing photo reference</a></li><li class="h2"><a href="#1-place-a-photo-beside-the-opening-lines">1. Place a photo beside the opening lines</a></li><li class="h2"><a href="#2-turn-three-tasks-into-cards">2. Turn three tasks into cards</a></li><li class="h2"><a href="#3-open-with-a-cover-photo">3. Open with a cover photo</a></li><li class="h2"><a href="#4-highlight-an-invitation-with-a-band-of-colour">4. Highlight an invitation with a band of colour</a></li><li class="h2"><a href="#5-put-measurements-beside-counts">5. Put measurements beside counts</a></li><li class="h2"><a href="#6-bring-new-stories-into-the-notebook">6. Bring new stories into the notebook</a></li><li class="h2"><a href="#7-build-a-side-menu-for-sections">7. Build a side menu for sections</a></li><li class="h2"><a href="#8-compare-three-service-options">8. Compare three service options</a></li><li class="h2"><a href="#9-answer-questions-before-readers-send-photos">9. Answer questions before readers send photos</a></li><li class="h2"><a href="#10-let-readers-enlarge-individual-photos">10. Let readers enlarge individual photos</a></li><li class="h2"><a href="#11-set-white-text-against-palm-leaves">11. Set white text against palm leaves</a></li><li class="h2"><a href="#12-finish-a-complete-page-with-an-invitation">12. Finish a complete page with an invitation</a></li><li class="h2"><a href="#if-something-looks-wrong">If something looks wrong</a></li></ul></aside>
+</div>
+</body>
+</html>

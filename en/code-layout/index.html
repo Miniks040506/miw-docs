@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build a service page in source, from one section to three cards · Miw Guide</title><meta name="description" content="Pair a photo with an invitation, add a grid below it and adjust the spacing for tablets and phones.">
+<link rel="alternate" hreflang="vi" href="../../vi/code-layout/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5r9km0">
+<script src="../../trang.js?my5r9km0" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/code-layout/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colours, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a coloured band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a coloured band to reuse across pages</a></li></ol></li><li><p>Building a whole site</p><ol><li><a href="../choose-a-layout/">Choose a service page layout from 12 examples</a></li><li><a href="../nested-layouts/">Put a list and two cards in one row</a></li><li><a href="../page-templates/">Choose a template for a services page</a></li><li><a href="../menus/">Add Services to the menu and nest a link under it</a></li><li><a href="../header-and-footer/">Keep the menu in view and arrange the footer in columns</a></li><li><a href="../sidebar/">Keep categories in view as readers scroll</a></li><li><a href="../page-with-side-menu/">Build a side menu that jumps to sections</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li></ol></li><li><p>Working in code</p><ol><li><a href="../code-basics/">Write your first post in source and fix three mistakes</a></li><li><a href="../code-tools/">Find and edit text in a page’s source</a></li><li><a href="../code-layout/" aria-current="page">Build a service page in source, from one section to three cards</a></li><li><a href="../code-recipes/">Build a porch notebook with 12 ready-to-use recipes</a></li></ol></li><li><p>Commands and servers</p><ol><li><a href="../command-line/">Start and check Miw from the command line</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Build a service page in source, from one section to three cards</h1><p class="lead">Pair a photo with an invitation, add a grid below it and adjust the spacing for tablets and phones.</p>
+<p>You’ll build a <strong>Porch design</strong> page for Nếp Nhà. Read it from the top down. First comes the title, then a photo beside an invitation and a <strong>Send a porch photo</strong> button. Three steps follow. On a phone, readers see the same parts in the same order.</p>
+<p>Every example under <strong>In code</strong> is a whole page. If <code>&lt;</code> and <code>&gt;</code> are new to you, start with <a href="../code-basics/">your first post in source</a>. Use the sample news site so you have the photo and Contact page.</p>
+<h2 id="create-a-page-with-space-around-the-title">Create a page with space around the title <a class="anchor" href="#create-a-page-with-space-around-the-title" aria-label="#">#</a></h2><p>In the admin menu open <strong>Dashboard</strong> → <strong>New page</strong>. Enter “Porch design” in <strong>Page title</strong>. Leave <strong>Start with</strong> at <strong>A blank page</strong> to skip starter blocks. Set <strong>Template</strong> to <strong>Blank canvas</strong> to see just your content without the site header and footer. Click <strong>Create draft</strong>.</p>
+<p>Click <strong>Source</strong> (1). Click inside the code, press <strong>Ctrl+A</strong>, then <strong>Ctrl+V</strong> to replace it with the example below. Wait for <strong>Saved at</strong> and click <strong>Preview</strong> (2). Repeat for each working example.</p>
+<p><a class="shot" href="../../hinh/en/code-layout-start.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-layout-start.webp" alt="Source (1) and Preview (2) at the top of the editor" loading="lazy" width="907" height="567"></a></p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Find the title (1). It starts 40 pixels from the left edge, with no category above it. Click <strong>Back to editor</strong> (2) after each preview to continue.</p>
+<p><a class="shot" href="../../hinh/en/code-layout-heading.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-layout-heading.webp" alt="Page title (1) and Back to editor (2)" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Page outline</p><pre><code><mark>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;</mark>
+<mark>  &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>padding</u>=<s>&quot;32 40 32 40&quot;</s>&gt;</mark>
+<mark>    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Porch design&lt;/<b>Heading</b>&gt;</mark>
+<mark>  &lt;/<b>Section</b>&gt;</mark>
+<mark>&lt;/<b>Page</b>&gt;</mark></code></pre></div><ol>
+<li><code>Page</code> opens the file. <code>id</code> names it, <code>schemaVersion</code> gives its version and <code>locale</code> sets its language. This is a standalone page, so its content goes directly inside <code>Page</code>.</li>
+<li><code>Section</code> is a box. This one, <code>porch</code>, holds the whole design. <code>padding</code> leaves space inside the box. Read the four numbers clockwise from the top, then right, bottom and left.</li>
+<li><code>Heading</code> at level <code>1</code> is the page title. Replacing all the source also replaces the visible title.</li>
+<li><code>&lt;/Section&gt;</code> closes the box. Insert the next part just before this line to share the title’s margins.</li>
+<li><code>&lt;/Page&gt;</code> ends the file.</li>
+</ol>
+</section><h2 id="split-a-row-into-a-photo-and-an-invitation">Split a row into a photo and an invitation <a class="anchor" href="#split-a-row-into-a-photo-and-an-invitation" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>In <strong>Preview</strong>, the photo on the left takes less room than the text column. On the right, look for a heading, a sentence and a button, in that order. The button opens the sample Contact page. Readers can arrange to send their photo from there.</p>
+<p><a class="shot" href="../../hinh/en/code-layout-columns.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-layout-columns.webp" alt="Photo in the first 45 parts and text and a button in the remaining 55" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Photo and invitation</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>padding</u>=<s>&quot;32 40 32 40&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Porch design&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;45 55&quot;</s> <u>items</u>=<s>&quot;center&quot;</s> <u>gap</u>=<s>&quot;32&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;Two-storey house with deep eaves&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b>&gt;A seat in the shade&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Leave a path to the garden and set the chairs against the wall.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Send a porch photo&lt;/<b>Button</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;/<b>Columns</b>&gt;</mark>
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><ul>
+<li>Line 4 opens <code>Columns</code>. Only this row splits. The title on line 3 still has the full width.</li>
+<li>Line 5 opens the left column. Line 6 selects the file with <code>asset</code>, describes it with <code>alt</code> and uses <code>ratio=&quot;2-1&quot;</code> for a frame twice as wide as it is high. Line 7 closes the column.</li>
+<li>Line 8 opens the right column. Line 9 uses the default heading level <code>2</code>. Line 10 gives the explanation. Line 11 puts the button label between the <code>Button</code> tags. The required <code>href</code> gives the destination. <code>content:</code> precedes the ID of the Contact page.</li>
+<li>Line 12 closes the text column. Line 13 ends the row. The last two lines still close the outer box and the page.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th><a href="../columns/">Columns</a> field</th>
+<th>Default</th>
+<th>When to change it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Columns</td>
+<td>The editor starts with 2</td>
+<td>Put 2 to 4 <code>Section</code> blocks directly inside <code>Columns</code>, one per column</td>
+</tr>
+<tr>
+<td>Column widths <code>widths</code></td>
+<td>Equal</td>
+<td><code>45 55</code> divides the space left after the gap. Use 10 to 90 per column, totalling 100, without % signs</td>
+</tr>
+<tr>
+<td>Gap <code>gap</code></td>
+<td>28 px</td>
+<td>Use 32 to separate text from the photo. The range is 0 to 96 px</td>
+</tr>
+<tr>
+<td>Items <code>items</code></td>
+<td><code>start</code> at the top</td>
+<td><code>center</code> centres the text vertically, <code>end</code> aligns the bottoms and <code>stretch</code> matches box heights</td>
+</tr>
+<tr>
+<td>On phones <code>phone</code></td>
+<td><code>stack</code> puts one below the other</td>
+<td>Use <code>keep</code> only if both sides stay legible side by side</td>
+</tr>
+</tbody>
+</table>
+</section><h2 id="put-three-steps-below-both-columns">Put three steps below both columns <a class="anchor" href="#put-three-steps-below-both-columns" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Find steps 1, 2 and 3 below the photo. Each heading travels with its sentence. If all three crowd into the right column, the grid is inside the text box.</p>
+<p><a class="shot" href="../../hinh/en/code-layout-grid.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-layout-grid.webp" alt="Three steps across the page under both the photo and invitation" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Three steps</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>padding</u>=<s>&quot;32 40 32 40&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Porch design&lt;/<b>Heading</b>&gt;
+    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;45 55&quot;</s> <u>items</u>=<s>&quot;center&quot;</s> <u>gap</u>=<s>&quot;32&quot;</s>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;Two-storey house with deep eaves&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Heading</b>&gt;A seat in the shade&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Leave a path to the garden and set the chairs against the wall.&lt;/<b>Paragraph</b>&gt;
+        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Send a porch photo&lt;/<b>Button</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Columns</b>&gt;
+<mark>    &lt;<b>Grid</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;16&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;1. Measure the path&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Open the door fully.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;2. Place the chairs&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Try two chairs.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;3. Check the shade&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Look again at noon.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;/<b>Grid</b>&gt;</mark>
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><ul>
+<li>Line 14 opens <code>Grid</code> after <code>&lt;/Columns&gt;</code>. The two blocks sit at the same level. <code>columns=&quot;3&quot;</code> makes three equal cells per row. <code>gap=&quot;16&quot;</code> leaves 16 px between them.</li>
+<li>Line 15 opens the first cell. Line 16 names the step at level 3. Line 17 gives the instruction. Line 18 closes the cell, keeping the two together.</li>
+<li>Lines 19–22 do the same for the chairs. Lines 23–26 cover the midday check. Each group opens a box, names the step, gives an instruction and closes the box.</li>
+<li>Line 27 closes the grid, 28 the outer box and 29 the page.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th><a href="../grid/">Grid</a> field</th>
+<th>Default</th>
+<th>When to change it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Columns <code>columns</code></td>
+<td><code>2</code></td>
+<td>Choose <code>1</code> through <code>4</code> or <code>auto</code> to fit the space available</td>
+</tr>
+<tr>
+<td>Gap <code>gap</code></td>
+<td>20 px</td>
+<td>Use 0 to 96 px for both row and column gaps</td>
+</tr>
+<tr>
+<td>Items <code>items</code></td>
+<td><code>stretch</code></td>
+<td>Keep for equal-height backgrounds. The other three choices work as in Columns</td>
+</tr>
+<tr>
+<td>On phones <code>phone</code></td>
+<td><code>1</code></td>
+<td>Set <code>2</code> for a pair of small cells side by side</td>
+</tr>
+<tr>
+<td>Same photo size in every cell <code>crop</code></td>
+<td><code>true</code></td>
+<td>Use <code>false</code> to preserve different proportions. It has no effect on this text-only row</td>
+</tr>
+</tbody>
+</table>
+</section><h2 id="give-each-card-its-own-background">Give each card its own background <a class="anchor" href="#give-each-card-its-own-background" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Look for three pale cards with two white gaps. One long band of colour usually means you styled the whole grid.</p>
+<p><a class="shot" href="../../hinh/en/code-layout-cards.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-layout-cards.webp" alt="Three separately rounded cards with space around the words" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Card backgrounds and padding</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>padding</u>=<s>&quot;32 40 32 40&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Porch design&lt;/<b>Heading</b>&gt;
+    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;45 55&quot;</s> <u>items</u>=<s>&quot;center&quot;</s> <u>gap</u>=<s>&quot;32&quot;</s>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;Two-storey house with deep eaves&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Heading</b>&gt;A seat in the shade&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Leave a path to the garden and set the chairs against the wall.&lt;/<b>Paragraph</b>&gt;
+        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Send a porch photo&lt;/<b>Button</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Columns</b>&gt;
+    &lt;<b>Grid</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;16&quot;</s>&gt;
+<mark>      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;1. Measure the path&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Open the door fully.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+<mark>      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;2. Place the chairs&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Try two chairs.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+<mark>      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;3. Check the shade&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Look again at noon.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Grid</b>&gt;
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Lines 15, 19 and 23 open the three boxes. Change just those lines. Read each one from the background in towards the text.</p>
+<table>
+<thead>
+<tr>
+<th>Style field</th>
+<th>Without an override</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Background <code>bg</code></td>
+<td>A plain section has no fill of its own</td>
+<td><code>tint</code> picks up the site’s pale colour</td>
+</tr>
+<tr>
+<td>Inner spacing <code>padding</code></td>
+<td>Plain boxes follow the site style. A filled section gets 16 px vertically and 20 px horizontally unless overridden</td>
+<td>Four 20s give every edge the same space. Each accepts 0 to 240 px</td>
+</tr>
+<tr>
+<td>Rounded corners <code>radius</code></td>
+<td>Uses the existing style</td>
+<td>12 px rounds all four corners. Use 0 for square corners, up to 200 px for rounder ones</td>
+</tr>
+</tbody>
+</table>
+</section><h2 id="try-a-phone-gap-outside-the-allowed-range">Try a phone gap outside the allowed range <a class="anchor" href="#try-a-phone-gap-outside-the-allowed-range" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Paste the test version. Miw reports <strong>Line 4 · Gap must be a whole number from 0 to 96</strong>. Click <strong>Go to line 4</strong> (1). The hint <strong>Change the value of gapPhone.</strong> points to <code>120</code> (2). Keep <code>gap=&quot;32&quot;</code> and change <code>gapPhone</code> to <code>12</code> with the final example.</p>
+<p><a class="shot" href="../../hinh/en/code-layout-error.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-layout-error.webp" alt="Go to line 4 (1) and the line with an excessive phone gap (2)" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code wrong"><p>Gap out of range</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+<mark>  &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>padding</u>=<s>&quot;32 40 32 40&quot;</s> <u>paddingTablet</u>=<s>&quot;24 24 24 24&quot;</s> <u>paddingPhone</u>=<s>&quot;16 16 16 16&quot;</s>&gt;</mark>
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Porch design&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;45 55&quot;</s> <u>items</u>=<s>&quot;center&quot;</s> <u>gap</u>=<s>&quot;32&quot;</s> <u>gapPhone</u>=<s>&quot;120&quot;</s>&gt;</mark>
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;Two-storey house with deep eaves&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Heading</b>&gt;A seat in the shade&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Leave a path to the garden and set the chairs against the wall.&lt;/<b>Paragraph</b>&gt;
+        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Send a porch photo&lt;/<b>Button</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Columns</b>&gt;
+    &lt;<b>Grid</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;16&quot;</s>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;1. Measure the path&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Open the door fully.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;2. Place the chairs&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Try two chairs.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;3. Check the shade&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Look again at noon.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Grid</b>&gt;
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Line 2 keeps the base padding. <code>paddingTablet</code> sets all sides to 24 px starting at tablet size. <code>paddingPhone</code> sets them to 16 px on phones. Line 4 adds <code>gapPhone</code> just to the photo row. The <code>Phone</code> suffix keeps the same limits as <code>gap</code>.</p>
+<p>Only some fields take <a href="../screen-sizes/">screen size overrides</a>. For padding, a phone with no override uses the tablet value if present, then the base value.</p>
+</section><h2 id="copy-the-complete-page-and-check-three-widths">Copy the complete page and check three widths <a class="anchor" href="#copy-the-complete-page-and-check-three-widths" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Paste the corrected page and click <strong>Preview</strong>. On <strong>Desktop</strong> the photo and text have a 32 px gap. Click <strong>Tablet</strong>.</p>
+<p><a class="shot" href="../../hinh/en/code-layout-wide.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-layout-wide.webp" alt="All three parts on Desktop with Tablet marked above" loading="lazy" width="907" height="567"></a></p>
+<p>At 820 px wide the photo and text are still side by side (1). Click <strong>Phone</strong> (2).</p>
+<p><a class="shot" href="../../hinh/en/code-layout-tablet.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-layout-tablet.webp" alt="The two-column row on a tablet (1) and the Phone button (2)" loading="lazy" width="907" height="567"></a></p>
+<p>At 390 px the photo sits above the text. The 12 px gap now runs vertically. Scroll down to read each card.</p>
+<p><a class="shot" href="../../hinh/en/code-layout-phone.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/code-layout-phone.webp" alt="The photo and text stack above the cards on a phone" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Complete service page</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>padding</u>=<s>&quot;32 40 32 40&quot;</s> <u>paddingTablet</u>=<s>&quot;24 24 24 24&quot;</s> <u>paddingPhone</u>=<s>&quot;16 16 16 16&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Porch design&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;45 55&quot;</s> <u>items</u>=<s>&quot;center&quot;</s> <u>gap</u>=<s>&quot;32&quot;</s> <u>gapPhone</u>=<s>&quot;12&quot;</s>&gt;</mark>
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;Two-storey house with deep eaves&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Heading</b>&gt;A seat in the shade&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Leave a path to the garden and set the chairs against the wall.&lt;/<b>Paragraph</b>&gt;
+        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Send a porch photo&lt;/<b>Button</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Columns</b>&gt;
+    &lt;<b>Grid</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;16&quot;</s>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;1. Measure the path&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Open the door fully.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;2. Place the chairs&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Try two chairs.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;3. Check the shade&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Look again at noon.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Grid</b>&gt;
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Line 4 is fixed. One set of blocks serves all three widths. The two boxes and three cards in the source determine the reading order.</p>
+</section><h2 id="if-something-looks-wrong">If something looks wrong <a class="anchor" href="#if-something-looks-wrong" aria-label="#">#</a></h2><ul>
+<li><strong>Cards sit in the right column.</strong> Move everything from <code>&lt;Grid</code> through <code>&lt;/Grid&gt;</code> after <code>&lt;/Columns&gt;</code> and before the outermost <code>&lt;/Section&gt;</code>.</li>
+<li><strong>A heading and its sentence occupy separate cells.</strong> Put both in one <code>Section</code>. Each direct child of the grid takes a cell.</li>
+<li><strong>A different site lacks the photo or link.</strong> Pick an image and a <a href="../links-and-buttons/">button destination</a> there and read their <code>asset</code> and <code>href</code> in <strong>Source</strong>.</li>
+<li><strong>The site header and footer are missing.</strong> The <a href="../page-templates/">Blank canvas template</a> leaves them out. Choose <strong>Default page</strong> when you need them.</li>
+</ul>
+<aside class="box try"><p class="box-name">Try it</p><p>Click <strong>Back to editor</strong>, replace <code>45 55</code> with <code>60 40</code> on line 4 and click <strong>Preview</strong>. On <strong>Desktop</strong> the photo should now be wider than the text column. The three cards below should still be equally wide.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../code-tools/"><small>Previous</small>Find and edit text in a page’s source</a><a rel="next" href="../code-recipes/"><small>Next</small>Build a porch notebook with 12 ready-to-use recipes</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#create-a-page-with-space-around-the-title">Create a page with space around the title</a></li><li class="h2"><a href="#split-a-row-into-a-photo-and-an-invitation">Split a row into a photo and an invitation</a></li><li class="h2"><a href="#put-three-steps-below-both-columns">Put three steps below both columns</a></li><li class="h2"><a href="#give-each-card-its-own-background">Give each card its own background</a></li><li class="h2"><a href="#try-a-phone-gap-outside-the-allowed-range">Try a phone gap outside the allowed range</a></li><li class="h2"><a href="#copy-the-complete-page-and-check-three-widths">Copy the complete page and check three widths</a></li><li class="h2"><a href="#if-something-looks-wrong">If something looks wrong</a></li></ul></aside>
+</div>
+</body>
+</html>

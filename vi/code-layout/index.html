@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dựng trang Dịch vụ bằng mã, từ một khung đến ba thẻ · Hướng dẫn Miw</title><meta name="description" content="Ghép ảnh với lời mời trong hai cột, đặt lưới bên dưới rồi chỉnh lề riêng cho máy tính bảng và điện thoại.">
+<link rel="alternate" hreflang="en" href="../../en/code-layout/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5r9km0">
+<script src="../../trang.js?my5r9km0" defer></script>
+</head>
+<body data-copy="Chép" data-copied="Đã chép" data-none="Không thấy bài nào khớp.">
+<a class="skip" href="#noi-dung">Tới nội dung</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Mục lục</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Hướng dẫn Miw</a>
+<div class="find"><input type="search" placeholder="Tìm trong hướng dẫn" aria-label="Tìm trong hướng dẫn" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="en" href="../../en/code-layout/">English</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Mục lục"><ol><li><p>Bắt đầu</p><ol><li><a href="../introduction/">Làm quen với Miw và chọn cách viết</a></li><li><a href="../install/">Chạy trang tin Nếp Nhà trên máy của bạn</a></li><li><a href="../tour/">Tìm các nút soạn bài và sắp xếp màn viết</a></li><li><a href="../first-post/">Viết và đăng bài đầu tiên</a></li></ol></li><li><p>Viết nội dung</p><ol><li><a href="../text/">Chia bài thành từng mục và định dạng chữ</a></li><li><a href="../lists-and-tables/">Viết danh sách và lập bảng</a></li><li><a href="../images/">Chèn ảnh, chọn khung cắt và ghép bộ ảnh</a></li><li><a href="../video/">Thêm video từ YouTube hoặc thư viện</a></li><li><a href="../links-and-buttons/">Gắn liên kết vào chữ và sửa nút dẫn sai</a></li></ol></li><li><p>Làm đẹp</p><ol><li><a href="../block-style/">Làm nổi một đoạn văn rồi chép kiểu sang đoạn khác</a></li><li><a href="../size-and-spacing/">Kéo mép khối để đổi chiều rộng, chiều cao và khoảng cách</a></li><li><a href="../site-style/">Đổi màu, phông chữ và góc ảnh cho cả website</a></li></ol></li><li><p>Chia bố cục</p><ol><li><a href="../page-anatomy/">Nhận ra phần nào của trang bạn cần dựng</a></li><li><a href="../columns/">Chia cột để đặt ảnh và chữ cạnh nhau</a></li><li><a href="../grid/">Xếp các thẻ bằng nhau và cho phép bấm cả thẻ</a></li><li><a href="../sections/">Làm ảnh bìa, dải màu và hàng số liệu</a></li><li><a href="../post-lists/">Tạo danh sách bài tự cập nhật theo chuyên mục hoặc thẻ</a></li><li><a href="../free-layout/">Kéo chữ chồng lên một góc ảnh</a></li><li><a href="../screen-sizes/">Đổi cỡ chữ và ẩn đường kẻ trên điện thoại</a></li><li><a href="../patterns/">Lưu một dải màu để dùng lại trên nhiều trang</a></li></ol></li><li><p>Dựng cả website</p><ol><li><a href="../choose-a-layout/">Chọn bố cục cho trang Dịch vụ từ 12 hình mẫu</a></li><li><a href="../nested-layouts/">Đặt danh sách và hai thẻ vào cùng một hàng</a></li><li><a href="../page-templates/">Chọn khung cho trang Dịch vụ</a></li><li><a href="../menus/">Thêm Dịch vụ vào menu và đặt một mục con</a></li><li><a href="../header-and-footer/">Giữ menu trên cùng khi cuộn và chia chân trang thành cột</a></li><li><a href="../sidebar/">Giữ cột chuyên mục bên cạnh bài khi cuộn</a></li><li><a href="../page-with-side-menu/">Làm menu dọc dẫn tới từng mục trong trang</a></li></ol></li><li><p>Thực hành</p><ol><li><a href="../rebuild-a-post/">Dựng lại bài Một mùa hè dưới mái hiên theo ảnh</a></li><li><a href="../build-a-home-page/">Dựng trang chủ Nhà có vườn, vườn có người theo ảnh</a></li></ol></li><li><p>Viết bằng mã</p><ol><li><a href="../code-basics/">Viết bài đầu tiên bằng mã và tự sửa ba lỗi</a></li><li><a href="../code-tools/">Tìm và sửa chữ trong mã của một trang</a></li><li><a href="../code-layout/" aria-current="page">Dựng trang Dịch vụ bằng mã, từ một khung đến ba thẻ</a></li><li><a href="../code-recipes/">Làm sổ tay hiên nhà với 12 công thức chép được ngay</a></li></ol></li><li><p>Lệnh và máy chủ</p><ol><li><a href="../command-line/">Chạy và kiểm tra Miw bằng dòng lệnh</a></li></ol></li><li><p>Tra cứu</p><ol><li><a href="../all-blocks/">Tất cả khối</a></li><li><a href="../all-styles/">Tất cả thuộc tính kiểu</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Dựng trang Dịch vụ bằng mã, từ một khung đến ba thẻ</h1><p class="lead">Ghép ảnh với lời mời trong hai cột, đặt lưới bên dưới rồi chỉnh lề riêng cho máy tính bảng và điện thoại.</p>
+<p>Bạn sẽ làm trang <strong>Dịch vụ làm hiên</strong> của Nếp Nhà. Hãy đọc trang từ trên xuống. Đầu tiên là tên trang. Tiếp theo là hàng ảnh và chữ có nút <strong>Gửi ảnh hiên nhà</strong>. Cuối cùng là ba việc cần làm. Trên điện thoại, cả ba phần vẫn đọc theo thứ tự ấy.</p>
+<p>Mỗi đoạn ở tab <strong>Bằng mã</strong> là một trang đầy đủ. Nếu chưa quen với dấu <code>&lt;</code> và <code>&gt;</code>, đọc <a href="../code-basics/">bài đầu về mã</a> trước. Dùng website tin mẫu để có sẵn ảnh và trang Liên hệ.</p>
+<h2 id="tao-trang-va-chua-le-quanh-tieu-de">Tạo trang và chừa lề quanh tiêu đề <a class="anchor" href="#tao-trang-va-chua-le-quanh-tieu-de" aria-label="#">#</a></h2><p>Trong quản trị, mở <strong>Tổng quan</strong> → <strong>Trang mới</strong>. Gõ “Dịch vụ làm hiên” vào <strong>Tên trang</strong>. Giữ <strong>Bắt đầu từ</strong> ở <strong>Trang trống</strong> để không chèn sẵn khối mẫu. Đặt <strong>Mẫu trang</strong> thành <strong>Trang trắng</strong> để xem riêng nội dung, không kèm đầu và chân website. Bấm <strong>Tạo bản nháp</strong>.</p>
+<p>Bấm <strong>Mã nguồn</strong> (1). Bấm trong mã, nhấn <strong>Ctrl+A</strong> rồi <strong>Ctrl+V</strong> để thay toàn bộ bằng ví dụ dưới đây. Đợi <strong>Đã lưu lúc</strong> rồi bấm <strong>Xem trước</strong> (2). Lặp lại cách này ở mỗi bước có mã đúng.</p>
+<p><a class="shot" href="../../hinh/vi/code-layout-start.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-layout-start.webp" alt="Mã nguồn (1) và Xem trước (2) trên thanh đầu màn viết" loading="lazy" width="907" height="567"></a></p>
+<section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Tìm tên trang (1). Chữ cách mép trái 40 điểm ảnh. Không có dòng chuyên mục phía trên. Bấm <strong>Về màn viết</strong> (2) để làm tiếp sau mỗi lần xem.</p>
+<p><a class="shot" href="../../hinh/vi/code-layout-heading.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-layout-heading.webp" alt="Tên trang (1) và nút Về màn viết (2)" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><div class="code"><p>Khung trang</p><pre><code><mark>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;</mark>
+<mark>  &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>padding</u>=<s>&quot;32 40 32 40&quot;</s>&gt;</mark>
+<mark>    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Dịch vụ làm hiên&lt;/<b>Heading</b>&gt;</mark>
+<mark>  &lt;/<b>Section</b>&gt;</mark>
+<mark>&lt;/<b>Page</b>&gt;</mark></code></pre></div><ol>
+<li><code>Page</code> mở tệp. <code>id</code> là mã riêng, <code>schemaVersion</code> là phiên bản và <code>locale</code> là ngôn ngữ. Đây là trang đơn nên ta đặt nội dung thẳng trong <code>Page</code>.</li>
+<li><code>Section</code> là <strong>Vùng chứa</strong>. Hãy hình dung một hộp lớn tên <code>porch</code> ôm cả trang. <code>padding</code> chừa chỗ bên trong hộp. Đọc bốn số theo chiều kim đồng hồ, từ trên qua phải, xuống dưới rồi sang trái.</li>
+<li><code>Heading</code> cấp <code>1</code> là tên trang. Khi thay cả mã, bạn cũng thay tên hiện trên trang.</li>
+<li><code>&lt;/Section&gt;</code> đóng hộp. Muốn phần sau cùng lề với tên trang, thêm nó ngay trước dòng này.</li>
+<li><code>&lt;/Page&gt;</code> kết thúc tệp.</li>
+</ol>
+</section><h2 id="chia-mot-hang-thanh-anh-va-loi-moi">Chia một hàng thành ảnh và lời mời <a class="anchor" href="#chia-mot-hang-thanh-anh-va-loi-moi" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Trong <strong>Xem trước</strong>, ảnh bên trái hẹp hơn cột chữ. Nhìn từ trên xuống bên phải, bạn phải thấy tiêu đề nhỏ, một câu và một nút. Nút dẫn đến trang Liên hệ của Nếp Nhà. Việc gửi ảnh diễn ra sau khi liên hệ, nút này chỉ mở trang.</p>
+<p><a class="shot" href="../../hinh/vi/code-layout-columns.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-layout-columns.webp" alt="Ảnh chiếm 45 phần, chữ và nút chiếm 55 phần còn lại" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><div class="code"><p>Ảnh và lời mời</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;
+  &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>padding</u>=<s>&quot;32 40 32 40&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Dịch vụ làm hiên&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;45 55&quot;</s> <u>items</u>=<s>&quot;center&quot;</s> <u>gap</u>=<s>&quot;32&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;Nhà hai tầng với mái hiên rộng&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b>&gt;Một góc ngồi tránh nắng&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Chừa lối từ cửa ra vườn, kê ghế sát tường.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Gửi ảnh hiên nhà&lt;/<b>Button</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;/<b>Columns</b>&gt;</mark>
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><ul>
+<li>Dòng 4 mở <code>Columns</code>. Ta chỉ chia hàng này. Tên trang ở dòng 3 vẫn đủ chiều ngang.</li>
+<li>Dòng 5 mở cột trái. Dòng 6 chọn ảnh bằng <code>asset</code>, mô tả bằng <code>alt</code> và đặt <code>ratio=&quot;2-1&quot;</code> để khung rộng gấp đôi chiều cao. Dòng 7 đóng cột trái.</li>
+<li>Dòng 8 mở cột phải. Dòng 9 dùng cấp mặc định <code>2</code>. Dòng 10 là câu giải thích. Dòng 11 đặt chữ của nút giữa hai thẻ <code>Button</code>. <code>href</code> là đích bắt buộc. <code>content:</code> đứng trước mã trang Liên hệ.</li>
+<li>Dòng 12 đóng cột chữ. Dòng 13 đóng cả hàng. Hai dòng cuối vẫn đóng hộp lớn và trang.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Ô của <a href="../columns/">Cột</a></th>
+<th>Mặc định</th>
+<th>Chọn khi nào</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Số cột</td>
+<td>Thêm bằng giao diện được 2</td>
+<td>Viết 2 đến 4 <code>Section</code> trực tiếp trong <code>Columns</code>, mỗi hộp là một cột</td>
+</tr>
+<tr>
+<td>Bề rộng các cột <code>widths</code></td>
+<td>Chia đều</td>
+<td><code>45 55</code> chia phần còn lại sau khi trừ khe. Mỗi số từ 10 đến 90, tổng 100, không có dấu %</td>
+</tr>
+<tr>
+<td>Khoảng cách <code>gap</code></td>
+<td>28 px</td>
+<td>Chọn 32 để tách chữ khỏi ảnh, từ 0 đến 96 px</td>
+</tr>
+<tr>
+<td>Canh dọc <code>items</code></td>
+<td><code>start</code> ở trên</td>
+<td><code>center</code> đưa chữ ra giữa, <code>end</code> xuống dưới, <code>stretch</code> kéo các hộp cao bằng nhau</td>
+</tr>
+<tr>
+<td>Trên điện thoại <code>phone</code></td>
+<td><code>stack</code> xếp dọc</td>
+<td>Chỉ giữ ngang bằng <code>keep</code> nếu cả hai bên vẫn dễ đọc</td>
+</tr>
+</tbody>
+</table>
+</section><h2 id="dat-ba-viec-ben-duoi-ca-hai-cot">Đặt ba việc bên dưới cả hai cột <a class="anchor" href="#dat-ba-viec-ben-duoi-ca-hai-cot" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Nhìn hàng số 1, 2, 3 dưới ảnh. Mỗi tên việc đi cùng một câu. Nếu cả ba chen bên phải ảnh, bạn đã đặt lưới trong cột chữ.</p>
+<p><a class="shot" href="../../hinh/vi/code-layout-grid.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-layout-grid.webp" alt="Ba việc trải ngang dưới cả ảnh lẫn lời mời" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><div class="code"><p>Ba việc cần làm</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;
+  &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>padding</u>=<s>&quot;32 40 32 40&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Dịch vụ làm hiên&lt;/<b>Heading</b>&gt;
+    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;45 55&quot;</s> <u>items</u>=<s>&quot;center&quot;</s> <u>gap</u>=<s>&quot;32&quot;</s>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;Nhà hai tầng với mái hiên rộng&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Heading</b>&gt;Một góc ngồi tránh nắng&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Chừa lối từ cửa ra vườn, kê ghế sát tường.&lt;/<b>Paragraph</b>&gt;
+        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Gửi ảnh hiên nhà&lt;/<b>Button</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Columns</b>&gt;
+<mark>    &lt;<b>Grid</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;16&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;1. Đo lối đi&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Mở hết cánh cửa.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;2. Chọn chỗ ngồi&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Kê thử hai ghế.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;3. Thử bóng râm&lt;/<b>Heading</b>&gt;</mark>
+<mark>        &lt;<b>Paragraph</b>&gt;Xem lại lúc trưa.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;/<b>Grid</b>&gt;</mark>
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><ul>
+<li>Dòng 14 mở <code>Grid</code> sau <code>&lt;/Columns&gt;</code>. Hai khối đứng cùng cấp. <code>columns=&quot;3&quot;</code> chia hàng thành ba ô bằng nhau. <code>gap=&quot;16&quot;</code> chừa 16 px giữa các ô.</li>
+<li>Dòng 15 mở ô đầu. Dòng 16 ghi tên việc ở cấp 3. Dòng 17 hướng dẫn làm. Dòng 18 đóng ô để tên và câu đi chung.</li>
+<li>Dòng 19–22 làm tương tự cho hai ghế. Dòng 23–26 là lần kiểm tra lúc trưa. Mỗi nhóm lần lượt mở hộp, đặt tên, viết câu rồi đóng hộp.</li>
+<li>Dòng 27 đóng lưới, 28 đóng hộp lớn, 29 đóng trang.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Ô của <a href="../grid/">Lưới</a></th>
+<th>Mặc định</th>
+<th>Chọn khi nào</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Số cột <code>columns</code></td>
+<td><code>2</code></td>
+<td>Chọn <code>1</code> đến <code>4</code> hoặc <code>auto</code> để Miw tự tính theo chỗ còn trống</td>
+</tr>
+<tr>
+<td>Khoảng cách <code>gap</code></td>
+<td>20 px</td>
+<td>Dùng 0 đến 96 px cho cả khe ngang lẫn dọc</td>
+</tr>
+<tr>
+<td>Canh dọc <code>items</code></td>
+<td><code>stretch</code></td>
+<td>Giữ để nền các ô cao bằng nhau. Ba cách khác giống Cột</td>
+</tr>
+<tr>
+<td>Trên điện thoại <code>phone</code></td>
+<td><code>1</code></td>
+<td>Đặt <code>2</code> nếu muốn hai ô nhỏ cạnh nhau</td>
+</tr>
+<tr>
+<td>Ảnh trong các ô cùng cỡ <code>crop</code></td>
+<td><code>true</code></td>
+<td>Chọn <code>false</code> nếu cần giữ tỷ lệ riêng của ảnh. Hàng này chỉ có chữ nên không đổi</td>
+</tr>
+</tbody>
+</table>
+</section><h2 id="to-nen-tung-the">Tô nền từng thẻ <a class="anchor" href="#to-nen-tung-the" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Tìm ba mảng màu nhạt. Giữa chúng vẫn có hai khe trắng. Nếu chỉ có một mảng màu dài, kiểm tra xem bạn có tô nhầm cả lưới hay không.</p>
+<p><a class="shot" href="../../hinh/vi/code-layout-cards.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-layout-cards.webp" alt="Ba hộp bo góc riêng và chữ cách mép nền" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><div class="code"><p>Nền và lề trong</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;
+  &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>padding</u>=<s>&quot;32 40 32 40&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Dịch vụ làm hiên&lt;/<b>Heading</b>&gt;
+    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;45 55&quot;</s> <u>items</u>=<s>&quot;center&quot;</s> <u>gap</u>=<s>&quot;32&quot;</s>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;Nhà hai tầng với mái hiên rộng&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Heading</b>&gt;Một góc ngồi tránh nắng&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Chừa lối từ cửa ra vườn, kê ghế sát tường.&lt;/<b>Paragraph</b>&gt;
+        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Gửi ảnh hiên nhà&lt;/<b>Button</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Columns</b>&gt;
+    &lt;<b>Grid</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;16&quot;</s>&gt;
+<mark>      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;1. Đo lối đi&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Mở hết cánh cửa.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+<mark>      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;2. Chọn chỗ ngồi&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Kê thử hai ghế.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+<mark>      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;3. Thử bóng râm&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Xem lại lúc trưa.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Grid</b>&gt;
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Dòng 15, 19 và 23 là ba thẻ mở của ba hộp. Chỉ đổi ba dòng này. Thử đọc từ nền vào tới chữ.</p>
+<table>
+<thead>
+<tr>
+<th>Ô trong Kiểu</th>
+<th>Nếu không đặt riêng</th>
+<th>Tác dụng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Màu nền <code>bg</code></td>
+<td>Hộp thường không có nền riêng</td>
+<td><code>tint</code> lấy màu nhạt chung của website</td>
+</tr>
+<tr>
+<td>Khoảng cách trong <code>padding</code></td>
+<td>Hộp thường để kiểu chung quyết định. Hộp có nền được chừa sẵn 16 px dọc và 20 px ngang nếu không có kiểu khác</td>
+<td>Bốn số 20 chừa đều bốn cạnh. Mỗi số từ 0 đến 240 px</td>
+</tr>
+<tr>
+<td>Bo góc <code>radius</code></td>
+<td>Không ghi đè kiểu chung</td>
+<td>12 px làm mềm bốn góc. Dùng 0 cho góc vuông, tối đa 200 px</td>
+</tr>
+</tbody>
+</table>
+</section><h2 id="thu-mot-khoang-cach-sai-tren-dien-thoai">Thử một khoảng cách sai trên điện thoại <a class="anchor" href="#thu-mot-khoang-cach-sai-tren-dien-thoai" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Dán bản thử. Miw báo <strong>Dòng 4 · Khoảng cách phải là số nguyên từ 0 đến 96</strong>. Bấm <strong>Đến dòng 4</strong> (1). Lời nhắc <strong>Đổi giá trị của gapPhone.</strong> chỉ đúng số <code>120</code> (2). Giữ <code>gap=&quot;32&quot;</code>, sửa <code>gapPhone</code> thành <code>12</code> bằng bản cuối.</p>
+<p><a class="shot" href="../../hinh/vi/code-layout-error.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-layout-error.webp" alt="Đến dòng 4 (1) và dòng có gapPhone quá lớn (2)" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><div class="code wrong"><p>Khoảng cách quá lớn</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;
+<mark>  &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>padding</u>=<s>&quot;32 40 32 40&quot;</s> <u>paddingTablet</u>=<s>&quot;24 24 24 24&quot;</s> <u>paddingPhone</u>=<s>&quot;16 16 16 16&quot;</s>&gt;</mark>
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Dịch vụ làm hiên&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;45 55&quot;</s> <u>items</u>=<s>&quot;center&quot;</s> <u>gap</u>=<s>&quot;32&quot;</s> <u>gapPhone</u>=<s>&quot;120&quot;</s>&gt;</mark>
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;Nhà hai tầng với mái hiên rộng&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Heading</b>&gt;Một góc ngồi tránh nắng&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Chừa lối từ cửa ra vườn, kê ghế sát tường.&lt;/<b>Paragraph</b>&gt;
+        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Gửi ảnh hiên nhà&lt;/<b>Button</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Columns</b>&gt;
+    &lt;<b>Grid</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;16&quot;</s>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;1. Đo lối đi&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Mở hết cánh cửa.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;2. Chọn chỗ ngồi&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Kê thử hai ghế.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;3. Thử bóng râm&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Xem lại lúc trưa.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Grid</b>&gt;
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Dòng 2 giữ lề chung. <code>paddingTablet</code> thay bốn cạnh bằng 24 px từ cỡ máy tính bảng. <code>paddingPhone</code> đặt lại cả bốn cạnh còn 16 px ở cỡ điện thoại. Dòng 4 thêm <code>gapPhone</code> cho riêng hàng ảnh và chữ. Thêm đuôi <code>Phone</code> không làm thay đổi giới hạn của <code>gap</code>.</p>
+<p>Chỉ một số ô có cách chỉnh theo <a href="../screen-sizes/">cỡ màn hình</a>. Với lề trong, nếu bỏ giá trị điện thoại, máy nhỏ tiếp tục dùng giá trị máy tính bảng nếu có, rồi mới đến giá trị chung.</p>
+</section><h2 id="chep-ca-trang-va-kiem-tra-ba-co">Chép cả trang và kiểm tra ba cỡ <a class="anchor" href="#chep-ca-trang-va-kiem-tra-ba-co" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Dán bản đúng rồi bấm <strong>Xem trước</strong>. Ở <strong>Máy tính</strong>, ảnh và chữ cách nhau 32 px. Bấm <strong>Máy tính bảng</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/code-layout-wide.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-layout-wide.webp" alt="Trang đủ ba phần trên máy tính với nút Máy tính bảng ở thanh trên" loading="lazy" width="907" height="567"></a></p>
+<p>Ở bề rộng 820 px, ảnh và chữ vẫn đứng cạnh nhau (1). Bấm <strong>Điện thoại</strong> (2).</p>
+<p><a class="shot" href="../../hinh/vi/code-layout-tablet.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-layout-tablet.webp" alt="Hàng hai cột ở máy tính bảng (1) và nút Điện thoại (2)" loading="lazy" width="907" height="567"></a></p>
+<p>Ở 390 px, ảnh ở trên chữ. Khe 12 px bây giờ nằm theo chiều dọc. Cuộn xuống để đọc từng thẻ.</p>
+<p><a class="shot" href="../../hinh/vi/code-layout-phone.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/code-layout-phone.webp" alt="Hàng ảnh và chữ xếp dọc bên trên từng thẻ trên điện thoại" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><div class="code"><p>Cả trang Dịch vụ</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;
+  &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>padding</u>=<s>&quot;32 40 32 40&quot;</s> <u>paddingTablet</u>=<s>&quot;24 24 24 24&quot;</s> <u>paddingPhone</u>=<s>&quot;16 16 16 16&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Dịch vụ làm hiên&lt;/<b>Heading</b>&gt;
+<mark>    &lt;<b>Columns</b> <u>widths</u>=<s>&quot;45 55&quot;</s> <u>items</u>=<s>&quot;center&quot;</s> <u>gap</u>=<s>&quot;32&quot;</s> <u>gapPhone</u>=<s>&quot;12&quot;</s>&gt;</mark>
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;Nhà hai tầng với mái hiên rộng&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b>&gt;
+        &lt;<b>Heading</b>&gt;Một góc ngồi tránh nắng&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Chừa lối từ cửa ra vườn, kê ghế sát tường.&lt;/<b>Paragraph</b>&gt;
+        &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Gửi ảnh hiên nhà&lt;/<b>Button</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Columns</b>&gt;
+    &lt;<b>Grid</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;16&quot;</s>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;1. Đo lối đi&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Mở hết cánh cửa.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;2. Chọn chỗ ngồi&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Kê thử hai ghế.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+      &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;
+        &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;3. Thử bóng râm&lt;/<b>Heading</b>&gt;
+        &lt;<b>Paragraph</b>&gt;Xem lại lúc trưa.&lt;/<b>Paragraph</b>&gt;
+      &lt;/<b>Section</b>&gt;
+    &lt;/<b>Grid</b>&gt;
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Dòng 4 đã sửa. Không cần chép thêm một bộ khối cho điện thoại. Thứ tự đọc lấy ngay từ hai hộp và ba thẻ trong mã.</p>
+</section><h2 id="khi-khong-nhu-y">Khi không như ý <a class="anchor" href="#khi-khong-nhu-y" aria-label="#">#</a></h2><ul>
+<li><strong>Thẻ nằm trong cột phải.</strong> Chuyển cả đoạn từ <code>&lt;Grid</code> đến <code>&lt;/Grid&gt;</code> ra sau <code>&lt;/Columns&gt;</code>, vẫn trước <code>&lt;/Section&gt;</code> ngoài cùng.</li>
+<li><strong>Tên việc và câu nằm ở hai ô.</strong> Bao cả hai trong cùng một <code>Section</code>. Mỗi con trực tiếp của lưới chiếm một ô.</li>
+<li><strong>Trang khác thiếu ảnh hoặc nút dẫn sai.</strong> Chọn lại ảnh và <a href="../links-and-buttons/">đích của nút</a> trên website đó rồi lấy <code>asset</code> và <code>href</code> trong <strong>Mã nguồn</strong>.</li>
+<li><strong>Thiếu đầu và chân website.</strong> Đây là cách <a href="../page-templates/">mẫu Trang trắng</a> hoạt động. Chọn <strong>Trang mặc định</strong> nếu cần hai phần này.</li>
+</ul>
+<aside class="box try"><p class="box-name">Tự làm</p><p>Bấm <strong>Về màn viết</strong>, đổi <code>45 55</code> thành <code>60 40</code> trên dòng 4 rồi <strong>Xem trước</strong>. Ở <strong>Máy tính</strong>, ảnh phải rộng hơn phần chữ, còn ba thẻ bên dưới vẫn rộng bằng nhau.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../code-tools/"><small>Bài trước</small>Tìm và sửa chữ trong mã của một trang</a><a rel="next" href="../code-recipes/"><small>Bài tiếp</small>Làm sổ tay hiên nhà với 12 công thức chép được ngay</a></nav></main>
+<aside class="inside"><p>Trong bài này</p><ul><li class="h2"><a href="#tao-trang-va-chua-le-quanh-tieu-de">Tạo trang và chừa lề quanh tiêu đề</a></li><li class="h2"><a href="#chia-mot-hang-thanh-anh-va-loi-moi">Chia một hàng thành ảnh và lời mời</a></li><li class="h2"><a href="#dat-ba-viec-ben-duoi-ca-hai-cot">Đặt ba việc bên dưới cả hai cột</a></li><li class="h2"><a href="#to-nen-tung-the">Tô nền từng thẻ</a></li><li class="h2"><a href="#thu-mot-khoang-cach-sai-tren-dien-thoai">Thử một khoảng cách sai trên điện thoại</a></li><li class="h2"><a href="#chep-ca-trang-va-kiem-tra-ba-co">Chép cả trang và kiểm tra ba cỡ</a></li><li class="h2"><a href="#khi-khong-nhu-y">Khi không như ý</a></li></ul></aside>
+</div>
+</body>
+</html>
