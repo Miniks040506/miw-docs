@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting · Miw Guide</title><meta name="description" content="Find the message you're seeing, why it's there and what to click. Includes how to keep your text while offline and how to read source errors.">
+<link rel="alternate" hreflang="vi" href="../../vi/troubleshooting/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5vv2lj">
+<script src="../../trang.js?my5vv2lj" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/troubleshooting/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colors, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a colored band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a colored band to reuse across pages</a></li></ol></li><li><p>Building a whole site</p><ol><li><a href="../choose-a-layout/">Choose a service page layout from 12 examples</a></li><li><a href="../nested-layouts/">Put a list and two cards in one row</a></li><li><a href="../plan-a-site/">Sketch the page tree, then build a Services area</a></li><li><a href="../page-templates/">Choose a template for a services page</a></li><li><a href="../menus/">Add Services to the menu and nest a link under it</a></li><li><a href="../header-and-footer/">Keep the menu in view and arrange the footer in columns</a></li><li><a href="../sidebar/">Keep categories in view as readers scroll</a></li><li><a href="../page-with-side-menu/">Build a side menu that jumps to sections</a></li><li><a href="../site-parts/">Edit the post, category, search and 404 pages</a></li><li><a href="../categories-and-tags/">File posts in categories and add tags</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li><li><a href="../build-a-full-site/">Build a whole site with menus and a side menu</a></li></ol></li><li><p>Managing the site</p><ol><li><a href="../media-library/">The media library</a></li><li><a href="../people/">People and roles</a></li></ol></li><li><p>Publishing</p><ol><li><a href="../check-and-publish/">Check, publish and update a post</a></li><li><a href="../schedule/">Schedule a post and use the calendar</a></li><li><a href="../review/">Submit and review posts</a></li><li><a href="../private-posts/">Private posts and passwords</a></li><li><a href="../search-and-sharing/">Search and sharing</a></li><li><a href="../history/">History and recovery</a></li></ol></li><li><p>Working in code</p><ol><li><a href="../code-basics/">Write your first post in source and fix three mistakes</a></li><li><a href="../code-tools/">Find and edit text in a page’s source</a></li><li><a href="../code-layout/">Build a service page in source, from one section to three cards</a></li><li><a href="../code-recipes/">Build a porch notebook with 12 ready-to-use recipes</a></li><li><a href="../import-and-export/">Bring content in and take it out</a></li></ol></li><li><p>Commands and servers</p><ol><li><a href="../command-line/">Start and check Miw from the command line</a></li><li><a href="../run-a-site/">Run Miw on a server</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li><li><a href="../shortcuts/">Keyboard shortcuts</a></li><li><a href="../troubleshooting/" aria-current="page">Troubleshooting</a></li><li><a href="../glossary/">Glossary</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Troubleshooting</h1><p class="lead">Find the message you're seeing, why it's there and what to click. Includes how to keep your text while offline and how to read source errors.</p>
+<p>Press <strong>Ctrl+F</strong> on this page and type the message you see, or use the search box at the top.</p>
+<h2 id="the-post-isn-t-saving">The post isn't saving <a class="anchor" href="#the-post-isn-t-saving" aria-label="#">#</a></h2><p>Miw saves as you type. The status is at the top, next to <strong>Preview</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>You see</th>
+<th>It means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Saved at …</strong></td>
+<td>Everything is on the server</td>
+<td>Nothing</td>
+</tr>
+<tr>
+<td><strong>Offline. Kept on this device</strong></td>
+<td>No connection, but the text is in this browser</td>
+<td>Keep writing. Miw sends it when you're back online</td>
+</tr>
+<tr>
+<td><strong>Not saved. Trying again…</strong></td>
+<td>The browser can't keep it on this device</td>
+<td><strong>Don't close the tab.</strong> Click the message to copy or download the post</td>
+</tr>
+<tr>
+<td><strong>Signed out. Not on the server</strong></td>
+<td>Your session ended</td>
+<td>Sign in on another tab, then come back</td>
+</tr>
+<tr>
+<td><strong>Changed elsewhere</strong></td>
+<td>The post was edited in another tab or by someone else</td>
+<td>Click it to compare the two versions and choose</td>
+</tr>
+<tr>
+<td><strong>Needs fixing</strong></td>
+<td>The source has an error</td>
+<td>See <a href="#errors-in-source">errors in source</a></td>
+</tr>
+<tr>
+<td><strong>Read only</strong></td>
+<td>You can't edit this post</td>
+<td>Ask the author or the site owner</td>
+</tr>
+<tr>
+<td><strong>Not saved: the post is too large</strong></td>
+<td>The post is over the limit</td>
+<td>Copy it out and split it into several posts</td>
+</tr>
+<tr>
+<td><strong>Not saved: your role cannot edit this</strong></td>
+<td>Your role has just changed</td>
+<td>Download the post, then ask the site owner</td>
+</tr>
+</tbody>
+</table>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click the status to open <strong>Draft recovery</strong>.</p>
+<p><a class="shot" href="../../hinh/en/troubleshooting-offline.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/troubleshooting-offline.webp" alt="The gold status message while offline" loading="lazy" width="907" height="567"></a></p>
+<p>Click <strong>Copy my draft</strong> (1) to paste it somewhere else, or <strong>Download my draft</strong> (2) to keep a file, just in case.</p>
+<p><a class="shot" href="../../hinh/en/troubleshooting-recovery.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/troubleshooting-recovery.webp" alt="Copy my draft (1) and Download my draft (2)" loading="lazy" width="907" height="567"></a></p>
+</section><h2 id="errors-in-source">Errors in source <a class="anchor" href="#errors-in-source" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Below the source is a message with the line, the problem and the fix (1). Click <strong>Go to line …</strong> (2) to jump to the spot (3). Fix the <strong>first</strong> error first, because it often causes the others.</p>
+<p><a class="shot" href="../../hinh/en/troubleshooting-source.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/troubleshooting-source.webp" alt="The error message (1), the go to line button (2) and the wrong line (3)" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>Wrong, because the opening and closing tags differ:</p>
+<div class="code wrong"><p>Wrong on line 3</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;page&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Chairs on the porch&lt;/<b>Heading</b>&gt;
+<mark>  &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;wood&quot;</s>&gt;Wooden chairs stay under the roof.&lt;/<b>Intro</b>&gt;</mark>
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Right:</p>
+<div class="code"><p>Fixed</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;page&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Chairs on the porch&lt;/<b>Heading</b>&gt;
+<mark>  &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;wood&quot;</s>&gt;Wooden chairs stay under the roof.&lt;/<b>Paragraph</b>&gt;</mark>
+&lt;/<b>Page</b>&gt;</code></pre></div></section><table>
+<thead>
+<tr>
+<th>Message</th>
+<th>How to fix it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mismatched closing tag</strong></td>
+<td>Give the closing tag the same name as the opening tag</td>
+</tr>
+<tr>
+<td><strong>… is not closed</strong></td>
+<td>Add the closing tag at the end of the block</td>
+</tr>
+<tr>
+<td><strong>Unfinished tag</strong></td>
+<td>Add <code>&gt;</code>. To show a <code>&lt;</code> sign, type <code>&amp;lt;</code></td>
+</tr>
+<tr>
+<td><strong>Value needs quotes</strong></td>
+<td>Write <code>level=&quot;2&quot;</code>, not <code>level=2</code></td>
+</tr>
+<tr>
+<td><strong>Missing closing quote</strong></td>
+<td>Add <code>&quot;</code> at the end of the value</td>
+</tr>
+<tr>
+<td><strong>… has no attribute …</strong></td>
+<td>A typo, or the block doesn't have it. Look in <a href="../all-blocks/">All blocks</a></td>
+</tr>
+<tr>
+<td><strong>… needs …</strong></td>
+<td>Add the required attribute, such as <code>asset</code> on an image</td>
+</tr>
+<tr>
+<td><strong>… this value is not available</strong></td>
+<td>Choose one of the values the message lists</td>
+</tr>
+<tr>
+<td><strong>… must be a whole number from … to …</strong></td>
+<td>Leave out units like <code>px</code> or <code>%</code> and stay in the range</td>
+</tr>
+<tr>
+<td><strong>… this is not a color</strong></td>
+<td>Write <code>#0B6B50</code> or a website color such as <code>accent</code></td>
+</tr>
+<tr>
+<td><strong>ID … is already used</strong></td>
+<td>Change one of the two <code>id</code>s. This often happens after copying a block</td>
+</tr>
+<tr>
+<td><strong>… cannot be inside …</strong></td>
+<td>Move the block out. For example, <code>Columns</code> only takes <code>Section</code></td>
+</tr>
+<tr>
+<td><strong>Text directly inside …</strong></td>
+<td>Wrap the text in <code>&lt;Paragraph&gt;</code></td>
+</tr>
+<tr>
+<td><strong>Lone &amp; sign</strong></td>
+<td>Type <code>&amp;amp;</code></td>
+</tr>
+<tr>
+<td><strong>This link is not allowed</strong></td>
+<td>Start it with <code>https://</code>, <code>/</code>, <code>#</code>, <code>mailto:</code> or <code>tel:</code></td>
+</tr>
+<tr>
+<td><strong>Blocks are nested too deeply</strong></td>
+<td>Remove boxes you don't need</td>
+</tr>
+<tr>
+<td><strong>No package for …</strong></td>
+<td>An unknown block is kept, but readers don't see it. Check the tag name</td>
+</tr>
+</tbody>
+</table>
+<p>If you can't fix it, click <strong>Restore saved version</strong> to go back to the last correct one.</p>
+<h2 id="signing-in">Signing in <a class="anchor" href="#signing-in" aria-label="#">#</a></h2><table>
+<thead>
+<tr>
+<th>You see</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The username or password is not correct.</strong></td>
+<td>Check Caps Lock and your keyboard language. If it still fails, click <strong>Forgot password?</strong></td>
+</tr>
+<tr>
+<td><strong>That code is not correct or has expired.</strong></td>
+<td>Wait for the next code. Your phone's clock must be set automatically. If you've lost the phone, click <strong>Use a backup code</strong></td>
+</tr>
+<tr>
+<td><strong>Too many attempts.</strong></td>
+<td>Wait 15 minutes</td>
+</tr>
+<tr>
+<td><strong>This account is suspended.</strong></td>
+<td>Ask the site owner</td>
+</tr>
+<tr>
+<td><strong>This link has expired or was already used.</strong></td>
+<td>Ask for a new link. Each one works once</td>
+</tr>
+<tr>
+<td>The password reset email never arrives</td>
+<td>Look in spam. The site may not have email set up</td>
+</tr>
+</tbody>
+</table>
+<p>A site owner who is locked out can get a link on the server with <code>sudo miw owner recover</code>. See <a href="../run-a-site/">Run Miw on a server</a>.</p>
+<h2 id="it-s-published-but-the-site-looks-wrong">It's published, but the site looks wrong <a class="anchor" href="#it-s-published-but-the-site-looks-wrong" aria-label="#">#</a></h2><table>
+<thead>
+<tr>
+<th>What happens</th>
+<th>Why, and what to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Readers see that the site isn't open</td>
+<td>Turn on <strong>Open the site to readers</strong> in <strong>Settings</strong></td>
+</tr>
+<tr>
+<td>The post still shows the old version</td>
+<td>Click <strong>Update</strong>, wait a few seconds, then press <strong>Ctrl+F5</strong></td>
+</tr>
+<tr>
+<td>The post isn't found</td>
+<td>It's still a draft, it's private, or its parent page isn't published</td>
+</tr>
+<tr>
+<td>There's no <strong>Publish</strong> button</td>
+<td>You're an author, so click <strong>Submit for review</strong>. See <a href="../review/">Submit and review posts</a></td>
+</tr>
+<tr>
+<td>A new page isn't in the menu</td>
+<td>Publishing doesn't add a page to the menu. See <a href="../menus/">menus</a></td>
+</tr>
+<tr>
+<td>The sidebar is empty or missing</td>
+<td>The template has no sidebar, or the sidebar has no blocks. See <a href="../sidebar/">sidebar</a></td>
+</tr>
+<tr>
+<td>A scheduled post didn't appear</td>
+<td>The server must be running. Check the site's time zone. See <a href="../schedule/">scheduling</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="images">Images <a class="anchor" href="#images" aria-label="#">#</a></h2><table>
+<thead>
+<tr>
+<th>You see</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>too large</strong></td>
+<td>Images can be up to 10 MB, PDFs 20 MB and videos 50 MB. Make it smaller and upload again</td>
+</tr>
+<tr>
+<td>An iPhone photo won't upload</td>
+<td>Convert it from HEIC to JPEG</td>
+</tr>
+<tr>
+<td><strong>This is still in use, so it was not removed.</strong></td>
+<td>Remove the image from those posts first</td>
+</tr>
+<tr>
+<td><strong>This image is on published or submitted pages…</strong></td>
+<td>Save a new copy, or ask someone who can publish</td>
+</tr>
+</tbody>
+</table>
+<h2 id="permissions-and-the-server">Permissions and the server <a class="anchor" href="#permissions-and-the-server" aria-label="#">#</a></h2><table>
+<thead>
+<tr>
+<th>You see</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Your role does not allow this.</strong></td>
+<td>Ask the site owner. See <a href="../people/">roles</a></td>
+</tr>
+<tr>
+<td><strong>Someone else changed this while the screen was open.</strong></td>
+<td>Nothing was saved. Look at the new values and make your change again</td>
+</tr>
+<tr>
+<td><strong>The server did not answer.</strong></td>
+<td>Check your connection. On your own computer, check that the window running Miw is still open</td>
+</tr>
+<tr>
+<td><strong>This address is already in use.</strong></td>
+<td>Choose another one, or look for the old page in <strong>Trash</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="ask-someone-for-help">Ask someone for help <a class="anchor" href="#ask-someone-for-help" aria-label="#">#</a></h2><p>Send these four things and they'll find the cause faster:</p>
+<ol>
+<li>A picture of the whole screen, not just the corner with the error.</li>
+<li>What you clicked right before it happened.</li>
+<li>The time, so they can find it in the server's log.</li>
+<li>Your Miw version, under <strong>Settings</strong> → <strong>General</strong> → <strong>Current installation</strong>.</li>
+</ol>
+<p>Never send anyone a password, a six-digit code or the recovery key.</p>
+<aside class="box try"><p class="box-name">Try it</p><p>Paste the wrong example above into a draft page, read the message and fix it until you see <strong>Valid structure</strong>.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../shortcuts/"><small>Previous</small>Keyboard shortcuts</a><a rel="next" href="../glossary/"><small>Next</small>Glossary</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#the-post-isn-t-saving">The post isn't saving</a></li><li class="h2"><a href="#errors-in-source">Errors in source</a></li><li class="h2"><a href="#signing-in">Signing in</a></li><li class="h2"><a href="#it-s-published-but-the-site-looks-wrong">It's published, but the site looks wrong</a></li><li class="h2"><a href="#images">Images</a></li><li class="h2"><a href="#permissions-and-the-server">Permissions and the server</a></li><li class="h2"><a href="#ask-someone-for-help">Ask someone for help</a></li></ul></aside>
+</div>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schedule a post and use the calendar · Miw Guide</title><meta name="description" content="Pick a date and time for Miw to publish, see the whole month, edit a scheduled post, change the time or cancel.">
+<link rel="alternate" hreflang="vi" href="../../vi/schedule/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5vv2lj">
+<script src="../../trang.js?my5vv2lj" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/schedule/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colors, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a colored band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a colored band to reuse across pages</a></li></ol></li><li><p>Building a whole site</p><ol><li><a href="../choose-a-layout/">Choose a service page layout from 12 examples</a></li><li><a href="../nested-layouts/">Put a list and two cards in one row</a></li><li><a href="../plan-a-site/">Sketch the page tree, then build a Services area</a></li><li><a href="../page-templates/">Choose a template for a services page</a></li><li><a href="../menus/">Add Services to the menu and nest a link under it</a></li><li><a href="../header-and-footer/">Keep the menu in view and arrange the footer in columns</a></li><li><a href="../sidebar/">Keep categories in view as readers scroll</a></li><li><a href="../page-with-side-menu/">Build a side menu that jumps to sections</a></li><li><a href="../site-parts/">Edit the post, category, search and 404 pages</a></li><li><a href="../categories-and-tags/">File posts in categories and add tags</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li><li><a href="../build-a-full-site/">Build a whole site with menus and a side menu</a></li></ol></li><li><p>Managing the site</p><ol><li><a href="../media-library/">The media library</a></li><li><a href="../people/">People and roles</a></li></ol></li><li><p>Publishing</p><ol><li><a href="../check-and-publish/">Check, publish and update a post</a></li><li><a href="../schedule/" aria-current="page">Schedule a post and use the calendar</a></li><li><a href="../review/">Submit and review posts</a></li><li><a href="../private-posts/">Private posts and passwords</a></li><li><a href="../search-and-sharing/">Search and sharing</a></li><li><a href="../history/">History and recovery</a></li></ol></li><li><p>Working in code</p><ol><li><a href="../code-basics/">Write your first post in source and fix three mistakes</a></li><li><a href="../code-tools/">Find and edit text in a page’s source</a></li><li><a href="../code-layout/">Build a service page in source, from one section to three cards</a></li><li><a href="../code-recipes/">Build a porch notebook with 12 ready-to-use recipes</a></li><li><a href="../import-and-export/">Bring content in and take it out</a></li></ol></li><li><p>Commands and servers</p><ol><li><a href="../command-line/">Start and check Miw from the command line</a></li><li><a href="../run-a-site/">Run Miw on a server</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li><li><a href="../shortcuts/">Keyboard shortcuts</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../glossary/">Glossary</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Schedule a post and use the calendar</h1><p class="lead">Pick a date and time for Miw to publish, see the whole month, edit a scheduled post, change the time or cancel.</p>
+<p>Write a post tonight and let Miw publish it at 7:30 on Monday morning. Your computer doesn't need to be on. This lesson goes from choosing the time to finding the post on the calendar.</p>
+<h2 id="prepare-a-post">Prepare a post <a class="anchor" href="#prepare-a-post" aria-label="#">#</a></h2><section class="way" data-way="code"><p class="way-name">In code</p><p>Click <strong>New post</strong> → <strong>Source</strong>, press <strong>Ctrl+A</strong> and paste:</p>
+<div class="code"><p>A post to schedule</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;page&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Article</b> <u>id</u>=<s>&quot;article&quot;</s> <u>category</u>=<s>&quot;nha-o&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Morning on the porch&lt;/<b>Heading</b>&gt;
+    &lt;<b>Intro</b> <u>id</u>=<s>&quot;intro&quot;</s>&gt;Twenty quiet minutes before the house wakes up.&lt;/<b>Intro</b>&gt;
+    &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;text&quot;</s>&gt;The teapot sits on brick steps that are still cool.&lt;/<b>Paragraph</b>&gt;
+  &lt;/<b>Article</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>The date and time aren't part of the source. Miw keeps them with each post, so copying source to another post doesn't copy its schedule.</p>
+</section><h2 id="choose-a-date-and-time">Choose a date and time <a class="anchor" href="#choose-a-date-and-time" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click the arrow beside <strong>Publish</strong> (1) and choose <strong>Schedule</strong> (2).</p>
+<p><a class="shot" href="../../hinh/en/schedule-menu.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/schedule-menu.webp" alt="The arrow for more actions (1) and Schedule (2)" loading="lazy" width="907" height="567"></a></p>
+<p>Miw suggests nine o'clock tomorrow morning. Pick Monday's date (1), set the time to <em>07:30</em> (2) and click <strong>Schedule post</strong> (3).</p>
+<p><a class="shot" href="../../hinh/en/schedule-dialog.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/schedule-dialog.webp" alt="The date (1), time (2) and Schedule post button (3)" loading="lazy" width="907" height="567"></a></p>
+</section><p>The small line under the date names the time zone, such as <strong>Vietnam time (UTC+7)</strong>. That's the <strong>site's</strong> time zone, not your computer's. If you schedule 07:30 while traveling, the post still goes out at 07:30 in Vietnam. You can change it under <strong>Settings</strong> → <strong>Time zone</strong>.</p>
+<aside class="box result"><p class="box-name">Result</p><p>The button at the top now says <strong>Scheduled</strong> (1), and the panel on the right shows when the post goes out (2). Readers can't see it yet.</p>
+<p><a class="shot" href="../../hinh/en/schedule-booked.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/schedule-booked.webp" alt="The Scheduled button (1) and the time it goes out (2)" loading="lazy" width="907" height="567"></a></p>
+</aside><h2 id="look-at-the-calendar">Look at the calendar <a class="anchor" href="#look-at-the-calendar" aria-label="#">#</a></h2><p>Go to <strong>Posts</strong> and click <strong>Calendar</strong>.</p>
+<p><a class="shot" href="../../hinh/en/schedule-open-calendar.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/schedule-open-calendar.webp" alt="The Calendar button on the Posts screen" loading="lazy" width="907" height="567"></a></p>
+<p>Each post sits on its day (1). Use the arrow for the next month (2). The three buttons on the right (3) switch between <strong>Month</strong>, <strong>Week</strong> and <strong>List</strong>.</p>
+<p><a class="shot" href="../../hinh/en/schedule-month.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/schedule-month.webp" alt="A scheduled post on its day (1), Next month (2) and the three views (3)" loading="lazy" width="907" height="567"></a></p>
+<table>
+<thead>
+<tr>
+<th>View</th>
+<th>Good for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Month</strong></td>
+<td>Spotting empty days and crowded ones</td>
+</tr>
+<tr>
+<td><strong>Week</strong></td>
+<td>Seeing every post on days with more than three</td>
+</tr>
+<tr>
+<td><strong>List</strong></td>
+<td>Reading day by day. Phones always use this view</td>
+</tr>
+</tbody>
+</table>
+<p>To see only what's still to come, click <strong>List</strong> (1), open <strong>Filter</strong> and set <strong>Status</strong> to <strong>Scheduled</strong> (2). Click a title in the list (3) to open the post.</p>
+<p><a class="shot" href="../../hinh/en/schedule-list.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/schedule-list.webp" alt="The List button (1), Status field (2) and scheduled post (3)" loading="lazy" width="907" height="567"></a></p>
+<p>Your choices are part of the page address. Copy the address to show a colleague the same month and filters.</p>
+<h2 id="edit-a-scheduled-post">Edit a scheduled post <a class="anchor" href="#edit-a-scheduled-post" aria-label="#">#</a></h2><p>You can keep writing, but Miw publishes <strong>the exact version you scheduled</strong>. A message on the right tells you newer edits aren't included (1).</p>
+<p>To include them, click <strong>Scheduled</strong> (2), keep the date and time, and click <strong>Schedule post</strong>. The message disappears.</p>
+<p><a class="shot" href="../../hinh/en/schedule-newer.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/schedule-newer.webp" alt="The message about newer edits (1) and the Scheduled button (2)" loading="lazy" width="907" height="567"></a></p>
+<aside class="box note"><p class="box-name">Note</p><p>Authors can't publish by themselves. If an author edits a scheduled post, the schedule is dropped and the post needs <a href="../review/">another review</a>. Nothing goes out that nobody has read.</p>
+</aside><h2 id="change-the-time-or-cancel">Change the time or cancel <a class="anchor" href="#change-the-time-or-cancel" aria-label="#">#</a></h2><p>Open the arrow beside <strong>Scheduled</strong>. <strong>Change the time</strong> (1) reopens the same dialog. <strong>Cancel the schedule</strong> (2) returns the post to drafts.</p>
+<p><a class="shot" href="../../hinh/en/schedule-cancel.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/schedule-cancel.webp" alt="Change the time (1) and Cancel the schedule (2)" loading="lazy" width="907" height="567"></a></p>
+<h2 id="which-posts-can-be-scheduled">Which posts can be scheduled? <a class="anchor" href="#which-posts-can-be-scheduled" aria-label="#">#</a></h2><table>
+<thead>
+<tr>
+<th>The post is</th>
+<th>Can you schedule it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A draft or waiting for review</td>
+<td>Yes, if you're allowed to publish</td>
+</tr>
+<tr>
+<td>Already scheduled</td>
+<td>Yes, the new time replaces the old one</td>
+</tr>
+<tr>
+<td>Published</td>
+<td>No. Unpublish it first</td>
+</tr>
+<tr>
+<td>In the trash</td>
+<td>No. Restore it first</td>
+</tr>
+</tbody>
+</table>
+<p>A scheduled post in the trash won't go out when its time comes.</p>
+<h2 id="when-something-looks-wrong">When something looks wrong <a class="anchor" href="#when-something-looks-wrong" aria-label="#">#</a></h2><ul>
+<li><strong>Schedule post is greyed out with a red line.</strong> That time has passed. Pick a later one, counting in the site's time zone.</li>
+<li><strong>The time came but the post isn't out.</strong> The server running Miw has to be on. If it was off, Miw publishes the post soon after it starts again. On your own computer, leave the command window that runs Miw open.</li>
+<li><strong>The post isn't on the calendar.</strong> It's in another month, or a filter is on. The <strong>Filter</strong> button shows a number when it is.</li>
+<li><strong>You see posts you don't recognize.</strong> The calendar shows published and scheduled posts from every writer.</li>
+</ul>
+<aside class="box try"><p class="box-name">Try it</p><p>Schedule this post two minutes from now and close the browser. Two minutes later, open the site in a private window. The post should be there without another click.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../check-and-publish/"><small>Previous</small>Check, publish and update a post</a><a rel="next" href="../review/"><small>Next</small>Submit and review posts</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#prepare-a-post">Prepare a post</a></li><li class="h2"><a href="#choose-a-date-and-time">Choose a date and time</a></li><li class="h2"><a href="#look-at-the-calendar">Look at the calendar</a></li><li class="h2"><a href="#edit-a-scheduled-post">Edit a scheduled post</a></li><li class="h2"><a href="#change-the-time-or-cancel">Change the time or cancel</a></li><li class="h2"><a href="#which-posts-can-be-scheduled">Which posts can be scheduled?</a></li><li class="h2"><a href="#when-something-looks-wrong">When something looks wrong</a></li></ul></aside>
+</div>
+</body>
+</html>

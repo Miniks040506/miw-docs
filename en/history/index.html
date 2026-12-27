@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History and recovery · Miw Guide</title><meta name="description" content="Keep revisions, compare and restore an older one, handle two people editing or a lost connection, and rescue posts from the trash.">
+<link rel="alternate" hreflang="vi" href="../../vi/history/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5vv2lj">
+<script src="../../trang.js?my5vv2lj" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/history/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colors, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a colored band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a colored band to reuse across pages</a></li></ol></li><li><p>Building a whole site</p><ol><li><a href="../choose-a-layout/">Choose a service page layout from 12 examples</a></li><li><a href="../nested-layouts/">Put a list and two cards in one row</a></li><li><a href="../plan-a-site/">Sketch the page tree, then build a Services area</a></li><li><a href="../page-templates/">Choose a template for a services page</a></li><li><a href="../menus/">Add Services to the menu and nest a link under it</a></li><li><a href="../header-and-footer/">Keep the menu in view and arrange the footer in columns</a></li><li><a href="../sidebar/">Keep categories in view as readers scroll</a></li><li><a href="../page-with-side-menu/">Build a side menu that jumps to sections</a></li><li><a href="../site-parts/">Edit the post, category, search and 404 pages</a></li><li><a href="../categories-and-tags/">File posts in categories and add tags</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li><li><a href="../build-a-full-site/">Build a whole site with menus and a side menu</a></li></ol></li><li><p>Managing the site</p><ol><li><a href="../media-library/">The media library</a></li><li><a href="../people/">People and roles</a></li></ol></li><li><p>Publishing</p><ol><li><a href="../check-and-publish/">Check, publish and update a post</a></li><li><a href="../schedule/">Schedule a post and use the calendar</a></li><li><a href="../review/">Submit and review posts</a></li><li><a href="../private-posts/">Private posts and passwords</a></li><li><a href="../search-and-sharing/">Search and sharing</a></li><li><a href="../history/" aria-current="page">History and recovery</a></li></ol></li><li><p>Working in code</p><ol><li><a href="../code-basics/">Write your first post in source and fix three mistakes</a></li><li><a href="../code-tools/">Find and edit text in a page’s source</a></li><li><a href="../code-layout/">Build a service page in source, from one section to three cards</a></li><li><a href="../code-recipes/">Build a porch notebook with 12 ready-to-use recipes</a></li><li><a href="../import-and-export/">Bring content in and take it out</a></li></ol></li><li><p>Commands and servers</p><ol><li><a href="../command-line/">Start and check Miw from the command line</a></li><li><a href="../run-a-site/">Run Miw on a server</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li><li><a href="../shortcuts/">Keyboard shortcuts</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../glossary/">Glossary</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>History and recovery</h1><p class="lead">Keep revisions, compare and restore an older one, handle two people editing or a lost connection, and rescue posts from the trash.</p>
+<p>Miw saves as you type and keeps earlier revisions. You'll break a post, then bring the good version back. After that you'll see what to do when two people edit the same post, when the connection drops, and when something was deleted by mistake.</p>
+<h2 id="keep-a-revision">Keep a revision <a class="anchor" href="#keep-a-revision" aria-label="#">#</a></h2><section class="way" data-way="code"><p class="way-name">In code</p><p>Click <strong>New post</strong> → <strong>Source</strong>, press <strong>Ctrl+A</strong> and paste:</p>
+<div class="code"><p>A post to try history with</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;page&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Article</b> <u>id</u>=<s>&quot;article&quot;</s> <u>category</u>=<s>&quot;noi-that&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Choosing wood for your floors&lt;/<b>Heading</b>&gt;
+    &lt;<b>Intro</b> <u>id</u>=<s>&quot;intro&quot;</s>&gt;Common woods and the rooms they suit.&lt;/<b>Intro</b>&gt;
+    &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;oak&quot;</s>&gt;Oak is hard and suits a living room.&lt;/<b>Paragraph</b>&gt;
+    &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;pine&quot;</s>&gt;Pine is soft and suits a bedroom.&lt;/<b>Paragraph</b>&gt;
+  &lt;/<b>Article</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Click <strong>Design</strong>.</p>
+</section><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Press <strong>Ctrl+S</strong> (Mac: <strong>Cmd+S</strong>). The current draft becomes a revision of its own.</p>
+<p>Now break the post: delete the pine paragraph and rewrite the oak one as &quot;Any wood will do.&quot;</p>
+</section><p>You don't need <strong>Ctrl+S</strong> to keep your words safe, because Miw saves on its own. Press it when you've finished a part and want a point to come back to. Miw also keeps one each time you submit for review or publish.</p>
+<h2 id="compare-two-versions">Compare two versions <a class="anchor" href="#compare-two-versions" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click the clock button, <strong>Revision history</strong>, on the toolbar. You can also click the number of revisions on the <strong>History</strong> row.</p>
+<p><a class="shot" href="../../hinh/en/history-open.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/history-open.webp" alt="The Revision history button (1) and the History row (2)" loading="lazy" width="907" height="567"></a></p>
+<p>Pick a revision on the left (1). The middle column shows that revision (2), the right one your <strong>Current draft</strong> (3).</p>
+<p><a class="shot" href="../../hinh/en/history-compare.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/history-compare.webp" alt="The list of revisions (1), the older one (2) and the current draft (3)" loading="lazy" width="907" height="567"></a></p>
+</section><table>
+<thead>
+<tr>
+<th>Label</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Removed</strong></td>
+<td>In the older revision, gone from the current draft</td>
+</tr>
+<tr>
+<td><strong>Changed</strong></td>
+<td>In both, with different content</td>
+</tr>
+<tr>
+<td><strong>Added</strong></td>
+<td>Only in the current draft</td>
+</tr>
+<tr>
+<td><strong>Moved</strong></td>
+<td>Still there, in a different position</td>
+</tr>
+<tr>
+<td><strong>Unfinished source</strong></td>
+<td>The source had an error, so it's shown as code</td>
+</tr>
+</tbody>
+</table>
+<p>Click <strong>Single view</strong> to read just the older revision.</p>
+<h2 id="restore">Restore <a class="anchor" href="#restore" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click <strong>Restore this version</strong>.</p>
+<p><a class="shot" href="../../hinh/en/history-restore.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/history-restore.webp" alt="The Restore this version button" loading="lazy" width="907" height="567"></a></p>
+</section><aside class="box result"><p class="box-name">Result</p><p>Both paragraphs are back. The broken version isn't lost either. It's in the history too, so you can undo a mistaken restore.</p>
+<p><a class="shot" href="../../hinh/en/history-restored.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/history-restored.webp" alt="The post after restoring" loading="lazy" width="907" height="567"></a></p>
+</aside><aside class="box note"><p class="box-name">Note</p><p>Restoring only changes the <strong>draft</strong>. If the post is published, readers keep seeing the published version until you click <strong>Update</strong>.</p>
+</aside><h2 id="when-the-post-changed-somewhere-else">When the post changed somewhere else <a class="anchor" href="#when-the-post-changed-somewhere-else" aria-label="#">#</a></h2><p>You have the post open in two tabs, or two people are editing it. Whoever saves second sees this box. Miw stops saving automatically and hasn't overwritten anything.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click <strong>Compare versions</strong>.</p>
+<p><a class="shot" href="../../hinh/en/history-conflict.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/history-conflict.webp" alt="The This post has changed box with Compare versions" loading="lazy" width="907" height="567"></a></p>
+<p>Look at both columns, then choose <strong>Use server version</strong> (1) or <strong>Keep my version</strong> (2).</p>
+<p><a class="shot" href="../../hinh/en/history-choose.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/history-choose.webp" alt="Use server version (1) and Keep my version (2)" loading="lazy" width="907" height="567"></a></p>
+</section><table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>The post becomes</th>
+<th>The other version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Keep my version</strong> → <strong>Save my version</strong></td>
+<td>Yours</td>
+<td>Stays in the history</td>
+</tr>
+<tr>
+<td><strong>Use server version</strong></td>
+<td>What the other person saved</td>
+<td>Click <strong>Undo</strong> right away to get yours back</td>
+</tr>
+<tr>
+<td><strong>Keep editing</strong></td>
+<td>Nothing is decided yet</td>
+<td>Your words stay in this tab but aren't on the server</td>
+</tr>
+</tbody>
+</table>
+<p>To combine both, click <strong>Download my changes</strong> to keep a file, use the server version, then copy in the parts you need.</p>
+<h2 id="when-the-connection-drops">When the connection drops <a class="anchor" href="#when-the-connection-drops" aria-label="#">#</a></h2><p>Keep writing. The top corner says <strong>Offline. Kept on this device</strong>. Miw saves by itself once you're back online.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click that status to open <strong>Draft recovery</strong>. Use <strong>Copy my draft</strong> (1) or <strong>Download my draft</strong> (2) to keep an extra copy.</p>
+<p><a class="shot" href="../../hinh/en/history-offline.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/history-offline.webp" alt="Copy my draft (1) and Download my draft (2)" loading="lazy" width="907" height="567"></a></p>
+</section><aside class="box note"><p class="box-name">Note</p><p>If the status says <strong>Not saved. Trying again…</strong>, your browser won't let Miw keep text on the device. Don't close the tab until you're online, or download your draft.</p>
+</aside><h2 id="rescue-a-post-from-the-trash">Rescue a post from the trash <a class="anchor" href="#rescue-a-post-from-the-trash" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>In <strong>Posts</strong>, click the <strong>…</strong> button for the post (1) → <strong>Move to trash</strong> (2).</p>
+<p><a class="shot" href="../../hinh/en/history-to-trash.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/history-to-trash.webp" alt="The three-dot button (1) and Move to trash (2)" loading="lazy" width="907" height="567"></a></p>
+<p>Open the <strong>Trash</strong> tab (1) and click <strong>Restore</strong> on the right row (2).</p>
+<p><a class="shot" href="../../hinh/en/history-trash.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/history-trash.webp" alt="The Trash tab (1) and the Restore button (2)" loading="lazy" width="907" height="567"></a></p>
+</section><aside class="box result"><p class="box-name">Result</p><p>The post comes back as a <strong>Draft</strong>, even if it was published before. Check it, then publish it again if you need to.</p>
+</aside><p>Posts stay in the trash for 30 days and are then deleted for good. The red bin at the end of the row deletes a post immediately, with all its revisions, and <strong>can't be undone</strong>.</p>
+<h2 id="when-something-looks-wrong">When something looks wrong <a class="anchor" href="#when-something-looks-wrong" aria-label="#">#</a></h2><ul>
+<li><strong>Restore this version is greyed out.</strong> The revision you picked is identical to the current draft. Pick another.</li>
+<li><strong>What you typed a minute ago isn't listed.</strong> Automatic saves close together are merged. Press <strong>Ctrl+S</strong> when you want a separate point.</li>
+<li><strong>Restoring from the trash asks for a new address.</strong> Another post has taken the old one. Enter a new address and click <strong>Restore as draft</strong>.</li>
+<li><strong>The post was deleted permanently.</strong> Only a backup of the website can bring it back. See <a href="../run-a-site/">Run Miw on a server</a>.</li>
+</ul>
+<aside class="box try"><p class="box-name">Try it</p><p>Press <strong>Ctrl+S</strong>, delete every paragraph, then get them back from the history without using <strong>Ctrl+Z</strong>.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../search-and-sharing/"><small>Previous</small>Search and sharing</a><a rel="next" href="../code-basics/"><small>Next</small>Write your first post in source and fix three mistakes</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#keep-a-revision">Keep a revision</a></li><li class="h2"><a href="#compare-two-versions">Compare two versions</a></li><li class="h2"><a href="#restore">Restore</a></li><li class="h2"><a href="#when-the-post-changed-somewhere-else">When the post changed somewhere else</a></li><li class="h2"><a href="#when-the-connection-drops">When the connection drops</a></li><li class="h2"><a href="#rescue-a-post-from-the-trash">Rescue a post from the trash</a></li><li class="h2"><a href="#when-something-looks-wrong">When something looks wrong</a></li></ul></aside>
+</div>
+</body>
+</html>

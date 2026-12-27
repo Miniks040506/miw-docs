@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build a whole site with menus and a side menu · Miw Guide</title><meta name="description" content="A longer project that puts everything together. Four pages, a two-level menu, a header that stays in view, a side menu on the left, a footer in columns and the phone version.">
+<link rel="alternate" hreflang="vi" href="../../vi/build-a-full-site/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5vv2lj">
+<script src="../../trang.js?my5vv2lj" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/build-a-full-site/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colors, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a colored band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a colored band to reuse across pages</a></li></ol></li><li><p>Building a whole site</p><ol><li><a href="../choose-a-layout/">Choose a service page layout from 12 examples</a></li><li><a href="../nested-layouts/">Put a list and two cards in one row</a></li><li><a href="../plan-a-site/">Sketch the page tree, then build a Services area</a></li><li><a href="../page-templates/">Choose a template for a services page</a></li><li><a href="../menus/">Add Services to the menu and nest a link under it</a></li><li><a href="../header-and-footer/">Keep the menu in view and arrange the footer in columns</a></li><li><a href="../sidebar/">Keep categories in view as readers scroll</a></li><li><a href="../page-with-side-menu/">Build a side menu that jumps to sections</a></li><li><a href="../site-parts/">Edit the post, category, search and 404 pages</a></li><li><a href="../categories-and-tags/">File posts in categories and add tags</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li><li><a href="../build-a-full-site/" aria-current="page">Build a whole site with menus and a side menu</a></li></ol></li><li><p>Managing the site</p><ol><li><a href="../media-library/">The media library</a></li><li><a href="../people/">People and roles</a></li></ol></li><li><p>Publishing</p><ol><li><a href="../check-and-publish/">Check, publish and update a post</a></li><li><a href="../schedule/">Schedule a post and use the calendar</a></li><li><a href="../review/">Submit and review posts</a></li><li><a href="../private-posts/">Private posts and passwords</a></li><li><a href="../search-and-sharing/">Search and sharing</a></li><li><a href="../history/">History and recovery</a></li></ol></li><li><p>Working in code</p><ol><li><a href="../code-basics/">Write your first post in source and fix three mistakes</a></li><li><a href="../code-tools/">Find and edit text in a page’s source</a></li><li><a href="../code-layout/">Build a service page in source, from one section to three cards</a></li><li><a href="../code-recipes/">Build a porch notebook with 12 ready-to-use recipes</a></li><li><a href="../import-and-export/">Bring content in and take it out</a></li></ol></li><li><p>Commands and servers</p><ol><li><a href="../command-line/">Start and check Miw from the command line</a></li><li><a href="../run-a-site/">Run Miw on a server</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li><li><a href="../shortcuts/">Keyboard shortcuts</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../glossary/">Glossary</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Build a whole site with menus and a side menu</h1><p class="lead">A longer project that puts everything together. Four pages, a two-level menu, a header that stays in view, a side menu on the left, a footer in columns and the phone version.</p>
+<p>This project joins the earlier lessons into one working site. You'll add a <strong>Services</strong> area to Nếp Nhà, from the page tree to the phone view. Each stage ends with something you can see, and you can stop after any of them without leaving the site broken.</p>
+<p>Here's where you're heading: a drop-down submenu (1), a <strong>Contact</strong> button in the header (2) and three service cards (3).</p>
+<p><a class="shot" href="../../hinh/en/build-a-full-site-goal.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/build-a-full-site-goal.webp" alt="The Services page with its submenu (1), Contact button (2) and three cards (3)" loading="lazy" width="907" height="567"></a></p>
+<p>Click a service to reach this page, with its path (1), a side menu on the left (2) and the content on the right (3).</p>
+<p><a class="shot" href="../../hinh/en/build-a-full-site-goal-child.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/build-a-full-site-goal-child.webp" alt="A child page with its path (1), side menu (2) and content (3)" loading="lazy" width="907" height="567"></a></p>
+<h2 id="take-the-picture-apart">Take the picture apart <a class="anchor" href="#take-the-picture-apart" aria-label="#">#</a></h2><p>Before you click anything, ask where each area comes from. That tells you which screen to open.</p>
+<table>
+<thead>
+<tr>
+<th>Area in the picture</th>
+<th>Where it comes from</th>
+<th>Stage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The menu row and submenu</td>
+<td>The <strong>Menus</strong> screen</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Contact button and fixed header</td>
+<td><strong>Appearance</strong> → <strong>Header</strong></td>
+<td>5</td>
+</tr>
+<tr>
+<td>The path</td>
+<td>Miw reads it from the page tree</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Large photo, three cards, colored band</td>
+<td>Blocks on the page</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Side menu on the left</td>
+<td>A <strong>Columns</strong> block on the page</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Footer in columns</td>
+<td><strong>Appearance</strong> → <strong>Footer</strong></td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<aside class="box tip"><p class="box-name">Tip</p><p>An easy rule: anything that repeats on <strong>every</strong> page is set outside the editor. Anything that belongs to one page is a block.</p>
+</aside><h2 id="stage-1-plan-the-page-tree">Stage 1. Plan the page tree <a class="anchor" href="#stage-1-plan-the-page-tree" aria-label="#">#</a></h2><div class="code out"><pre><code>Services                 /services
+├─ Garden design         /services/garden-design
+├─ Porch makeover        /services/porch-makeover
+└─ Lighting advice       /services/lighting-advice</code></pre></div><p>You'll create these four pages in the next two stages. If you followed <a href="../plan-a-site/">the page tree lesson</a>, you already have them. Open each one and replace its content.</p>
+<h2 id="stage-2-build-the-parent-page">Stage 2. Build the parent page <a class="anchor" href="#stage-2-build-the-parent-page" aria-label="#">#</a></h2><p>The parent page has three layers: a large photo with text, a row of three cards and a colored band inviting people to get in touch. Each layer is its own area.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><ol>
+<li>Go to <strong>Pages</strong> → <strong>New page</strong>. Name it <strong>Services</strong> and leave the parent at <strong>None</strong>. Click <strong>Create draft</strong>.</li>
+<li>Add a <strong>Section</strong> and change its layout to <strong>Cover</strong>. Put a photo, the title and one sentence inside. See <a href="../sections/">Sections</a>.</li>
+<li>Add a <strong>Grid</strong> with three columns. Each cell is a section with a link. See <a href="../grid/">Grid</a>.</li>
+<li>Add a <strong>Section</strong> with the accent background, holding a heading and a <strong>Button</strong>.</li>
+</ol>
+<p><a class="shot" href="../../hinh/en/build-a-full-site-parent.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/build-a-full-site-parent.webp" alt="The parent page in the editor, with Source (1) and Publish (2)" loading="lazy" width="907" height="567"></a></p>
+<p>Click <strong>Publish</strong> → <strong>Publish now</strong>.</p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>Create the page as in step 1, click <strong>Source</strong>, press <strong>Ctrl+A</strong> and paste the whole page:</p>
+<div class="code"><p>Services, the whole page</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+<mark>  &lt;<b>Section</b> <u>id</u>=<s>&quot;cover&quot;</s> <u>layout</u>=<s>&quot;cover&quot;</s>&gt;</mark>
+<mark>    &lt;<b>Image</b> <u>asset</u>=<s>&quot;tan-co&quot;</s> <u>alt</u>=<s>&quot;Palm leaves under a blue sky&quot;</s> /&gt;</mark>
+<mark>    &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Services&lt;/<b>Heading</b>&gt;</mark>
+<mark>    &lt;<b>Paragraph</b>&gt;Three jobs Nếp Nhà can take on with you.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>  &lt;/<b>Section</b>&gt;</mark>
+  &lt;<b>Heading</b> <u>id</u>=<s>&quot;choose&quot;</s>&gt;Choose what you need&lt;/<b>Heading</b>&gt;
+<mark>  &lt;<b>Grid</b> <u>id</u>=<s>&quot;cards&quot;</s> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;20&quot;</s>&gt;</mark>
+<mark>    &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s> <u>href</u>=<s>&quot;/services/garden-design&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;Garden design&lt;/<b>Heading</b>&gt;</mark>
+<mark>      &lt;<b>Paragraph</b>&gt;Choose plants to suit your light and your free time.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>    &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s> <u>href</u>=<s>&quot;/services/porch-makeover&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;Porch makeover&lt;/<b>Heading</b>&gt;</mark>
+<mark>      &lt;<b>Paragraph</b>&gt;Shade, drainage and somewhere for shoes.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>    &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s> <u>href</u>=<s>&quot;/services/lighting-advice&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;Lighting advice&lt;/<b>Heading</b>&gt;</mark>
+<mark>      &lt;<b>Paragraph</b>&gt;Put a lamp where you actually read.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>    &lt;/<b>Section</b>&gt;</mark>
+<mark>  &lt;/<b>Grid</b>&gt;</mark>
+  &lt;<b>Section</b> <u>id</u>=<s>&quot;invite&quot;</s> <u>background</u>=<s>&quot;accent&quot;</s> <u>padding</u>=<s>&quot;40 48 40 48&quot;</s>&gt;
+<mark>    &lt;<b>Heading</b>&gt;Not sure where to start?&lt;/<b>Heading</b>&gt;</mark>
+<mark>    &lt;<b>Paragraph</b>&gt;Send a photo of the spot you want to change.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>    &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Contact Nếp Nhà&lt;/<b>Button</b>&gt;</mark>
+<mark>  &lt;/<b>Section</b>&gt;</mark>
+<mark>&lt;/<b>Page</b>&gt;</mark></code></pre></div><p>The three highlighted groups are the three layers. The <code>href</code> values in the middle lead to pages you'll create in stage 3, so those links don't work yet.</p>
+</section><h2 id="stage-3-build-child-pages-with-a-side-menu">Stage 3. Build child pages with a side menu <a class="anchor" href="#stage-3-build-child-pages-with-a-side-menu" aria-label="#">#</a></h2><p>All three child pages share one frame. The left column takes 25% and holds a list of links. The right column takes 75% and holds the content, including a grid of two cells. That's <a href="../nested-layouts/">a layout inside a layout</a>.</p>
+<div class="code out"><pre><code>Page
+├─ Title
+└─ Columns 25 / 75
+   ├─ Left section:   list of three links
+   └─ Right section:  photo, paragraph, two-cell grid, button</code></pre></div><section class="way" data-way="ui"><p class="way-name">In the editor</p><ol>
+<li>Create a <strong>New page</strong> named <strong>Garden design</strong> with <strong>Services</strong> as its parent.</li>
+<li>Add <strong>Columns</strong>. Click <strong>Columns</strong> in the block path and set <strong>Column 1</strong> to 25.</li>
+<li>In the left column, type the three service names, click <strong>Bulleted list</strong>, then link each line.</li>
+<li>In the right column, add a photo, a paragraph, a two-column <strong>Grid</strong> and a <strong>Button</strong>.</li>
+</ol>
+<p><a class="shot" href="../../hinh/en/build-a-full-site-child.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/build-a-full-site-child.webp" alt="The two-column frame of a child page in the editor" loading="lazy" width="907" height="567"></a></p>
+<p><a href="../page-with-side-menu/">A page with a side menu</a> shows every click for steps 2 and 3.</p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>Garden design, the whole page</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;garden-design&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Garden design&lt;/<b>Heading</b>&gt;
+<mark>  &lt;<b>Columns</b> <u>id</u>=<s>&quot;frame&quot;</s> <u>widths</u>=<s>&quot;25 75&quot;</s> <u>gap</u>=<s>&quot;32&quot;</s>&gt;</mark>
+<mark>    &lt;<b>Section</b> <u>background</u>=<s>&quot;soft&quot;</s>&gt;</mark>
+<mark>      &lt;<b>List</b>&gt;</mark>
+<mark>        &lt;<b>Item</b>&gt;&lt;<b>Link</b> <u>href</u>=<s>&quot;/services/garden-design&quot;</s>&gt;Garden design&lt;/<b>Link</b>&gt;&lt;/<b>Item</b>&gt;</mark>
+<mark>        &lt;<b>Item</b>&gt;&lt;<b>Link</b> <u>href</u>=<s>&quot;/services/porch-makeover&quot;</s>&gt;Porch makeover&lt;/<b>Link</b>&gt;&lt;/<b>Item</b>&gt;</mark>
+<mark>        &lt;<b>Item</b>&gt;&lt;<b>Link</b> <u>href</u>=<s>&quot;/services/lighting-advice&quot;</s>&gt;Lighting advice&lt;/<b>Link</b>&gt;&lt;/<b>Item</b>&gt;</mark>
+<mark>      &lt;/<b>List</b>&gt;</mark>
+<mark>    &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;<b>Section</b>&gt;</mark>
+<mark>      &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;A two-story house with a wide porch roof&quot;</s> <u>ratio</u>=<s>&quot;2-1&quot;</s> /&gt;</mark>
+<mark>      &lt;<b>Paragraph</b>&gt;We visit to watch the light, measure the garden and send back a hand-drawn plan.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>      &lt;<b>Grid</b> <u>columns</u>=<s>&quot;2&quot;</s> <u>gap</u>=<s>&quot;16&quot;</s>&gt;</mark>
+<mark>        &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+<mark>          &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;You prepare&lt;/<b>Heading</b>&gt;</mark>
+<mark>          &lt;<b>Paragraph</b>&gt;Photos of the garden in the morning and at noon.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>        &lt;/<b>Section</b>&gt;</mark>
+<mark>        &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;20 20 20 20&quot;</s> <u>radius</u>=<s>&quot;12&quot;</s>&gt;</mark>
+<mark>          &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;You receive&lt;/<b>Heading</b>&gt;</mark>
+<mark>          &lt;<b>Paragraph</b>&gt;A plant list and a place for each plant.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>        &lt;/<b>Section</b>&gt;</mark>
+<mark>      &lt;/<b>Grid</b>&gt;</mark>
+<mark>      &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s>&gt;Book a visit&lt;/<b>Button</b>&gt;</mark>
+    &lt;/<b>Section</b>&gt;
+  &lt;/<b>Columns</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Lines 3 to 10 are the side menu. Lines 11 to 24 are the content. <code>ratio=&quot;2-1&quot;</code> crops the photo to twice as wide as it is tall, so it doesn't push the text too far down.</p>
+</section><p>Publish the page. For the other two, create a page under the same parent, paste the same source, change the title on line 2 and rewrite the content. <strong>Pages</strong> now lists the parent (1) and three indented children, down to <strong>Lighting advice</strong> (2).</p>
+<p><a class="shot" href="../../hinh/en/build-a-full-site-list.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/build-a-full-site-list.webp" alt="The parent page (1) and its children (2) in the list" loading="lazy" width="907" height="567"></a></p>
+<aside class="box tip"><p class="box-name">Tip</p><p>If you need four or more child pages, save the two-column frame as <a href="../patterns/">a pattern</a>. You can then pick it under <strong>Start with</strong> when you create a page.</p>
+</aside><h2 id="stage-4-connect-them-with-a-two-level-menu">Stage 4. Connect them with a two-level menu <a class="anchor" href="#stage-4-connect-them-with-a-two-level-menu" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Open <strong>Menus</strong> and the <strong>Main menu</strong> tab. Click <strong>Add item</strong>, find <strong>Services</strong>, add it and click <strong>Apply</strong>. For each child page, click <strong>Add item</strong>, choose the page, set <strong>Parent item</strong> (2) to <strong>Services</strong> and click <strong>Apply</strong> (3). The children are indented under <strong>Services</strong> (1). Finish with <strong>Save menu</strong> (4).</p>
+<p><a class="shot" href="../../hinh/en/build-a-full-site-menu.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/build-a-full-site-menu.webp" alt="Services (1), Parent item (2), Apply (3) and Save menu (4)" loading="lazy" width="907" height="567"></a></p>
+</section><p>The submenu opens when readers point at <strong>Services</strong>. For names in two languages and changing the order, see <a href="../menus/">the menu lesson</a>.</p>
+<h2 id="stage-5-header-and-footer">Stage 5. Header and footer <a class="anchor" href="#stage-5-header-and-footer" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><ol>
+<li>Go to <strong>Appearance</strong> → <strong>Site identity</strong>. Type your email. Under <strong>Link to</strong>, choose the <strong>Contact</strong> page.</li>
+<li>Open the <strong>Header</strong> tab (1). Click <strong>Add</strong> (2) → <strong>Button</strong>. Turn on <strong>Keep header visible on scroll</strong> (3).</li>
+</ol>
+<p><a class="shot" href="../../hinh/en/build-a-full-site-header.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/build-a-full-site-header.webp" alt="The Header tab (1), Add (2) and Keep header visible on scroll (3)" loading="lazy" width="907" height="567"></a></p>
+<ol start="3">
+<li>Open the <strong>Footer</strong> tab (1). Click <strong>Add</strong> → <strong>Contact details</strong>. Select <strong>Copyright</strong> and click <strong>Down</strong> twice to move that line to the end. Set <strong>Arrangement</strong> (2) to columns.</li>
+</ol>
+<p><a class="shot" href="../../hinh/en/build-a-full-site-footer.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/build-a-full-site-footer.webp" alt="The Footer tab (1) and Arrangement (2)" loading="lazy" width="907" height="567"></a></p>
+</section><p>Don't save just yet. <strong>Appearance</strong> keeps your edits as you move between its tabs, so finish stage 6 and save once.</p>
+<h2 id="stage-6-match-the-category-pages">Stage 6. Match the category pages <a class="anchor" href="#stage-6-match-the-category-pages" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Open <strong>Templates</strong> and click <strong>Edit</strong> on <strong>Category</strong>. Set <strong>Layout</strong> (1) to <strong>Grid of cards</strong> and <strong>Columns</strong> to 3. Turn on <strong>Colored band behind the name</strong> (2). Click <strong>Save changes</strong> (3).</p>
+<p><a class="shot" href="../../hinh/en/build-a-full-site-category.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/build-a-full-site-category.webp" alt="Layout (1), Colored band (2) and Save changes (3)" loading="lazy" width="907" height="567"></a></p>
+</section><aside class="box result"><p class="box-name">Result</p><p><strong>Homes</strong> now has a colored band at the top and three cards per row, in keeping with <strong>Services</strong>. Every other category changes too.</p>
+<p><a class="shot" href="../../hinh/en/build-a-full-site-category-result.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/build-a-full-site-category-result.webp" alt="The Homes page with a colored band and three cards per row" loading="lazy" width="907" height="567"></a></p>
+</aside><h2 id="stage-7-open-it-on-a-phone">Stage 7. Open it on a phone <a class="anchor" href="#stage-7-open-it-on-a-phone" aria-label="#">#</a></h2><p>Open the site on a phone, or make the browser window very narrow. There's no separate version to build.</p>
+<aside class="box result"><p class="box-name">Result</p><p>The two columns stack, with the side menu (2) above the content. The main menu folds into the <strong>Menu</strong> button (1).</p>
+<p><a class="shot" href="../../hinh/en/build-a-full-site-phone.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/build-a-full-site-phone.webp" alt="The Menu button (1) and list of services (2) on a phone" loading="lazy" width="260" height="563"></a></p>
+<p>Tap <strong>Menu</strong> and the child items are already visible.</p>
+<p><a class="shot" href="../../hinh/en/build-a-full-site-phone-menu.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/build-a-full-site-phone-menu.webp" alt="Child items in the phone menu" loading="lazy" width="260" height="563"></a></p>
+</aside><h2 id="check-it-before-you-call-it-done">Check it before you call it done <a class="anchor" href="#check-it-before-you-call-it-done" aria-label="#">#</a></h2><p>Open the site in a private window and work through this list:</p>
+<ol>
+<li>Point at <strong>Services</strong>. All three child items appear and each opens the right page.</li>
+<li>On a child page, the path has <strong>Services</strong> in the middle.</li>
+<li>Click all three side menu links on <strong>each</strong> child page.</li>
+<li>Scroll to the bottom. The header is still in view.</li>
+<li>Click <strong>Contact</strong> in the header and <strong>Book a visit</strong> on the page.</li>
+<li>Open a category, then type a wrong address to see <a href="../site-parts/">the 404 page</a>.</li>
+<li>Repeat steps 1 and 3 on a phone. No page should scroll sideways.</li>
+</ol>
+<h2 id="when-something-looks-wrong">When something looks wrong <a class="anchor" href="#when-something-looks-wrong" aria-label="#">#</a></h2><ul>
+<li><strong>The submenu doesn't open.</strong> The items are on the same level. Open one in <strong>Menus</strong>, set <strong>Parent item</strong>, click <strong>Apply</strong>, then <strong>Save menu</strong>.</li>
+<li><strong>A card opens the 404 page.</strong> The child page isn't published or has the wrong parent. Compare <code>href</code> with the address in the <strong>Pages</strong> list.</li>
+<li><strong>The side menu sits on top instead of on the left.</strong> The window is narrow, or the second <code>Section</code> ended up outside <code>&lt;/Columns&gt;</code>. Open <strong>Structure</strong> and check that both sections are inside <strong>Columns</strong>.</li>
+<li><strong>An extra column appears on the right.</strong> The page uses a template with a sidebar. Change <strong>Template</strong> to <strong>Default page</strong>.</li>
+<li><strong>The Contact button is missing.</strong> Nothing is selected under <strong>Link to</strong> on the <strong>Site identity</strong> tab.</li>
+</ul>
+<aside class="box try"><p class="box-name">Try it</p><p>Add a fourth service, <strong>Seasonal plant care</strong>. You've got it right when it appears in all four places: the page tree, the parent page's cards, the two-level menu and the side menu on every child page.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../build-a-home-page/"><small>Previous</small>Build a home page for gardens and gardeners</a><a rel="next" href="../media-library/"><small>Next</small>The media library</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#take-the-picture-apart">Take the picture apart</a></li><li class="h2"><a href="#stage-1-plan-the-page-tree">Stage 1. Plan the page tree</a></li><li class="h2"><a href="#stage-2-build-the-parent-page">Stage 2. Build the parent page</a></li><li class="h2"><a href="#stage-3-build-child-pages-with-a-side-menu">Stage 3. Build child pages with a side menu</a></li><li class="h2"><a href="#stage-4-connect-them-with-a-two-level-menu">Stage 4. Connect them with a two-level menu</a></li><li class="h2"><a href="#stage-5-header-and-footer">Stage 5. Header and footer</a></li><li class="h2"><a href="#stage-6-match-the-category-pages">Stage 6. Match the category pages</a></li><li class="h2"><a href="#stage-7-open-it-on-a-phone">Stage 7. Open it on a phone</a></li><li class="h2"><a href="#check-it-before-you-call-it-done">Check it before you call it done</a></li><li class="h2"><a href="#when-something-looks-wrong">When something looks wrong</a></li></ul></aside>
+</div>
+</body>
+</html>

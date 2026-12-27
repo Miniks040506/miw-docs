@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search and sharing · Miw Guide</title><meta name="description" content="Write what appears on Google and social media, change a post's address, turn off indexing, and find your RSS feed and sitemap.">
+<link rel="alternate" hreflang="vi" href="../../vi/search-and-sharing/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5vv2lj">
+<script src="../../trang.js?my5vv2lj" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/search-and-sharing/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colors, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a colored band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a colored band to reuse across pages</a></li></ol></li><li><p>Building a whole site</p><ol><li><a href="../choose-a-layout/">Choose a service page layout from 12 examples</a></li><li><a href="../nested-layouts/">Put a list and two cards in one row</a></li><li><a href="../plan-a-site/">Sketch the page tree, then build a Services area</a></li><li><a href="../page-templates/">Choose a template for a services page</a></li><li><a href="../menus/">Add Services to the menu and nest a link under it</a></li><li><a href="../header-and-footer/">Keep the menu in view and arrange the footer in columns</a></li><li><a href="../sidebar/">Keep categories in view as readers scroll</a></li><li><a href="../page-with-side-menu/">Build a side menu that jumps to sections</a></li><li><a href="../site-parts/">Edit the post, category, search and 404 pages</a></li><li><a href="../categories-and-tags/">File posts in categories and add tags</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li><li><a href="../build-a-full-site/">Build a whole site with menus and a side menu</a></li></ol></li><li><p>Managing the site</p><ol><li><a href="../media-library/">The media library</a></li><li><a href="../people/">People and roles</a></li></ol></li><li><p>Publishing</p><ol><li><a href="../check-and-publish/">Check, publish and update a post</a></li><li><a href="../schedule/">Schedule a post and use the calendar</a></li><li><a href="../review/">Submit and review posts</a></li><li><a href="../private-posts/">Private posts and passwords</a></li><li><a href="../search-and-sharing/" aria-current="page">Search and sharing</a></li><li><a href="../history/">History and recovery</a></li></ol></li><li><p>Working in code</p><ol><li><a href="../code-basics/">Write your first post in source and fix three mistakes</a></li><li><a href="../code-tools/">Find and edit text in a page’s source</a></li><li><a href="../code-layout/">Build a service page in source, from one section to three cards</a></li><li><a href="../code-recipes/">Build a porch notebook with 12 ready-to-use recipes</a></li><li><a href="../import-and-export/">Bring content in and take it out</a></li></ol></li><li><p>Commands and servers</p><ol><li><a href="../command-line/">Start and check Miw from the command line</a></li><li><a href="../run-a-site/">Run Miw on a server</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li><li><a href="../shortcuts/">Keyboard shortcuts</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../glossary/">Glossary</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Search and sharing</h1><p class="lead">Write what appears on Google and social media, change a post's address, turn off indexing, and find your RSS feed and sitemap.</p>
+<p>When a link to your post shows up on Google or in a chat, people see a title, a sentence or two and an image. You'll set all three, then change the post's address without breaking old links.</p>
+<h2 id="prepare-a-post">Prepare a post <a class="anchor" href="#prepare-a-post" aria-label="#">#</a></h2><section class="way" data-way="code"><p class="way-name">In code</p><p>Click <strong>New post</strong> → <strong>Source</strong>, press <strong>Ctrl+A</strong> and paste:</p>
+<div class="code"><p>A post to share</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;page&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Article</b> <u>id</u>=<s>&quot;article&quot;</s> <u>category</u>=<s>&quot;nha-o&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;A deep porch for a west-facing house&lt;/<b>Heading</b>&gt;
+    &lt;<b>Intro</b> <u>id</u>=<s>&quot;intro&quot;</s>&gt;Two metres of porch changed our afternoons completely.&lt;/<b>Intro</b>&gt;
+    &lt;<b>Image</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;A two-storey house with a deep porch&quot;</s> /&gt;
+    &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;text&quot;</s>&gt;The porch is 2 m deep, enough for a table and chairs.&lt;/<b>Paragraph</b>&gt;
+  &lt;/<b>Article</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Click <strong>Design</strong> to return to the page.</p>
+</section><h2 id="open-search-and-sharing">Open Search and sharing <a class="anchor" href="#open-search-and-sharing" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>On the <strong>Post</strong> tab, scroll to the bottom and click <strong>Search &amp; sharing</strong>.</p>
+<p><a class="shot" href="../../hinh/en/search-and-sharing-open.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/search-and-sharing-open.webp" alt="Search &amp; sharing at the bottom of the panel on the right" loading="lazy" width="907" height="567"></a></p>
+</section><p>Miw has filled everything in: the post title with your site name, and the introduction as the description. You can leave them alone. Boxes you don't touch keep following the post as you edit it.</p>
+<h2 id="write-your-own-title-and-description">Write your own title and description <a class="anchor" href="#write-your-own-title-and-description" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Type a <strong>Page title</strong> (1) and a <strong>Meta description</strong> (2). The two previews change as you type: <strong>Search results</strong> (3) and <strong>Link preview</strong> (4). Click <strong>Save changes</strong>.</p>
+<p><a class="shot" href="../../hinh/en/search-and-sharing-fields.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/search-and-sharing-fields.webp" alt="Page title (1), Meta description (2), Search results (3) and Link preview (4)" loading="lazy" width="907" height="567"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>These boxes are attributes of <code>Page</code>. A box left at its default isn't written to the source:</p>
+<div class="code"><p>Your own title and description</p><pre><code><mark>&lt;<b>Page</b> <u>id</u>=<s>&quot;page&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s></mark>
+<mark>  <u>seoTitle</u>=<s>&quot;How deep should a west-facing porch be?&quot;</s></mark>
+<mark>  <u>seoDescription</u>=<s>&quot;Sizes, materials and airflow for a porch that blocks the afternoon sun.&quot;</s>&gt;</mark>
+  &lt;<b>Article</b> <u>id</u>=<s>&quot;article&quot;</s> <u>category</u>=<s>&quot;nha-o&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;A deep porch for a west-facing house&lt;/<b>Heading</b>&gt;
+    &lt;<b>Intro</b> <u>id</u>=<s>&quot;intro&quot;</s>&gt;Two metres of porch changed our afternoons completely.&lt;/<b>Intro</b>&gt;
+    &lt;<b>Image</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;A two-storey house with a deep porch&quot;</s> /&gt;
+    &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;text&quot;</s>&gt;The porch is 2 m deep, enough for a table and chairs.&lt;/<b>Paragraph</b>&gt;
+  &lt;/<b>Article</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div></section><aside class="box result"><p class="box-name">Result</p><p>The title inside the post is still &quot;A deep porch for a west-facing house&quot;. Only the browser tab, Google and shared links use the new line.</p>
+</aside><h3 id="what-each-box-does">What each box does <a class="anchor" href="#what-each-box-does" aria-label="#">#</a></h3><table>
+<thead>
+<tr>
+<th>Box</th>
+<th>Attribute</th>
+<th>Default</th>
+<th>Good practice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Page title</strong></td>
+<td><code>seoTitle</code></td>
+<td>Post title and site name</td>
+<td>Under about 60 characters, main point first</td>
+</tr>
+<tr>
+<td><strong>Meta description</strong></td>
+<td><code>seoDescription</code></td>
+<td>The introduction</td>
+<td>One or two sentences, under about 160 characters</td>
+</tr>
+<tr>
+<td><strong>Canonical URL</strong></td>
+<td><code>canonical</code></td>
+<td>The post's own address</td>
+<td>Change it only when the original lives on another site</td>
+</tr>
+<tr>
+<td><strong>Social image</strong></td>
+<td><code>socialImage</code></td>
+<td>The post's featured image</td>
+<td>A landscape image that still reads when small</td>
+</tr>
+<tr>
+<td><strong>Allow indexing after publication</strong></td>
+<td><code>noindex</code></td>
+<td>On</td>
+<td>Turn it off for pages nobody needs to find</td>
+</tr>
+</tbody>
+</table>
+<p>Longer text still saves. Miw only reminds you because search engines tend to cut it. Google may also choose a different line to show.</p>
+<h2 id="choose-the-shared-image">Choose the shared image <a class="anchor" href="#choose-the-shared-image" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Under <strong>Social image</strong>, click <strong>Replace image</strong> (or <strong>Choose an image</strong> if the post has none), then click an image in the library. Click <strong>Save changes</strong>.</p>
+<p><a class="shot" href="../../hinh/en/search-and-sharing-image.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/search-and-sharing-image.webp" alt="The social image (1) and the preview using it (2)" loading="lazy" width="907" height="567"></a></p>
+<p>To go back, click <strong>Use the featured image</strong>.</p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><div class="code"><p>A separate image for sharing</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;page&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>
+  <u>seoTitle</u>=<s>&quot;How deep should a west-facing porch be?&quot;</s>
+  <u>seoDescription</u>=<s>&quot;Sizes, materials and airflow for a porch that blocks the afternoon sun.&quot;</s>
+<mark>  <u>socialImage</u>=<s>&quot;tan-co&quot;</s>&gt;</mark>
+  &lt;<b>Article</b> <u>id</u>=<s>&quot;article&quot;</s> <u>category</u>=<s>&quot;nha-o&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;A deep porch for a west-facing house&lt;/<b>Heading</b>&gt;
+    &lt;<b>Intro</b> <u>id</u>=<s>&quot;intro&quot;</s>&gt;Two metres of porch changed our afternoons completely.&lt;/<b>Intro</b>&gt;
+    &lt;<b>Image</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;A two-storey house with a deep porch&quot;</s> /&gt;
+    &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;text&quot;</s>&gt;The porch is 2 m deep, enough for a table and chairs.&lt;/<b>Paragraph</b>&gt;
+  &lt;/<b>Article</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div></section><aside class="box note"><p class="box-name">Note</p><p>These settings travel with the post. If it's <strong>already published</strong>, go back to the editor and click <strong>Update</strong> before readers can see the change.</p>
+</aside><h2 id="change-the-post-s-address">Change the post's address <a class="anchor" href="#change-the-post-s-address" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Publish the post first. On the <strong>Post</strong> tab, click the pencil next to <strong>Slug</strong>. Type the new address (1) and click <strong>Save address</strong> (2).</p>
+<p><a class="shot" href="../../hinh/en/search-and-sharing-address.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/search-and-sharing-address.webp" alt="Editing the slug (1) and Save address (2)" loading="lazy" width="907" height="567"></a></p>
+</section><aside class="box result"><p class="box-name">Result</p><p>The address changes right away, with no need to click <strong>Update</strong>. Anyone opening the old address is sent to the new one, so links you've already shared keep working.</p>
+</aside><p>Old addresses are listed in <strong>Settings</strong> → <strong>Permalinks</strong> → <strong>Redirects</strong>. You can also add your own there, for example when you move posts from another website.</p>
+<p><a class="shot" href="../../hinh/en/search-and-sharing-redirects.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/search-and-sharing-redirects.webp" alt="The Redirects table with the post's old address" loading="lazy" width="907" height="567"></a></p>
+<h2 id="keep-pages-out-of-search-engines">Keep pages out of search engines <a class="anchor" href="#keep-pages-out-of-search-engines" aria-label="#">#</a></h2><table>
+<thead>
+<tr>
+<th>You want to</th>
+<th>Do this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hide one page from Google while the link still works</td>
+<td>Clear <strong>Allow indexing after publication</strong>, save, then <strong>Update</strong></td>
+</tr>
+<tr>
+<td>Hide the whole site from Google</td>
+<td><strong>Settings</strong> → <strong>General</strong> → clear <strong>Allow search engines to index this site</strong></td>
+</tr>
+<tr>
+<td>Let only certain people read it</td>
+<td>Use <a href="../private-posts/">Private or With a password</a></td>
+</tr>
+</tbody>
+</table>
+<aside class="box note"><p class="box-name">Note</p><p>Turning off indexing is a request to search engines, <strong>not a lock</strong>. Anyone with the address can still open the page.</p>
+</aside><h2 id="addresses-you-already-have">Addresses you already have <a class="anchor" href="#addresses-you-already-have" aria-label="#">#</a></h2><table>
+<thead>
+<tr>
+<th>Address</th>
+<th>What it's for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/feed</code></td>
+<td>RSS, so readers can follow new posts in a feed reader</td>
+</tr>
+<tr>
+<td><code>/sitemap.xml</code></td>
+<td>The sitemap to submit to Google Search Console</td>
+</tr>
+<tr>
+<td><code>/robots.txt</code></td>
+<td>Tells search engines where they may look</td>
+</tr>
+</tbody>
+</table>
+<p>Miw keeps all three up to date as you publish. The number of posts in the feed, and whether it carries excerpts or full posts, are in <strong>Settings</strong> → <strong>Reading</strong>.</p>
+<h2 id="when-something-looks-wrong">When something looks wrong <a class="anchor" href="#when-something-looks-wrong" aria-label="#">#</a></h2><ul>
+<li><strong>Social media still shows the old image.</strong> They keep a copy for a while. Use that network's own link checker to fetch it again.</li>
+<li><strong>Google doesn't have the post.</strong> It can take days. Check that the site is open, the post is set to <strong>Everyone</strong> and indexing is on.</li>
+<li><strong>The canonical URL is refused.</strong> Enter the full address, starting with <code>https://</code>. If you aren't sure, leave it alone.</li>
+<li><strong>Readers don't see your change.</strong> A published post needs <strong>Update</strong>.</li>
+</ul>
+<aside class="box try"><p class="box-name">Try it</p><p>Publish the post, change its slug, then open the old address in a private window. The address bar should switch to the new one by itself.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../private-posts/"><small>Previous</small>Private posts and passwords</a><a rel="next" href="../history/"><small>Next</small>History and recovery</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#prepare-a-post">Prepare a post</a></li><li class="h2"><a href="#open-search-and-sharing">Open Search and sharing</a></li><li class="h2"><a href="#write-your-own-title-and-description">Write your own title and description</a></li><li class="h3"><a href="#what-each-box-does">What each box does</a></li><li class="h2"><a href="#choose-the-shared-image">Choose the shared image</a></li><li class="h2"><a href="#change-the-post-s-address">Change the post's address</a></li><li class="h2"><a href="#keep-pages-out-of-search-engines">Keep pages out of search engines</a></li><li class="h2"><a href="#addresses-you-already-have">Addresses you already have</a></li><li class="h2"><a href="#when-something-looks-wrong">When something looks wrong</a></li></ul></aside>
+</div>
+</body>
+</html>

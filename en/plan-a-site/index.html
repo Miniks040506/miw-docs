@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sketch the page tree, then build a Services area · Miw Guide</title><meta name="description" content="Decide what is a page and what is a post. Create a parent page and three children, set their order and change an address without breaking old links.">
+<link rel="alternate" hreflang="vi" href="../../vi/plan-a-site/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5vv2lj">
+<script src="../../trang.js?my5vv2lj" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/plan-a-site/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colors, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a colored band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a colored band to reuse across pages</a></li></ol></li><li><p>Building a whole site</p><ol><li><a href="../choose-a-layout/">Choose a service page layout from 12 examples</a></li><li><a href="../nested-layouts/">Put a list and two cards in one row</a></li><li><a href="../plan-a-site/" aria-current="page">Sketch the page tree, then build a Services area</a></li><li><a href="../page-templates/">Choose a template for a services page</a></li><li><a href="../menus/">Add Services to the menu and nest a link under it</a></li><li><a href="../header-and-footer/">Keep the menu in view and arrange the footer in columns</a></li><li><a href="../sidebar/">Keep categories in view as readers scroll</a></li><li><a href="../page-with-side-menu/">Build a side menu that jumps to sections</a></li><li><a href="../site-parts/">Edit the post, category, search and 404 pages</a></li><li><a href="../categories-and-tags/">File posts in categories and add tags</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li><li><a href="../build-a-full-site/">Build a whole site with menus and a side menu</a></li></ol></li><li><p>Managing the site</p><ol><li><a href="../media-library/">The media library</a></li><li><a href="../people/">People and roles</a></li></ol></li><li><p>Publishing</p><ol><li><a href="../check-and-publish/">Check, publish and update a post</a></li><li><a href="../schedule/">Schedule a post and use the calendar</a></li><li><a href="../review/">Submit and review posts</a></li><li><a href="../private-posts/">Private posts and passwords</a></li><li><a href="../search-and-sharing/">Search and sharing</a></li><li><a href="../history/">History and recovery</a></li></ol></li><li><p>Working in code</p><ol><li><a href="../code-basics/">Write your first post in source and fix three mistakes</a></li><li><a href="../code-tools/">Find and edit text in a page’s source</a></li><li><a href="../code-layout/">Build a service page in source, from one section to three cards</a></li><li><a href="../code-recipes/">Build a porch notebook with 12 ready-to-use recipes</a></li><li><a href="../import-and-export/">Bring content in and take it out</a></li></ol></li><li><p>Commands and servers</p><ol><li><a href="../command-line/">Start and check Miw from the command line</a></li><li><a href="../run-a-site/">Run Miw on a server</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li><li><a href="../shortcuts/">Keyboard shortcuts</a></li><li><a href="../troubleshooting/">Troubleshooting</a></li><li><a href="../glossary/">Glossary</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Sketch the page tree, then build a Services area</h1><p class="lead">Decide what is a page and what is a post. Create a parent page and three children, set their order and change an address without breaking old links.</p>
+<p>You can write a single page as you go. Several pages need a sketch first, because a page's place in the tree sets its address. Nếp Nhà is a news site today. You'll add a <strong>Services</strong> area with one parent page and three child pages. A parent page is a page that holds others below it.</p>
+<p>By the end, a reader can open <code>/services</code>, click a card and land on <code>/services/garden-design</code>.</p>
+<h2 id="sketch-it-on-paper">Sketch it on paper <a class="anchor" href="#sketch-it-on-paper" aria-label="#">#</a></h2><p>Write down each page and indent the children:</p>
+<div class="code out"><pre><code>Nếp Nhà
+├─ Home
+├─ Services                 /services
+│  ├─ Garden design         /services/garden-design
+│  ├─ Porch makeover        /services/porch-makeover
+│  └─ Lighting advice       /services/lighting-advice
+├─ About
+└─ Contact</code></pre></div><p>Everything you plan to publish is one of these five kinds. Choosing the right one now saves moving it later.</p>
+<table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>Use it for</th>
+<th>On Nếp Nhà</th>
+<th>Learn it in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Page</td>
+<td>Lasting content with a fixed place in the tree</td>
+<td>Services, Contact</td>
+<td>This lesson</td>
+</tr>
+<tr>
+<td>Post</td>
+<td>Dated content, where new items push older ones down</td>
+<td>Three ways to shade a west wall</td>
+<td><a href="../first-post/">Your first post</a></td>
+</tr>
+<tr>
+<td>Category</td>
+<td>Posts on one subject, with a page that updates itself</td>
+<td>Gardens</td>
+<td><a href="../categories-and-tags/">Categories and tags</a></td>
+</tr>
+<tr>
+<td>Menu</td>
+<td>A list of links with no content of its own</td>
+<td>The row at the top</td>
+<td><a href="../menus/">Menus</a></td>
+</tr>
+<tr>
+<td>Shared parts</td>
+<td>Whatever repeats on every page</td>
+<td>Footer, sidebar</td>
+<td><a href="../header-and-footer/">Header and footer</a></td>
+</tr>
+</tbody>
+</table>
+<aside class="box tip"><p class="box-name">Tip</p><p>Ask one question: will readers still need this exact page next year? If so, make it a <strong>Page</strong>. If it is today's news, make it a <strong>Post</strong>.</p>
+</aside><h2 id="create-the-parent-page">Create the parent page <a class="anchor" href="#create-the-parent-page" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click <strong>Pages</strong> (1) in the menu on the left, then <strong>New page</strong> (2).</p>
+<p><a class="shot" href="../../hinh/en/plan-a-site-start.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/plan-a-site-start.webp" alt="Pages (1) and the New page button (2)" loading="lazy" width="907" height="567"></a></p>
+<p>Type <strong>Services</strong> in <strong>Page title</strong> (1). <strong>Address</strong> (2) fills in as <code>services</code>. Leave <strong>Parent page</strong> (3) at <strong>None</strong>. Click <strong>Create draft</strong> (4).</p>
+<p><a class="shot" href="../../hinh/en/plan-a-site-parent.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/plan-a-site-parent.webp" alt="Page title (1), Address (2), Parent page (3) and Create draft (4)" loading="lazy" width="907" height="567"></a></p>
+<p>The editor opens. Click <strong>Publish</strong>, <strong>Publish now</strong>, then <strong>Back to pages</strong>. You'll add content later. Publishing the parent first means the path to its children always opens.</p>
+</section><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Page title</td>
+<td>Empty, required</td>
+<td>Becomes the large title at the top</td>
+</tr>
+<tr>
+<td>Address</td>
+<td>Taken from the title, without accents</td>
+<td>The last part of the path. Lowercase letters, digits and dashes only</td>
+</tr>
+<tr>
+<td>Parent page</td>
+<td>None</td>
+<td>Puts the page under another one. The parent's address comes first</td>
+</tr>
+<tr>
+<td>Order</td>
+<td>Last in its group</td>
+<td>Position among pages with the same parent</td>
+</tr>
+<tr>
+<td>Start with</td>
+<td>A blank page</td>
+<td>Pick a ready-made whole page or <a href="../patterns/">a saved pattern</a></td>
+</tr>
+<tr>
+<td>Template</td>
+<td>Default page</td>
+<td>The frame around the content. See <a href="../page-templates/">the four templates</a></td>
+</tr>
+<tr>
+<td>Add to main menu</td>
+<td>Off</td>
+<td>Adds the page to the end of the menu as soon as it is created</td>
+</tr>
+</tbody>
+</table>
+<h2 id="put-a-child-page-inside">Put a child page inside <a class="anchor" href="#put-a-child-page-inside" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click <strong>New page</strong> again. Type <strong>Garden design</strong>. Under <strong>Parent page</strong> (1), choose <strong>Services</strong>. The line below <strong>Address</strong> becomes <code>…/services/garden-design</code>. Leave <strong>Order</strong> (2) at 1. In <strong>Page hierarchy</strong> on the right, the new page (3) is indented under <strong>Services</strong>.</p>
+<p><a class="shot" href="../../hinh/en/plan-a-site-child.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/plan-a-site-child.webp" alt="Parent page (1), Order (2) and the indented new page in the tree (3)" loading="lazy" width="907" height="567"></a></p>
+<p>Click <strong>Create draft</strong> and publish it as before. Repeat for <strong>Porch makeover</strong> and <strong>Lighting advice</strong>.</p>
+</section><aside class="box note"><p class="box-name">Note</p><p>The page tree and the menu are separate. Placing a page under <strong>Services</strong> doesn't create a submenu. <a href="../menus/">The menu lesson</a> shows how.</p>
+</aside><h2 id="change-the-order">Change the order <a class="anchor" href="#change-the-order" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>The <strong>Pages</strong> list shows the full address below each title (1). Click <strong>Reorder pages</strong> (2) at the bottom of the list.</p>
+<p><a class="shot" href="../../hinh/en/plan-a-site-list.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/plan-a-site-list.webp" alt="Address of a child page (1) and Reorder pages (2)" loading="lazy" width="907" height="567"></a></p>
+<p>Click the up arrow (1) beside <strong>Lighting advice</strong> to move it ahead of <strong>Porch makeover</strong>. Click <strong>Save order</strong> (2).</p>
+<p><a class="shot" href="../../hinh/en/plan-a-site-order.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/plan-a-site-order.webp" alt="The up arrow (1) and Save order (2)" loading="lazy" width="907" height="567"></a></p>
+<p>The arrows only move a page among others with the same parent.</p>
+</section><h2 id="link-the-parent-to-its-children">Link the parent to its children <a class="anchor" href="#link-the-parent-to-its-children" aria-label="#">#</a></h2><p>Miw doesn't list child pages on the parent by itself. Add three cards, one for each page.</p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Open <strong>Services</strong>. Add a three-column <strong>Grid</strong> with a <strong>Section</strong> in each cell, holding a heading and one sentence. Click a section, open the <strong>Block</strong> tab, click <strong>Add link</strong> and choose the child page. <a href="../grid/">The grid lesson</a> walks through clickable cards.</p>
+<p><a class="shot" href="../../hinh/en/plan-a-site-cards.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/plan-a-site-cards.webp" alt="Three cards: Garden design, Lighting advice and Porch makeover" loading="lazy" width="907" height="567"></a></p>
+<p>Click <strong>Update</strong> to publish what you added.</p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>Click <strong>Source</strong>, select everything and paste this:</p>
+<div class="code"><p>Services</p><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;services&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Heading</b> <u>id</u>=<s>&quot;title&quot;</s> <u>level</u>=<s>&quot;1&quot;</s>&gt;Services&lt;/<b>Heading</b>&gt;
+  &lt;<b>Paragraph</b> <u>id</u>=<s>&quot;intro&quot;</s>&gt;Pick the job you have in mind. Each page explains the work and what to prepare.&lt;/<b>Paragraph</b>&gt;
+<mark>  &lt;<b>Grid</b> <u>id</u>=<s>&quot;cards&quot;</s> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;20&quot;</s>&gt;</mark>
+<mark>    &lt;<b>Section</b> <u>id</u>=<s>&quot;garden&quot;</s> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>href</u>=<s>&quot;/services/garden-design&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;Garden design&lt;/<b>Heading</b>&gt;</mark>
+<mark>      &lt;<b>Paragraph</b>&gt;Choose plants to suit your light and your free time.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>    &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;<b>Section</b> <u>id</u>=<s>&quot;light&quot;</s> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>href</u>=<s>&quot;/services/lighting-advice&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;Lighting advice&lt;/<b>Heading</b>&gt;</mark>
+<mark>      &lt;<b>Paragraph</b>&gt;Put a lamp where you actually read.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>    &lt;/<b>Section</b>&gt;</mark>
+<mark>    &lt;<b>Section</b> <u>id</u>=<s>&quot;porch&quot;</s> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>href</u>=<s>&quot;/services/porch-makeover&quot;</s>&gt;</mark>
+<mark>      &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;Porch makeover&lt;/<b>Heading</b>&gt;</mark>
+<mark>      &lt;<b>Paragraph</b>&gt;Shade, drainage and somewhere for shoes.&lt;/<b>Paragraph</b>&gt;</mark>
+<mark>    &lt;/<b>Section</b>&gt;</mark>
+<mark>  &lt;/<b>Grid</b>&gt;</mark>
+&lt;/<b>Page</b>&gt;</code></pre></div><p><code>Grid</code> lays out the row and <code>columns=&quot;3&quot;</code> gives it three cells. Each <code>Section</code> is a card. <code>href</code> makes the whole card clickable. Here it holds a path that starts with <code>/</code>. When you pick a page in the link dialog, Miw writes <code>content:</code> and the page's ID instead, so the link survives a change of address. Prefer that on a real site.</p>
+</section><aside class="box result"><p class="box-name">Result</p><p>Open <code>/services</code> on the site and click <strong>Garden design</strong>. The path at the top reads <strong>Home / Services / Garden design</strong>. Miw builds it from the page tree.</p>
+<p><a class="shot" href="../../hinh/en/plan-a-site-crumbs.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/plan-a-site-crumbs.webp" alt="The path from Home through Services" loading="lazy" width="907" height="567"></a></p>
+</aside><h2 id="change-an-address-after-publishing">Change an address after publishing <a class="anchor" href="#change-an-address-after-publishing" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Open <strong>Services</strong>. On the <strong>Page</strong> tab at the right, click the pencil beside <strong>Slug</strong>. Type <code>home-services</code> (1) and click <strong>Save address</strong> (2).</p>
+<p><a class="shot" href="../../hinh/en/plan-a-site-address.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/plan-a-site-address.webp" alt="The Slug field (1) and Save address (2)" loading="lazy" width="907" height="567"></a></p>
+<p>All three children move too, to <code>/home-services/…</code>. Anyone who opens an old address is sent to the new one, including the children's old addresses. You don't need to set up redirects.</p>
+</section><h2 id="move-a-page-somewhere-else">Move a page somewhere else <a class="anchor" href="#move-a-page-somewhere-else" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Open <strong>Lighting advice</strong>. On the <strong>Page</strong> tab, <strong>Parent page</strong> says <strong>Services</strong>. Choose <strong>None</strong> to move the page to the top level, or pick another page. Miw saves at once and the address follows.</p>
+<p><a class="shot" href="../../hinh/en/plan-a-site-move.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/plan-a-site-move.webp" alt="Parent page in the panel on the right" loading="lazy" width="907" height="567"></a></p>
+<p>The page goes to the end of its new group. The list leaves out the page itself and anything below it.</p>
+</section><h2 id="when-something-looks-wrong">When something looks wrong <a class="anchor" href="#when-something-looks-wrong" aria-label="#">#</a></h2><ul>
+<li><strong>“This address is already in use.”</strong> Two pages under the same parent can't share an address. Change <strong>Address</strong>, or look for the old page in <strong>Pages</strong> and in <strong>Trash</strong>.</li>
+<li><strong>A child page says it can't be found.</strong> It is still a draft. Check the <strong>Status</strong> column in the list and publish it.</li>
+<li><strong>Parent page is dimmed.</strong> Once a page is published, only someone who can publish may move it. Ask an editor or the site owner.</li>
+<li><strong>You published, but the site looks the same.</strong> Miw needs a few seconds to rebuild the page. Wait, then reload.</li>
+<li><strong>The new order didn't change the menu.</strong> The menu has its own order. Edit it in <a href="../menus/">Menus</a>.</li>
+</ul>
+<aside class="box try"><p class="box-name">Try it</p><p>Create <strong>Questions to answer</strong> under <strong>Garden design</strong>. You've got it right when the list shows a three-part address and the path on the page has four names.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../nested-layouts/"><small>Previous</small>Put a list and two cards in one row</a><a rel="next" href="../page-templates/"><small>Next</small>Choose a template for a services page</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#sketch-it-on-paper">Sketch it on paper</a></li><li class="h2"><a href="#create-the-parent-page">Create the parent page</a></li><li class="h2"><a href="#put-a-child-page-inside">Put a child page inside</a></li><li class="h2"><a href="#change-the-order">Change the order</a></li><li class="h2"><a href="#link-the-parent-to-its-children">Link the parent to its children</a></li><li class="h2"><a href="#change-an-address-after-publishing">Change an address after publishing</a></li><li class="h2"><a href="#move-a-page-somewhere-else">Move a page somewhere else</a></li><li class="h2"><a href="#when-something-looks-wrong">When something looks wrong</a></li></ul></aside>
+</div>
+</body>
+</html>
