@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Put a photo and text side by side in columns · Miw Guide</title><meta name="description" content="Choose two to four columns, set their widths, gap and vertical alignment, then stack the photo above the text on phones.">
+<link rel="alternate" hreflang="vi" href="../../vi/columns/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5ewey6">
+<script src="../../trang.js?my5ewey6" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/columns/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colours, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/" aria-current="page">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a coloured band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a coloured band to reuse across pages</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Put a photo and text side by side in columns</h1><p class="lead">Choose two to four columns, set their widths, gap and vertical alignment, then stack the photo above the text on phones.</p>
+<p>Want a photo on the left and text on the right while the paragraph above still spans the page? Add a <strong>Columns</strong> block just below that paragraph. It divides only that part of your story. The <a href="../page-anatomy/">site’s own Read more column</a> stays where it is.</p>
+<p>By the end, the photo will take 60% of the space left after the gap and the text will take 40%. On phones, readers will see the photo first and the text underneath.</p>
+<h2 id="add-two-columns-below-a-paragraph">Add two columns below a paragraph <a class="anchor" href="#add-two-columns-below-a-paragraph" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Open a draft page in <strong>Design</strong>. Click the paragraph just above where you want the columns. In this example it reads “The porch is only two metres deep.”</p>
+<ol>
+<li>Click <strong>Add block</strong> (1).</li>
+<li>Under <strong>Layout</strong>, click <strong>Columns</strong> (2). Click the × <strong>Close</strong> button at the top of the panel.</li>
+</ol>
+<p><a class="shot" href="../../hinh/en/columns-1.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/columns-1.webp" alt="Add block (1) and Columns (2) in the Layout group" loading="lazy" width="237" height="519"></a></p>
+<p>Two <strong>Write here</strong> prompts appear side by side. Each one sits in a <strong>Section</strong>, a box that can hold several blocks.</p>
+<p><a class="shot" href="../../hinh/en/columns-empty.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/columns-empty.webp" alt="Two empty sections, the left one (1) for the photo and the right one (2) for text" loading="lazy" width="443" height="56"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>In <strong>Source</strong>, put <code>&lt;Columns&gt;</code> immediately after the closing <code>&lt;/Paragraph&gt;</code> of the paragraph above. Each <code>&lt;Section&gt;</code> inside it is one column. The empty paragraphs give you a place to type.</p>
+<div class="code"><pre><code>&lt;<b>Columns</b>&gt;
+  &lt;<b>Section</b>&gt;&lt;<b>Paragraph</b>&gt;&lt;/<b>Paragraph</b>&gt;&lt;/<b>Section</b>&gt;
+  &lt;<b>Section</b>&gt;&lt;<b>Paragraph</b>&gt;&lt;/<b>Paragraph</b>&gt;&lt;/<b>Section</b>&gt;
+&lt;/<b>Columns</b>&gt;</code></pre></div></section><h2 id="put-the-photo-on-the-left-and-text-on-the-right">Put the photo on the left and text on the right <a class="anchor" href="#put-the-photo-on-the-left-and-text-on-the-right" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click <strong>Write here</strong> on the left (1). Click <strong>Add block</strong>, then choose <strong>Image</strong> under <strong>Media</strong>.</p>
+<p><a class="shot" href="../../hinh/en/columns-image.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/columns-image.webp" alt="Image in the Media group" loading="lazy" width="232" height="101"></a></p>
+<p>Type <code>mai-hien</code> in <strong>Search images</strong>. Click <strong>mai-hien.jpg</strong>, then click <strong>Close</strong> in the block panel. This example uses a photo without a caption. If yours has one, you can <a href="../images/">edit the text below the photo</a>.</p>
+<p><a class="shot" href="../../hinh/en/columns-library.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/columns-library.webp" alt="The search for mai-hien finds a photo of a two-storey house" loading="lazy" width="144" height="171"></a></p>
+<p>Click <strong>Write here</strong> on the right (2). Type “The deep roof shades the glass doors.” The text has its own column, so you can skip adding spaces to push it to the right.</p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>Replace the first empty paragraph with an <code>Image</code>. The <code>asset</code> value is the library ID without the <code>.jpg</code> extension. The <code>alt</code> text describes the photo to readers who can’t see it. Type the sentence inside the second <code>Paragraph</code>.</p>
+<div class="code"><pre><code>&lt;<b>Columns</b>&gt;
+  &lt;<b>Section</b>&gt;
+    &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;A two-storey house with a deep tiled roof&quot;</s> /&gt;
+  &lt;/<b>Section</b>&gt;
+  &lt;<b>Section</b>&gt;
+    &lt;<b>Paragraph</b>&gt;The deep roof shades the glass doors.&lt;/<b>Paragraph</b>&gt;
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Columns</b>&gt;</code></pre></div></section><h2 id="choose-the-number-of-columns-and-the-gap">Choose the number of columns and the gap <a class="anchor" href="#choose-the-number-of-columns-and-the-gap" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>While you type, only the paragraph is selected. To change the whole row, look below the editing area. Click <strong>Columns</strong> between <strong>Page</strong> and <strong>Section</strong>. The <strong>Block</strong> tab on the right now shows settings for the row.</p>
+<p><a class="shot" href="../../hinh/en/columns-crumb.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/columns-crumb.webp" alt="The path from Page through Columns and Section to Paragraph" loading="lazy" width="203" height="42"></a></p>
+<ol>
+<li>Under <strong>Columns</strong> (1), choose <strong>2</strong> for the photo and text. Choose <strong>3</strong> or <strong>4</strong> if you need more columns.</li>
+<li>In <strong>Gap</strong> (2), enter <strong>24</strong> and click outside the field. This leaves 24 pixels between the columns.</li>
+</ol>
+<p><a class="shot" href="../../hinh/en/columns-count.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/columns-count.webp" alt="Columns (1) set to 2 and Gap (2) set to 24" loading="lazy" width="215" height="189"></a></p>
+<p>Choose the count before setting widths. Changing the count makes the columns equal again. If you remove a column, Miw moves its text and images into the last remaining column.</p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>The number of <code>Section</code> blocks directly inside <code>Columns</code> sets the count. Use two to four. Add <code>gap=&quot;24&quot;</code> to the opening <code>&lt;Columns&gt;</code> tag to set the space in pixels. Use a whole number from 0 to 96. With <code>0</code> the columns touch.</p>
+</section><h2 id="give-the-photo-60-of-the-space">Give the photo 60% of the space <a class="anchor" href="#give-the-photo-60-of-the-space" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Hold <strong>Alt</strong> to prevent snapping to a guide. Drag the divider <strong>between the two columns</strong> to the right. When you see <strong>60% / 40%</strong>, release the mouse, then <strong>Alt</strong>. Dragging the outside edge resizes the whole row.</p>
+<p><a class="shot" href="../../hinh/en/columns-2.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/columns-2.webp" alt="The divider between the photo and the paragraph outlined in red" loading="lazy" width="434" height="219"></a></p>
+<p>Check the two <strong>Column widths</strong> fields in the <strong>Block</strong> tab. As one column grows, its neighbour shrinks. To return to 50% each, click <strong>Make the columns equal</strong>.</p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>Add <code>widths=&quot;60 40&quot;</code> to the opening <code>&lt;Columns&gt;</code> tag. Enter one number per column from left to right, separated by spaces. Use numbers from 10 to 90 that add up to 100. Leave out the <code>%</code> sign. Omit <code>widths</code> for equal columns.</p>
+</section><h2 id="centre-the-text-vertically-and-choose-a-phone-layout">Centre the text vertically and choose a phone layout <a class="anchor" href="#centre-the-text-vertically-and-choose-a-phone-layout" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><ol>
+<li>Under <strong>Items</strong> (1), choose <strong>Center</strong>. The short paragraph will sit halfway down the photo. <strong>Top</strong> and <strong>Bottom</strong> line it up with the top or bottom of the row. <strong>Stretch</strong> makes the column boxes equally tall, which works well with coloured backgrounds.</li>
+<li>Under <strong>On phones</strong> (2), try <strong>Side by side</strong> to keep both columns in a row. For a photo and a full sentence, switch back to <strong>Stacked</strong> to give the text more room.</li>
+</ol>
+<p><a class="shot" href="../../hinh/en/columns-options.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/columns-options.webp" alt="Widths of 60% and 40%, Items (1) set to Center and On phones (2) set to Stacked" loading="lazy" width="215" height="262"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>The <code>items</code> setting controls vertical alignment. Use <code>start</code> for the top, <code>center</code> for the middle, <code>end</code> for the bottom or <code>stretch</code> for equally tall boxes.</p>
+<p>Use <code>phone=&quot;keep&quot;</code> to keep the columns side by side on phones. With <code>phone=&quot;stack&quot;</code> the columns run from top to bottom in the order they appear in the code. This is also the default if you leave out <code>phone</code>.</p>
+<p>Here’s the finished row. To copy it in one go, replace your existing <code>Columns</code> block with this one.</p>
+<div class="code"><pre><code>&lt;<b>Columns</b> <u>gap</u>=<s>&quot;24&quot;</s> <u>widths</u>=<s>&quot;60 40&quot;</s> <u>items</u>=<s>&quot;center&quot;</s> <u>phone</u>=<s>&quot;stack&quot;</s>&gt;
+  &lt;<b>Section</b>&gt;
+    &lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;A two-storey house with a deep tiled roof&quot;</s> /&gt;
+  &lt;/<b>Section</b>&gt;
+  &lt;<b>Section</b>&gt;
+    &lt;<b>Paragraph</b>&gt;The deep roof shades the glass doors.&lt;/<b>Paragraph</b>&gt;
+  &lt;/<b>Section</b>&gt;
+&lt;/<b>Columns</b>&gt;</code></pre></div></section><h2 id="check-both-screen-sizes">Check both screen sizes <a class="anchor" href="#check-both-screen-sizes" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click <strong>Preview</strong> in the top bar.</p>
+<p><a class="shot" href="../../hinh/en/columns-preview.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/columns-preview.webp" alt="Preview beside Publish" loading="lazy" width="256" height="45"></a></p>
+<p>On <strong>Desktop</strong>, the photo is wider than the text column. The sentence sits halfway down the photo.</p>
+<p><a class="shot" href="../../hinh/en/columns-wide.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/columns-wide.webp" alt="The house on the left and the sentence on the right with 24 pixels between them" loading="lazy" width="755" height="344"></a></p>
+<p>Click <strong>Phone</strong>. The opening paragraph still sits above the whole row. The photo comes next, followed by the sentence.</p>
+<p><a class="shot" href="../../hinh/en/columns-phone.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/columns-phone.webp" alt="Phone preview with the photo above the text" loading="lazy" width="289" height="442"></a></p>
+</section><aside class="box try"><p class="box-name">Try it</p><p>Click <strong>Back to editor</strong>. In the row’s <strong>Block</strong> tab, change <strong>Columns</strong> to <strong>3</strong>. Look for a new empty space on the right. The photo and sentence should still be there, and <strong>Column widths</strong> should have three fields.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../page-anatomy/"><small>Previous</small>Find out which parts of a page to build</a><a rel="next" href="../grid/"><small>Next</small>Make a grid of equal, clickable cards</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#add-two-columns-below-a-paragraph">Add two columns below a paragraph</a></li><li class="h2"><a href="#put-the-photo-on-the-left-and-text-on-the-right">Put the photo on the left and text on the right</a></li><li class="h2"><a href="#choose-the-number-of-columns-and-the-gap">Choose the number of columns and the gap</a></li><li class="h2"><a href="#give-the-photo-60-of-the-space">Give the photo 60% of the space</a></li><li class="h2"><a href="#centre-the-text-vertically-and-choose-a-phone-layout">Centre the text vertically and choose a phone layout</a></li><li class="h2"><a href="#check-both-screen-sizes">Check both screen sizes</a></li></ul></aside>
+</div>
+</body>
+</html>

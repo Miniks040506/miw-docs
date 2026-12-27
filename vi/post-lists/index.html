@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tạo danh sách bài tự cập nhật theo chuyên mục hoặc thẻ · Hướng dẫn Miw</title><meta name="description" content="Bày hai bài Sân vườn cạnh nhau, cho người đọc chuyển trang và viết lời báo khi chưa có bài phù hợp.">
+<link rel="alternate" hreflang="en" href="../../en/post-lists/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5ewey6">
+<script src="../../trang.js?my5ewey6" defer></script>
+</head>
+<body data-copy="Chép" data-copied="Đã chép" data-none="Không thấy bài nào khớp.">
+<a class="skip" href="#noi-dung">Tới nội dung</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Mục lục</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Hướng dẫn Miw</a>
+<div class="find"><input type="search" placeholder="Tìm trong hướng dẫn" aria-label="Tìm trong hướng dẫn" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="en" href="../../en/post-lists/">English</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Mục lục"><ol><li><p>Bắt đầu</p><ol><li><a href="../introduction/">Làm quen với Miw và chọn cách viết</a></li><li><a href="../install/">Chạy trang tin Nếp Nhà trên máy của bạn</a></li><li><a href="../tour/">Tìm các nút soạn bài và sắp xếp màn viết</a></li><li><a href="../first-post/">Viết và đăng bài đầu tiên</a></li></ol></li><li><p>Viết nội dung</p><ol><li><a href="../text/">Chia bài thành từng mục và định dạng chữ</a></li><li><a href="../lists-and-tables/">Viết danh sách và lập bảng</a></li><li><a href="../images/">Chèn ảnh, chọn khung cắt và ghép bộ ảnh</a></li><li><a href="../video/">Thêm video từ YouTube hoặc thư viện</a></li><li><a href="../links-and-buttons/">Gắn liên kết vào chữ và sửa nút dẫn sai</a></li></ol></li><li><p>Làm đẹp</p><ol><li><a href="../block-style/">Làm nổi một đoạn văn rồi chép kiểu sang đoạn khác</a></li><li><a href="../size-and-spacing/">Kéo mép khối để đổi chiều rộng, chiều cao và khoảng cách</a></li><li><a href="../site-style/">Đổi màu, phông chữ và góc ảnh cho cả website</a></li></ol></li><li><p>Chia bố cục</p><ol><li><a href="../page-anatomy/">Nhận ra phần nào của trang bạn cần dựng</a></li><li><a href="../columns/">Chia cột để đặt ảnh và chữ cạnh nhau</a></li><li><a href="../grid/">Xếp các thẻ bằng nhau và cho phép bấm cả thẻ</a></li><li><a href="../sections/">Làm ảnh bìa, dải màu và hàng số liệu</a></li><li><a href="../post-lists/" aria-current="page">Tạo danh sách bài tự cập nhật theo chuyên mục hoặc thẻ</a></li><li><a href="../free-layout/">Kéo chữ chồng lên một góc ảnh</a></li><li><a href="../screen-sizes/">Đổi cỡ chữ và ẩn đường kẻ trên điện thoại</a></li><li><a href="../patterns/">Lưu một dải màu để dùng lại trên nhiều trang</a></li></ol></li><li><p>Thực hành</p><ol><li><a href="../rebuild-a-post/">Dựng lại bài Một mùa hè dưới mái hiên theo ảnh</a></li><li><a href="../build-a-home-page/">Dựng trang chủ Nhà có vườn, vườn có người theo ảnh</a></li></ol></li><li><p>Tra cứu</p><ol><li><a href="../all-blocks/">Tất cả khối</a></li><li><a href="../all-styles/">Tất cả thuộc tính kiểu</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Tạo danh sách bài tự cập nhật theo chuyên mục hoặc thẻ</h1><p class="lead">Bày hai bài Sân vườn cạnh nhau, cho người đọc chuyển trang và viết lời báo khi chưa có bài phù hợp.</p>
+<p>Bạn muốn mỗi bài làm vườn mới đăng tự xuất hiện trên trang “Chuyện trong vườn”? Khối <strong>Danh sách bài</strong> tìm các bài đã đăng theo điều kiện bạn chọn. Bạn chỉ cần đặt khối một lần.</p>
+<p>Trên <a href="../install/">Nếp Nhà</a> mới cài, chuyên mục <strong>Sân vườn</strong> có bốn bài. Bạn sẽ chia chúng thành hai trang, mỗi trang hai bài, xếp từ mới đến cũ.</p>
+<h2 id="them-danh-sach-duoi-tieu-de">Thêm danh sách dưới tiêu đề <a class="anchor" href="#them-danh-sach-duoi-tieu-de" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Mở một trang nháp ở <strong>Thiết kế</strong>. Bấm vào tiêu đề “Chuyện trong vườn”.</p>
+<ol>
+<li>Bấm <strong>Thêm khối</strong> (1). Gõ <em>Danh sách bài</em> vào ô <strong>Tìm khối</strong>.</li>
+<li>Bấm <strong>Danh sách bài</strong> (2) trong nhóm <strong>Website</strong> rồi bấm dấu × <strong>Đóng</strong>. Để khối vừa thêm được chọn.</li>
+</ol>
+<p><a class="shot" href="../../hinh/vi/post-lists-add.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/post-lists-add.webp" alt="Thêm khối (1) và kết quả Danh sách bài (2)" loading="lazy" width="228" height="271"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><p>Trong <strong>Mã nguồn</strong>, đặt dòng sau ngay dưới thẻ đóng <code>&lt;/Heading&gt;</code> của tiêu đề. <code>PostList</code> tự tìm bài nên bạn không cần gõ tên từng bài vào giữa hai thẻ. Dấu <code>/&gt;</code> đóng khối ngay trên dòng này.</p>
+<div class="code"><pre><code>&lt;<b>PostList</b> /&gt;</code></pre></div></section><h2 id="chon-bai-va-so-luong">Chọn bài và số lượng <a class="anchor" href="#chon-bai-va-so-luong" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Trong tab <strong>Khối</strong> bên phải, giữ <strong>Nguồn</strong> là <strong>Bài viết</strong>.</p>
+<ol>
+<li>Chọn <strong>Sân vườn</strong> ở <strong>Chuyên mục</strong> (1). Để trống ô <strong>Thẻ</strong> để lấy tất cả bài trong chuyên mục này.</li>
+<li>Giữ <strong>Thứ tự</strong> là <strong>Mới nhất trước</strong>. Nhập <strong>2</strong> ở <strong>Số bài</strong> (2). Giữ <strong>Bỏ qua số bài đầu</strong> là <strong>0</strong> để bắt đầu từ bài mới nhất.</li>
+</ol>
+<p><a class="shot" href="../../hinh/vi/post-lists-filter.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/post-lists-filter.webp" alt="Chuyên mục Sân vườn (1) và Số bài là 2 (2)" loading="lazy" width="215" height="306"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><p><code>category=&quot;san-vuon&quot;</code> chọn chuyên mục theo mã của nó ở Nếp Nhà. Bỏ <code>category</code> để tìm trong mọi chuyên mục. <code>limit=&quot;2&quot;</code> lấy tối đa hai bài một lần. Bạn có thể nhập từ 1 đến 50. Miw mặc định xếp bài mới nhất trước.</p>
+<div class="code"><pre><code>&lt;<b>PostList</b> <u>category</u>=<s>&quot;san-vuon&quot;</s> <u>limit</u>=<s>&quot;2&quot;</s> /&gt;</code></pre></div></section><h2 id="bay-hai-bai-canh-nhau-va-bat-chuyen-trang">Bày hai bài cạnh nhau và bật chuyển trang <a class="anchor" href="#bay-hai-bai-canh-nhau-va-bat-chuyen-trang" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Ở <strong>Bố cục</strong>, thử <strong>Danh sách gọn</strong>. Ô <strong>Số cột</strong> biến mất. Chọn lại <strong>Thẻ</strong> để mỗi bài có một ô riêng. Đây là cách bày bài. Ô <strong>Thẻ</strong> bên dưới <strong>Chuyên mục</strong> ở bước trước dùng để lọc bài theo chủ đề.</p>
+<ol>
+<li>Nhập <strong>2</strong> vào <strong>Số cột</strong> (1) để hai bài đứng cạnh nhau. Giữ <strong>Hiện đoạn trích</strong> bật để mỗi bài có vài dòng giới thiệu.</li>
+<li>Bật <strong>Hiện nút chuyển trang</strong> (2). Người đọc có thể xem các bài còn lại.</li>
+<li>Ở <strong>Khi không có bài</strong>, giữ <strong>Hiện lời báo</strong>. Gõ “Chưa có bài làm vườn phù hợp.” vào <strong>Lời báo</strong> (3). Nếu muốn cả danh sách biến mất khi trống, chọn <strong>Ẩn khối</strong>.</li>
+</ol>
+<p><a class="shot" href="../../hinh/vi/post-lists-layout.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/post-lists-layout.webp" alt="Số cột (1), công tắc chuyển trang (2) và lời báo khi danh sách trống (3)" loading="lazy" width="215" height="300"></a></p>
+<p>Nhìn dưới hai bài. Dòng <strong>1–2 trong 4 bài</strong> cho biết còn hai bài nữa. Người đọc dùng <strong>2</strong> hoặc <strong>Sau</strong> để xem tiếp. Nếu số bài tìm được vừa một trang, Miw không cần hiện nút chuyển trang.</p>
+<p><a class="shot" href="../../hinh/vi/post-lists-pages.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/post-lists-pages.webp" alt="Cuối danh sách có số bài, trang 1, trang 2 và nút Sau" loading="lazy" width="434" height="51"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><p><code>layout=&quot;small&quot;</code> bày danh sách gọn. Bỏ thuộc tính này để trở lại dạng thẻ mặc định, hoặc ghi <code>layout=&quot;grid&quot;</code>. Thêm các lựa chọn sau.</p>
+<ul>
+<li><code>columns=&quot;2&quot;</code> chia mỗi hàng thành hai cột. <code>limit</code> vẫn quyết định số bài trên cả trang.</li>
+<li><code>pages=&quot;true&quot;</code> bật chuyển trang.</li>
+<li><code>emptyText</code> là câu hiện khi không tìm được bài. Muốn ẩn khối lúc đó, dùng <code>empty=&quot;hide&quot;</code> thay cho lời báo.</li>
+</ul>
+<div class="code"><pre><code>&lt;<b>PostList</b> <u>category</u>=<s>&quot;san-vuon&quot;</s> <u>limit</u>=<s>&quot;2&quot;</s> <u>columns</u>=<s>&quot;2&quot;</s> <u>pages</u>=<s>&quot;true&quot;</s> <u>emptyText</u>=<s>&quot;Chưa có bài làm vườn phù hợp.&quot;</s> /&gt;</code></pre></div></section><h2 id="thu-loc-theo-the-va-kiem-tra-loi-bao">Thử lọc theo thẻ và kiểm tra lời báo <a class="anchor" href="#thu-loc-theo-the-va-kiem-tra-loi-bao" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Trở lại ô <strong>Thẻ</strong> ngay dưới <strong>Chuyên mục</strong>. Thẻ đánh dấu các bài cùng nói về một chủ đề. Gõ mã <code>mai-hien</code> rồi bấm ra ngoài. Dùng chữ thường không dấu, chữ số và dấu gạch nối. Gõ ở đây chỉ lọc danh sách, không gắn thẻ vào bài.</p>
+<p><a class="shot" href="../../hinh/vi/post-lists-tag.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/post-lists-tag.webp" alt="Ô Thẻ chứa mã mai-hien bên dưới chuyên mục Sân vườn" loading="lazy" width="205" height="125"></a></p>
+<p>Khi chọn cả hai điều kiện, bài phải thuộc <strong>Sân vườn</strong> và có thẻ <code>mai-hien</code>. Trên bản mẫu chưa có bài nào như vậy. Bạn sẽ thấy lời báo vừa viết.</p>
+<p><a class="shot" href="../../hinh/vi/post-lists-empty.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/post-lists-empty.webp" alt="Lời báo Chưa có bài làm vườn phù hợp. thay cho hai thẻ bài" loading="lazy" width="219" height="41"></a></p>
+<p>Xóa <code>mai-hien</code> để hai bài Sân vườn hiện lại. Khi đã có thẻ của riêng bạn, chọn <strong>Mọi chuyên mục</strong> rồi nhập mã thẻ nếu muốn tìm theo thẻ trên toàn website.</p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><p>Thêm <code>tag=&quot;mai-hien&quot;</code> trước <code>/&gt;</code> trong ví dụ trên để lọc theo mã thẻ. Giữ <code>category</code> để áp dụng cả hai điều kiện. Bỏ <code>category</code> nếu chỉ lọc theo thẻ. Kết thúc ví dụ bằng cách giữ <code>category=&quot;san-vuon&quot;</code> và bỏ <code>tag</code>.</p>
+</section><aside class="box try"><p class="box-name">Tự làm</p><p>Để trống <strong>Thẻ</strong> và đổi <strong>Số bài</strong> thành <strong>1</strong>. Trên Nếp Nhà mới cài, bạn sẽ thấy một bài và số <strong>4</strong> ở hàng chuyển trang.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../sections/"><small>Bài trước</small>Làm ảnh bìa, dải màu và hàng số liệu</a><a rel="next" href="../free-layout/"><small>Bài tiếp</small>Kéo chữ chồng lên một góc ảnh</a></nav></main>
+<aside class="inside"><p>Trong bài này</p><ul><li class="h2"><a href="#them-danh-sach-duoi-tieu-de">Thêm danh sách dưới tiêu đề</a></li><li class="h2"><a href="#chon-bai-va-so-luong">Chọn bài và số lượng</a></li><li class="h2"><a href="#bay-hai-bai-canh-nhau-va-bat-chuyen-trang">Bày hai bài cạnh nhau và bật chuyển trang</a></li><li class="h2"><a href="#thu-loc-theo-the-va-kiem-tra-loi-bao">Thử lọc theo thẻ và kiểm tra lời báo</a></li></ul></aside>
+</div>
+</body>
+</html>

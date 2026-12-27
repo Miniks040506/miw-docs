@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chạy trang tin Nếp Nhà trên máy của bạn · Hướng dẫn Miw</title><meta name="description" content="Mở Miw với dữ liệu mẫu, tạo tài khoản chủ và vào trang quản trị lần đầu.">
+<link rel="alternate" hreflang="en" href="../../en/install/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5ewey6">
+<script src="../../trang.js?my5ewey6" defer></script>
+</head>
+<body data-copy="Chép" data-copied="Đã chép" data-none="Không thấy bài nào khớp.">
+<a class="skip" href="#noi-dung">Tới nội dung</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Mục lục</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Hướng dẫn Miw</a>
+<div class="find"><input type="search" placeholder="Tìm trong hướng dẫn" aria-label="Tìm trong hướng dẫn" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="en" href="../../en/install/">English</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Mục lục"><ol><li><p>Bắt đầu</p><ol><li><a href="../introduction/">Làm quen với Miw và chọn cách viết</a></li><li><a href="../install/" aria-current="page">Chạy trang tin Nếp Nhà trên máy của bạn</a></li><li><a href="../tour/">Tìm các nút soạn bài và sắp xếp màn viết</a></li><li><a href="../first-post/">Viết và đăng bài đầu tiên</a></li></ol></li><li><p>Viết nội dung</p><ol><li><a href="../text/">Chia bài thành từng mục và định dạng chữ</a></li><li><a href="../lists-and-tables/">Viết danh sách và lập bảng</a></li><li><a href="../images/">Chèn ảnh, chọn khung cắt và ghép bộ ảnh</a></li><li><a href="../video/">Thêm video từ YouTube hoặc thư viện</a></li><li><a href="../links-and-buttons/">Gắn liên kết vào chữ và sửa nút dẫn sai</a></li></ol></li><li><p>Làm đẹp</p><ol><li><a href="../block-style/">Làm nổi một đoạn văn rồi chép kiểu sang đoạn khác</a></li><li><a href="../size-and-spacing/">Kéo mép khối để đổi chiều rộng, chiều cao và khoảng cách</a></li><li><a href="../site-style/">Đổi màu, phông chữ và góc ảnh cho cả website</a></li></ol></li><li><p>Chia bố cục</p><ol><li><a href="../page-anatomy/">Nhận ra phần nào của trang bạn cần dựng</a></li><li><a href="../columns/">Chia cột để đặt ảnh và chữ cạnh nhau</a></li><li><a href="../grid/">Xếp các thẻ bằng nhau và cho phép bấm cả thẻ</a></li><li><a href="../sections/">Làm ảnh bìa, dải màu và hàng số liệu</a></li><li><a href="../post-lists/">Tạo danh sách bài tự cập nhật theo chuyên mục hoặc thẻ</a></li><li><a href="../free-layout/">Kéo chữ chồng lên một góc ảnh</a></li><li><a href="../screen-sizes/">Đổi cỡ chữ và ẩn đường kẻ trên điện thoại</a></li><li><a href="../patterns/">Lưu một dải màu để dùng lại trên nhiều trang</a></li></ol></li><li><p>Thực hành</p><ol><li><a href="../rebuild-a-post/">Dựng lại bài Một mùa hè dưới mái hiên theo ảnh</a></li><li><a href="../build-a-home-page/">Dựng trang chủ Nhà có vườn, vườn có người theo ảnh</a></li></ol></li><li><p>Tra cứu</p><ol><li><a href="../all-blocks/">Tất cả khối</a></li><li><a href="../all-styles/">Tất cả thuộc tính kiểu</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Chạy trang tin Nếp Nhà trên máy của bạn</h1><p class="lead">Mở Miw với dữ liệu mẫu, tạo tài khoản chủ và vào trang quản trị lần đầu.</p>
+<p>Bạn sẽ có một trang tin để tập viết trên máy mình. Tài khoản chủ được quản lý toàn bộ website. Nếu đã có tài khoản do người khác cấp, hãy dùng địa chỉ quản trị họ gửi và chuyển tới phần đăng nhập.</p>
+<h2 id="chuan-bi-may">Chuẩn bị máy <a class="anchor" href="#chuan-bi-may" aria-label="#">#</a></h2><p>Cần có thư mục mã nguồn Miw, Rust, Node.js 22 trở lên và Docker Desktop đang mở. Docker Desktop chạy PostgreSQL, nơi Miw lưu bài viết và tài khoản. Trên Windows, nếu trình cài Rust hỏi về Visual Studio Build Tools, hãy cài thêm phần đó.</p>
+<p>Chuẩn bị một ứng dụng xác thực trên điện thoại. Ứng dụng này tạo mã sáu số để bạn đăng nhập.</p>
+<h2 id="mo-trang-tin-mau">Mở trang tin mẫu <a class="anchor" href="#mo-trang-tin-mau" aria-label="#">#</a></h2><p>Mở thư mục gốc Miw, nơi có thư mục <code>scripts</code>. Trên Windows, bấm vào thanh địa chỉ của thư mục, gõ <code>powershell</code> rồi nhấn Enter. Chạy lệnh sau trong cửa sổ vừa mở.</p>
+<div class="code"><pre><code>node scripts/mo-thu.mjs --tin</code></pre></div><p><code>--tin</code> chọn trang tin Nếp Nhà. Mẫu này dùng cơ sở dữ liệu riêng và thư mục <code>miw-data/trang-tin</code>. Nếu đang chạy một bản xem thử khác trên cùng cổng, hãy dừng bản đó trước. Chờ lệnh in ra liên kết tạo chủ và để cửa sổ mở.</p>
+<h2 id="tao-tai-khoan-chu">Tạo tài khoản chủ <a class="anchor" href="#tao-tai-khoan-chu" aria-label="#">#</a></h2><ol>
+<li>Mở liên kết vừa hiện. Liên kết dùng một lần và hết hạn sau 15 phút. Giữ riêng liên kết này. Nếu cần, bấm <strong>English</strong> ở góc trên để đổi sang tiếng Việt.</li>
+<li>Ở <strong>Tên miền</strong>, chờ Miw xác minh kết nối rồi bấm <strong>Tạo tài khoản chủ</strong>.</li>
+<li>Điền <strong>Họ tên</strong>, <strong>Tên đăng nhập</strong> và <strong>Email khôi phục</strong>. Chọn tên đăng nhập không dấu. Nhập ít nhất 12 ký tự vào <strong>Mật khẩu</strong>, rồi gõ lại ở <strong>Nhập lại mật khẩu</strong>.</li>
+<li>Bấm <strong>Ghép xác thực hai lớp</strong>. Dùng ứng dụng trên điện thoại quét mã đang hiện. Nhập sáu số từ ứng dụng vào <strong>Mã xác thực</strong> và bấm <strong>Xác minh tài khoản</strong>.</li>
+<li>Cất các mã dự phòng ở nơi an toàn để dùng khi không có điện thoại. Đánh dấu <strong>Tôi đã cất các mã này</strong> rồi bấm <strong>Tiếp tục</strong>. Lệnh <code>--tin</code> đã nạp sẵn Nếp Nhà.</li>
+</ol>
+<h2 id="vao-trang-quan-tri">Vào trang quản trị <a class="anchor" href="#vao-trang-quan-tri" aria-label="#">#</a></h2><p>Ở <code>http://127.0.0.1:43180/admin/</code>, tìm <strong>Tổng quan</strong> và tên <strong>Nếp Nhà</strong>. Bấm <strong>Xem website</strong> để xem thử trong một thẻ mới. Trang đọc ở <code>http://localhost:43180</code> vẫn đóng với người đọc cho tới khi bạn <a href="../first-post/">mở website và đăng bài</a>.</p>
+<p><a class="shot" href="../../hinh/vi/install-dashboard.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/install-dashboard.webp" alt="Tên Nếp Nhà và liên kết Xem website phía trên Tổng quan" loading="lazy" width="341" height="111"></a></p>
+<h2 id="dung-va-dang-nhap-lan-sau">Dừng và đăng nhập lần sau <a class="anchor" href="#dung-va-dang-nhap-lan-sau" aria-label="#">#</a></h2><p>Nhấn Ctrl+C trong cửa sổ chạy lệnh để dừng Miw. Lần sau chạy lại đúng lệnh trên. Dữ liệu vẫn còn.</p>
+<p>Nếu Miw yêu cầu đăng nhập, điền <strong>Tên đăng nhập hoặc email</strong> và <strong>Mật khẩu</strong>, rồi bấm <strong>Đăng nhập</strong>. Nhập sáu số đang hiện trên điện thoại và bấm <strong>Xác nhận</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/install-login.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/install-login.webp" alt="Màn Đăng nhập của Nếp Nhà với hai ô còn trống" loading="lazy" width="313" height="293"></a></p>
+<aside class="box note"><p class="box-name">Lưu ý</p><p>Hai địa chỉ trên dùng cho máy của bạn. Khi muốn đưa website lên mạng, xem Cài Miw trên máy chủ.</p>
+</aside><aside class="box try"><p class="box-name">Tự làm</p><p>Mở trang quản trị, bấm <strong>Xem website</strong> rồi quay về thẻ ban đầu. Bạn đã vào đúng nơi nếu một thẻ hiện Nếp Nhà và thẻ kia có <strong>Tổng quan</strong>.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../introduction/"><small>Bài trước</small>Làm quen với Miw và chọn cách viết</a><a rel="next" href="../tour/"><small>Bài tiếp</small>Tìm các nút soạn bài và sắp xếp màn viết</a></nav></main>
+<aside class="inside"><p>Trong bài này</p><ul><li class="h2"><a href="#chuan-bi-may">Chuẩn bị máy</a></li><li class="h2"><a href="#mo-trang-tin-mau">Mở trang tin mẫu</a></li><li class="h2"><a href="#tao-tai-khoan-chu">Tạo tài khoản chủ</a></li><li class="h2"><a href="#vao-trang-quan-tri">Vào trang quản trị</a></li><li class="h2"><a href="#dung-va-dang-nhap-lan-sau">Dừng và đăng nhập lần sau</a></li></ul></aside>
+</div>
+</body>
+</html>

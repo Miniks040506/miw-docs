@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make a list and a table · Miw Guide</title><meta name="description" content="Number the steps, add a bulleted subitem and build a watering schedule with a header row and alternating colors.">
+<link rel="alternate" hreflang="vi" href="../../vi/lists-and-tables/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5ewey6">
+<script src="../../trang.js?my5ewey6" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/lists-and-tables/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/" aria-current="page">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colours, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a coloured band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a coloured band to reuse across pages</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Make a list and a table</h1><p class="lead">Number the steps, add a bulleted subitem and build a watering schedule with a header row and alternating colors.</p>
+<p>A list tells readers what to do first. A table lets them look up a watering time by plant. You’ll make both in a <a href="../first-post/">new post</a> called <em>Watering the garden</em>. Start on the empty line below the title. In <code>Article</code>, replace the empty paragraph with the list and put the table right after it.</p>
+<h2 id="switch-from-bullets-to-numbers">Switch from bullets to numbers <a class="anchor" href="#switch-from-bullets-to-numbers" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>In <strong>Design</strong>, type <em>Check the soil</em>. Click <strong>Bulleted list</strong> (1). A dot appears before the words. Click <strong>Numbered list</strong> (2) to turn the dot into a 1. Miw numbers new items for you.</p>
+<p><a class="shot" href="../../hinh/en/lists-and-tables-tools.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/lists-and-tables-tools.webp" alt="Bulleted list (1) and Numbered list (2) on the toolbar" loading="lazy" width="125" height="51"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p><code>List</code> holds the whole list. Each <code>Item</code> is one entry. Leave out <code>ordered</code> or set <code>ordered=&quot;false&quot;</code> for bullets. Set <code>ordered=&quot;true&quot;</code> for numbers.</p>
+<div class="code"><pre><code>&lt;<b>List</b> <u>ordered</u>=<s>&quot;true&quot;</s>&gt;
+  &lt;<b>Item</b>&gt;Check the soil&lt;/<b>Item</b>&gt;
+&lt;/<b>List</b>&gt;</code></pre></div></section><h2 id="put-a-subitem-under-the-first-step">Put a subitem under the first step <a class="anchor" href="#put-a-subitem-under-the-first-step" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><ol>
+<li>Press Enter at the end of <em>Check the soil</em>. Type <em>Lift the mulch</em> and press Tab. The line moves in and becomes part of step 1.</li>
+<li>Click <strong>Bulleted list</strong> to give just the inner list a bullet.</li>
+<li>Press Enter at the end of the subitem, then Shift+Tab to move back out one level. Type <em>Water dry pots</em>. This line should be number 2.</li>
+</ol>
+<p><a class="shot" href="../../hinh/en/lists-and-tables-nest.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/lists-and-tables-nest.webp" alt="Lift the mulch indented under step 1 with a bullet, before step 2" loading="lazy" width="508" height="86"></a></p>
+<p>Press Enter twice at the end of step 2. The first press makes an empty item. The second takes you out of the list.</p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>Replace the list above with this one. The inner list goes <strong>before</strong> the first step’s <code>&lt;/Item&gt;</code>. It has its own bullet style. Step 2 goes after that closing tag.</p>
+<div class="code"><pre><code>&lt;<b>List</b> <u>ordered</u>=<s>&quot;true&quot;</s>&gt;
+  &lt;<b>Item</b>&gt;Check the soil&lt;<b>List</b>&gt;&lt;<b>Item</b>&gt;Lift the mulch&lt;/<b>Item</b>&gt;&lt;/<b>List</b>&gt;&lt;/<b>Item</b>&gt;
+  &lt;<b>Item</b>&gt;Water dry pots&lt;/<b>Item</b>&gt;
+&lt;/<b>List</b>&gt;</code></pre></div></section><h2 id="add-a-table-and-resize-it">Add a table and resize it <a class="anchor" href="#add-a-table-and-resize-it" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>In the new empty paragraph, click <strong>Add block</strong>. Under <strong>Text</strong>, choose <strong>Table</strong>, then click <strong>Close</strong>. You have three rows of three cells each.</p>
+<p><a class="shot" href="../../hinh/en/lists-and-tables-add.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/lists-and-tables-add.webp" alt="Table at the bottom right of the Text group" loading="lazy" width="232" height="163"></a></p>
+<p>Click the top left cell. In the <strong>Block</strong> tab, try these four buttons in order while the table is empty.</p>
+<ol>
+<li><strong>Row</strong> (1) adds a row below the selected cell.</li>
+<li><strong>Column</strong> (2) adds a column on the right.</li>
+<li><strong>Delete row</strong> (3) removes the entire row containing the selected cell.</li>
+<li><strong>Delete column</strong> (4) removes the entire column containing the selected cell.</li>
+</ol>
+<p><a class="shot" href="../../hinh/en/lists-and-tables-size.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/lists-and-tables-size.webp" alt="Add buttons (1, 2) and delete buttons (3, 4) in the Block tab" loading="lazy" width="215" height="173"></a></p>
+<p>You’re back to three rows and three columns. Click the top right cell and click <strong>Delete column</strong> once more. Two columns remain. If you’ve already entered text, check the whole row or column before deleting it.</p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p><code>Table</code> holds the table. Each <code>Row</code> creates a row. Each <code>Cell</code> adds a cell from left to right. Add or remove a <code>Row</code> to change the row count. To remove the last column, delete the last <code>Cell</code> <strong>in every row</strong>. This leaves three rows and two columns.</p>
+<div class="code"><pre><code>&lt;<b>Table</b>&gt;
+  &lt;<b>Row</b>&gt;&lt;<b>Cell</b>&gt;&lt;/<b>Cell</b>&gt;&lt;<b>Cell</b>&gt;&lt;/<b>Cell</b>&gt;&lt;/<b>Row</b>&gt;
+  &lt;<b>Row</b>&gt;&lt;<b>Cell</b>&gt;&lt;/<b>Cell</b>&gt;&lt;<b>Cell</b>&gt;&lt;/<b>Cell</b>&gt;&lt;/<b>Row</b>&gt;
+  &lt;<b>Row</b>&gt;&lt;<b>Cell</b>&gt;&lt;/<b>Cell</b>&gt;&lt;<b>Cell</b>&gt;&lt;/<b>Cell</b>&gt;&lt;/<b>Row</b>&gt;
+&lt;/<b>Table</b>&gt;</code></pre></div></section><h2 id="fill-in-the-schedule-and-highlight-the-first-row">Fill in the schedule and highlight the first row <a class="anchor" href="#fill-in-the-schedule-and-highlight-the-first-row" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click the first cell. Type <em>Plant</em>, <em>Time</em>, <em>Palm</em>, <em>7:00</em>, <em>Mint</em> and <em>17:00</em> in order. Press Tab between cells. Stop in the last cell.</p>
+<p>In <strong>Block</strong>, turn <strong>Header row</strong> (1) off and back on. The first row now labels the columns. Under <strong>Look</strong>, choose <strong>Stripes</strong> (2) to help readers follow each row across. Choose <strong>Default</strong> to remove the alternating colors.</p>
+<p><a class="shot" href="../../hinh/en/lists-and-tables-look.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/lists-and-tables-look.webp" alt="Header row (1) on and Stripes (2) selected" loading="lazy" width="215" height="99"></a></p>
+<p><a class="shot" href="../../hinh/en/lists-and-tables-result.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/lists-and-tables-result.webp" alt="Two columns with Palm beside 7:00 and Mint beside 17:00" loading="lazy" width="508" height="110"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>Put the text between each pair of cell tags. <code>header=&quot;true&quot;</code> makes the first row a header. Use <code>false</code> if the first row contains data too. <code>look=&quot;stripes&quot;</code> shades alternate rows. <code>look=&quot;plain&quot;</code> is the default.</p>
+<div class="code"><pre><code>&lt;<b>Table</b> <u>header</u>=<s>&quot;true&quot;</s> <u>look</u>=<s>&quot;stripes&quot;</s>&gt;
+  &lt;<b>Row</b>&gt;&lt;<b>Cell</b>&gt;Plant&lt;/<b>Cell</b>&gt;&lt;<b>Cell</b>&gt;Time&lt;/<b>Cell</b>&gt;&lt;/<b>Row</b>&gt;
+  &lt;<b>Row</b>&gt;&lt;<b>Cell</b>&gt;Palm&lt;/<b>Cell</b>&gt;&lt;<b>Cell</b>&gt;7:00&lt;/<b>Cell</b>&gt;&lt;/<b>Row</b>&gt;
+  &lt;<b>Row</b>&gt;&lt;<b>Cell</b>&gt;Mint&lt;/<b>Cell</b>&gt;&lt;<b>Cell</b>&gt;17:00&lt;/<b>Cell</b>&gt;&lt;/<b>Row</b>&gt;
+&lt;/<b>Table</b>&gt;</code></pre></div></section><aside class="box try"><p class="box-name">Try it</p><p>In <strong>Design</strong>, click the <em>17:00</em> cell and press Tab. You’ve added a row from the keyboard if a fourth row appears with two blank cells and you can type straight into the first one.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../text/"><small>Previous</small>Organize a post with headings and format the text</a><a rel="next" href="../images/"><small>Next</small>Add photos, frame a shot and build a gallery</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#switch-from-bullets-to-numbers">Switch from bullets to numbers</a></li><li class="h2"><a href="#put-a-subitem-under-the-first-step">Put a subitem under the first step</a></li><li class="h2"><a href="#add-a-table-and-resize-it">Add a table and resize it</a></li><li class="h2"><a href="#fill-in-the-schedule-and-highlight-the-first-row">Fill in the schedule and highlight the first row</a></li></ul></aside>
+</div>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dựng trang chủ Nhà có vườn, vườn có người theo ảnh · Hướng dẫn Miw</title><meta name="description" content="Chia ảnh đề thành bốn khoảng ngang, lấy mẫu Trang chủ rồi bỏ phần thừa, thay chữ, nối nút và đặt làm trang chủ.">
+<link rel="alternate" hreflang="en" href="../../en/build-a-home-page/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5ewey6">
+<script src="../../trang.js?my5ewey6" defer></script>
+</head>
+<body data-copy="Chép" data-copied="Đã chép" data-none="Không thấy bài nào khớp.">
+<a class="skip" href="#noi-dung">Tới nội dung</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Mục lục</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Hướng dẫn Miw</a>
+<div class="find"><input type="search" placeholder="Tìm trong hướng dẫn" aria-label="Tìm trong hướng dẫn" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="en" href="../../en/build-a-home-page/">English</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Mục lục"><ol><li><p>Bắt đầu</p><ol><li><a href="../introduction/">Làm quen với Miw và chọn cách viết</a></li><li><a href="../install/">Chạy trang tin Nếp Nhà trên máy của bạn</a></li><li><a href="../tour/">Tìm các nút soạn bài và sắp xếp màn viết</a></li><li><a href="../first-post/">Viết và đăng bài đầu tiên</a></li></ol></li><li><p>Viết nội dung</p><ol><li><a href="../text/">Chia bài thành từng mục và định dạng chữ</a></li><li><a href="../lists-and-tables/">Viết danh sách và lập bảng</a></li><li><a href="../images/">Chèn ảnh, chọn khung cắt và ghép bộ ảnh</a></li><li><a href="../video/">Thêm video từ YouTube hoặc thư viện</a></li><li><a href="../links-and-buttons/">Gắn liên kết vào chữ và sửa nút dẫn sai</a></li></ol></li><li><p>Làm đẹp</p><ol><li><a href="../block-style/">Làm nổi một đoạn văn rồi chép kiểu sang đoạn khác</a></li><li><a href="../size-and-spacing/">Kéo mép khối để đổi chiều rộng, chiều cao và khoảng cách</a></li><li><a href="../site-style/">Đổi màu, phông chữ và góc ảnh cho cả website</a></li></ol></li><li><p>Chia bố cục</p><ol><li><a href="../page-anatomy/">Nhận ra phần nào của trang bạn cần dựng</a></li><li><a href="../columns/">Chia cột để đặt ảnh và chữ cạnh nhau</a></li><li><a href="../grid/">Xếp các thẻ bằng nhau và cho phép bấm cả thẻ</a></li><li><a href="../sections/">Làm ảnh bìa, dải màu và hàng số liệu</a></li><li><a href="../post-lists/">Tạo danh sách bài tự cập nhật theo chuyên mục hoặc thẻ</a></li><li><a href="../free-layout/">Kéo chữ chồng lên một góc ảnh</a></li><li><a href="../screen-sizes/">Đổi cỡ chữ và ẩn đường kẻ trên điện thoại</a></li><li><a href="../patterns/">Lưu một dải màu để dùng lại trên nhiều trang</a></li></ol></li><li><p>Thực hành</p><ol><li><a href="../rebuild-a-post/">Dựng lại bài Một mùa hè dưới mái hiên theo ảnh</a></li><li><a href="../build-a-home-page/" aria-current="page">Dựng trang chủ Nhà có vườn, vườn có người theo ảnh</a></li></ol></li><li><p>Tra cứu</p><ol><li><a href="../all-blocks/">Tất cả khối</a></li><li><a href="../all-styles/">Tất cả thuộc tính kiểu</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Dựng trang chủ Nhà có vườn, vườn có người theo ảnh</h1><p class="lead">Chia ảnh đề thành bốn khoảng ngang, lấy mẫu Trang chủ rồi bỏ phần thừa, thay chữ, nối nút và đặt làm trang chủ.</p>
+<p>Trang chủ trông nhiều thứ hơn một bài viết, nhưng cách bắt đầu vẫn vậy. Nhìn từ trên xuống và tìm chỗ nền đổi màu hoặc có khoảng trống lớn. Mỗi khoảng ngang như thế là một <strong>Vùng chứa</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-goal.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-goal.webp" alt="Ảnh đề của trang chủ, từ ảnh bìa ngôi nhà đến dải màu có nút Gửi thư" loading="lazy" width="800" height="979"></a></p>
+<p>Ảnh đề có bốn khoảng.</p>
+<ol>
+<li><strong>Ảnh bìa</strong> có tên trang, một câu và một nút nằm trên ảnh.</li>
+<li><strong>Bạn sẽ đọc được gì</strong> có ba thẻ đứng cạnh nhau. Ba thẻ này nằm trong một khối <strong>Lưới</strong>.</li>
+<li><strong>Bài mới</strong> có ba bài. Website tự lấy bài, bạn chỉ chọn số lượng.</li>
+<li><strong>Dải màu</strong> ở cuối có một câu mời và một nút.</li>
+</ol>
+<p>Miw có sẵn mẫu gần giống. Bạn sẽ lấy mẫu đó, bỏ phần thừa rồi thay chữ. Hãy đăng nhập bằng tài khoản chủ trên <a href="../install/">trang tin mẫu Nếp Nhà</a>, vì bước cuối đổi trang chủ của cả website.</p>
+<h2 id="tao-trang-tu-mau-co-san">Tạo trang từ mẫu có sẵn <a class="anchor" href="#tao-trang-tu-mau-co-san" aria-label="#">#</a></h2><p>Bấm <strong>Trang</strong> ở menu bên trái, rồi bấm <strong>Trang mới</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-new.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-new.webp" alt="Nút Trang mới trong danh sách trang" loading="lazy" width="101" height="47"></a></p>
+<ol>
+<li>Ở <strong>Tên trang</strong>, gõ “Trang chủ mới”. Ở <strong>Bắt đầu từ</strong>, chọn <strong>Trang chủ</strong>.</li>
+<li>Bấm <strong>Tạo bản nháp</strong>.</li>
+</ol>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-pattern.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-pattern.webp" alt="Bắt đầu từ (1) đang chọn Trang chủ và nút Tạo bản nháp (2)" loading="lazy" width="626" height="227"></a></p>
+<p>Trang mở ở chế độ <strong>Thiết kế</strong> với chữ gợi ý. Người đọc chưa thấy trang này.</p>
+<h2 id="bo-hai-phan-khong-co-trong-anh-de">Bỏ hai phần không có trong ảnh đề <a class="anchor" href="#bo-hai-phan-khong-co-trong-anh-de" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Nhìn cây <strong>Bố cục</strong> bên trái. Bấm dòng <strong>Bài viết</strong>, có chữ “Trang chủ mới” bên cạnh. Phần này chỉ chứa tên trang. Ảnh bìa sẽ có tên trang riêng nên không cần nó nữa.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-top.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-top.webp" alt="Dòng Bài viết ở đầu cây Bố cục" loading="lazy" width="173" height="213"></a></p>
+<p>Trong thẻ <strong>Khối</strong> bên phải, bấm <strong>Xóa khối</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-delete.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-delete.webp" alt="Nút Xóa khối màu đỏ trong thẻ Khối" loading="lazy" width="205" height="72"></a></p>
+<p>Kéo cây <strong>Bố cục</strong> xuống dòng <strong>Vùng chứa</strong> có số “00”. Đây là hàng số liệu, ảnh đề không có. Bấm dòng ngoài cùng, có các vùng chứa nhỏ thụt vào bên dưới, rồi bấm <strong>Xóa khối</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-figures.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-figures.webp" alt="Dòng Vùng chứa 00 ngoài cùng, bên dưới là các vùng chứa nhỏ" loading="lazy" width="173" height="175"></a></p>
+<p>Lỡ xóa nhầm thì nhấn <strong>Ctrl+Z</strong>. Trong cây còn đúng bốn vùng chứa ngoài cùng, khớp với bốn khoảng của ảnh đề.</p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><p>Bấm <strong>Mã nguồn</strong>. Thay toàn bộ mã bằng khung dưới đây. Trang không có <code>&lt;Article&gt;</code>, nên các khối nằm ngay trong <code>&lt;Page&gt;</code>.</p>
+<div class="code"><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;page&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;vi&quot;</s>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>Ở mỗi bước sau, chèn đoạn mã mới ngay <strong>trước</strong> <code>&lt;/Page&gt;</code>. Miw báo thiếu tiêu đề cho tới khi bạn thêm ảnh bìa.</p>
+</section><h2 id="viet-anh-bia">Viết ảnh bìa <a class="anchor" href="#viet-anh-bia" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><ol>
+<li>Trong cây <strong>Bố cục</strong>, bấm <strong>Ảnh</strong>. Mẫu đã lấy sẵn ảnh ngôi nhà giữa vườn. Ở thẻ <strong>Khối</strong>, thay <strong>Mô tả ảnh</strong> bằng “Ngôi nhà giữa vườn cây”. Muốn dùng ảnh khác thì bấm <strong>Đổi ảnh</strong>.</li>
+</ol>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-photo.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-photo.webp" alt="Ô Mô tả ảnh dưới nút Đổi ảnh" loading="lazy" width="205" height="128"></a></p>
+<ol start="2">
+<li>Trên tờ giấy, bấm dòng chữ lớn trên ảnh. Chọn hết dòng đó rồi gõ “Nhà có vườn, vườn có người”. Trên thanh công cụ, đổi ô <strong>Loại khối</strong> từ <strong>Tiêu đề 2</strong> sang <strong>Tiêu đề bài</strong>. Mỗi trang cần đúng một tiêu đề như vậy.</li>
+</ol>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-title.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-title.webp" alt="Ô Loại khối đang hiện Tiêu đề bài" loading="lazy" width="205" height="44"></a></p>
+<ol start="3">
+<li>Bấm câu nhỏ bên dưới. Thay bằng “Chuyện nhà và vườn, mỗi tuần hai bài.”</li>
+<li>Bấm nút trên ảnh. Thay chữ bằng “Xem các khu vườn”.</li>
+</ol>
+<p>Nút mới có chữ, chưa có nơi để đến. Trong thẻ <strong>Khối</strong>, bấm <strong>Sửa liên kết</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-edit.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-edit.webp" alt="Đích đến đang là dấu gạch chéo và nút Sửa liên kết" loading="lazy" width="205" height="84"></a></p>
+<p>Gõ “Sân vườn” vào <strong>Tìm bài hoặc nhập địa chỉ</strong>. Bấm dòng có chữ <strong>Chuyên mục</strong> ở bên phải, rồi bấm <strong>Cập nhật</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-gardens.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-gardens.webp" alt="Kết quả Sân vườn có loại Chuyên mục" loading="lazy" width="371" height="97"></a></p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-cover.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-cover.webp" alt="Ảnh bìa với tên trang, câu giới thiệu và nút Xem các khu vườn" loading="lazy" width="667" height="288"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><p><code>layout=&quot;cover&quot;</code> trải ảnh ra hết bề ngang và đặt chữ lên trên. <code>level=&quot;1&quot;</code> là tiêu đề chính của trang. <code>term:</code> dẫn tới một chuyên mục theo mã của nó.</p>
+<div class="code"><pre><code>&lt;<b>Section</b> <u>layout</u>=<s>&quot;cover&quot;</s>&gt;
+  &lt;<b>Image</b> <u>asset</u>=<s>&quot;nha-vuon&quot;</s> <u>alt</u>=<s>&quot;Ngôi nhà giữa vườn cây&quot;</s> /&gt;
+  &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;Nhà có vườn, vườn có người&lt;/<b>Heading</b>&gt;
+  &lt;<b>Paragraph</b>&gt;Chuyện nhà và vườn, mỗi tuần hai bài.&lt;/<b>Paragraph</b>&gt;
+  &lt;<b>Button</b> <u>href</u>=<s>&quot;term:san-vuon&quot;</s>&gt;Xem các khu vườn&lt;/<b>Button</b>&gt;
+&lt;/<b>Section</b>&gt;</code></pre></div></section><h2 id="sua-ba-the-dung-canh-nhau">Sửa ba thẻ đứng cạnh nhau <a class="anchor" href="#sua-ba-the-dung-canh-nhau" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Thay tiêu đề “Vì sao mọi người chọn chúng tôi” bằng “Bạn sẽ đọc được gì”.</p>
+<p>Ảnh đề không có biểu tượng trong thẻ. Trong cây <strong>Bố cục</strong>, bấm <strong>Biểu tượng</strong> của thẻ đầu tiên rồi bấm <strong>Xóa khối</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-icon.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-icon.webp" alt="Dòng Biểu tượng nằm trong vùng chứa đầu tiên của Lưới" loading="lazy" width="173" height="123"></a></p>
+<p>Bấm vào chữ trong thẻ để thay. Làm lần lượt với cả ba thẻ, nhớ xóa biểu tượng của từng thẻ.</p>
+<table>
+<thead>
+<tr>
+<th>Thẻ</th>
+<th>Tiêu đề</th>
+<th>Câu bên dưới</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trái</td>
+<td>Nhà ở</td>
+<td>Những ngôi nhà nhỏ có thật.</td>
+</tr>
+<tr>
+<td>Giữa</td>
+<td>Nội thất</td>
+<td>Đồ dùng lâu năm, dễ sửa.</td>
+</tr>
+<tr>
+<td>Phải</td>
+<td>Sân vườn</td>
+<td>Cây dễ sống trong phố.</td>
+</tr>
+</tbody>
+</table>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-cards.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-cards.webp" alt="Ba thẻ Nhà ở, Nội thất và Sân vườn dưới tiêu đề Bạn sẽ đọc được gì" loading="lazy" width="667" height="217"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><p><code>Grid</code> với <code>columns=&quot;3&quot;</code> chia hàng thành ba ô bằng nhau. Mỗi <code>Section</code> bên trong là một thẻ. <code>bg=&quot;tint&quot;</code> tô nền nhạt theo màu của website. <code>padding</code> là khoảng trống trong thẻ theo thứ tự trên, phải, dưới, trái. <code>radius</code> bo góc.</p>
+<div class="code"><pre><code>&lt;<b>Section</b>&gt;
+  &lt;<b>Heading</b> <u>align</u>=<s>&quot;center&quot;</s>&gt;Bạn sẽ đọc được gì&lt;/<b>Heading</b>&gt;
+  &lt;<b>Grid</b> <u>columns</u>=<s>&quot;3&quot;</s> <u>gap</u>=<s>&quot;24&quot;</s>&gt;
+    &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;10&quot;</s>&gt;
+      &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;Nhà ở&lt;/<b>Heading</b>&gt;
+      &lt;<b>Paragraph</b>&gt;Những ngôi nhà nhỏ có thật.&lt;/<b>Paragraph</b>&gt;
+    &lt;/<b>Section</b>&gt;
+    &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;10&quot;</s>&gt;
+      &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;Nội thất&lt;/<b>Heading</b>&gt;
+      &lt;<b>Paragraph</b>&gt;Đồ dùng lâu năm, dễ sửa.&lt;/<b>Paragraph</b>&gt;
+    &lt;/<b>Section</b>&gt;
+    &lt;<b>Section</b> <u>bg</u>=<s>&quot;tint&quot;</s> <u>padding</u>=<s>&quot;24 24 24 24&quot;</s> <u>radius</u>=<s>&quot;10&quot;</s>&gt;
+      &lt;<b>Heading</b> <u>level</u>=<s>&quot;3&quot;</s>&gt;Sân vườn&lt;/<b>Heading</b>&gt;
+      &lt;<b>Paragraph</b>&gt;Cây dễ sống trong phố.&lt;/<b>Paragraph</b>&gt;
+    &lt;/<b>Section</b>&gt;
+  &lt;/<b>Grid</b>&gt;
+&lt;/<b>Section</b>&gt;</code></pre></div></section><h2 id="kiem-tra-danh-sach-bai-moi">Kiểm tra danh sách bài mới <a class="anchor" href="#kiem-tra-danh-sach-bai-moi" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Trong cây <strong>Bố cục</strong>, bấm <strong>Danh sách bài</strong>. Ở thẻ <strong>Khối</strong>, kiểm tra <strong>Số bài</strong> (1) và <strong>Số cột</strong> (2) đều là <strong>3</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-count.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-count.webp" alt="Số bài (1) và Số cột (2) đều là 3" loading="lazy" width="215" height="249"></a></p>
+<p>Bạn không gõ tên bài ở đây. Đăng thêm bài mới thì danh sách tự đổi. Xem thêm ở <a href="../post-lists/">danh sách bài</a>.</p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><p><code>limit</code> là số bài, <code>columns</code> là số cột.</p>
+<div class="code"><pre><code>&lt;<b>Section</b>&gt;
+  &lt;<b>Heading</b>&gt;Bài mới&lt;/<b>Heading</b>&gt;
+  &lt;<b>PostList</b> <u>limit</u>=<s>&quot;3&quot;</s> <u>columns</u>=<s>&quot;3&quot;</s> /&gt;
+&lt;/<b>Section</b>&gt;</code></pre></div></section><h2 id="viet-loi-moi-o-dai-mau">Viết lời mời ở dải màu <a class="anchor" href="#viet-loi-moi-o-dai-mau" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Trong dải màu cuối trang, bấm câu nhỏ giữa tiêu đề và nút. Ảnh đề không có câu này, nên bấm <strong>Xóa khối</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-line.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-line.webp" alt="Câu nhỏ được khoanh trong dải màu" loading="lazy" width="667" height="187"></a></p>
+<p>Thay tiêu đề bằng “Kể cho chúng tôi về vườn nhà bạn”. Thay chữ trên nút bằng “Gửi thư”. Bấm <strong>Sửa liên kết</strong>, tìm “Liên hệ”, chọn dòng có chữ <strong>Trang</strong> rồi bấm <strong>Cập nhật</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-contact.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-contact.webp" alt="Kết quả Liên hệ có loại Trang" loading="lazy" width="371" height="97"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><p><code>background=&quot;accent&quot;</code> tô cả dải bằng màu thương hiệu. Chữ tự đổi màu cho dễ đọc. <code>content:</code> dẫn tới một trang hoặc bài theo mã.</p>
+<div class="code"><pre><code>&lt;<b>Section</b> <u>background</u>=<s>&quot;accent&quot;</s> <u>padding</u>=<s>&quot;48 24 48 24&quot;</s>&gt;
+  &lt;<b>Heading</b> <u>align</u>=<s>&quot;center&quot;</s>&gt;Kể cho chúng tôi về vườn nhà bạn&lt;/<b>Heading</b>&gt;
+  &lt;<b>Button</b> <u>href</u>=<s>&quot;content:lien-he&quot;</s> <u>align</u>=<s>&quot;center&quot;</s>&gt;Gửi thư&lt;/<b>Button</b>&gt;
+&lt;/<b>Section</b>&gt;</code></pre></div></section><h2 id="dang-trang">Đăng trang <a class="anchor" href="#dang-trang" aria-label="#">#</a></h2><p>Chờ thanh trên hiện <strong>Đã lưu lúc</strong> kèm giờ, rồi bấm <strong>Xuất bản</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-publish.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-publish.webp" alt="Nút Xuất bản cạnh giờ lưu và Xem trước" loading="lazy" width="281" height="45"></a></p>
+<p>Đọc bảng kiểm rồi bấm <strong>Đăng ngay</strong> ở góc dưới bên phải.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-now.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-now.webp" alt="Nút Đăng ngay ở cuối hộp xác nhận" loading="lazy" width="405" height="67"></a></p>
+<p>Trang đã có địa chỉ riêng, nhưng chưa phải trang chủ. Bấm <strong>Về danh sách trang</strong>.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-back.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-back.webp" alt="Nút Về danh sách trang cạnh Mở trang" loading="lazy" width="405" height="67"></a></p>
+<h2 id="dat-lam-trang-chu">Đặt làm trang chủ <a class="anchor" href="#dat-lam-trang-chu" aria-label="#">#</a></h2><p>Bấm <strong>Cài đặt</strong> ở menu bên trái.</p>
+<ol>
+<li>Bấm thẻ <strong>Đọc</strong>.</li>
+<li>Ở <strong>Trang chủ hiện</strong>, chọn <strong>Một trang cố định</strong>.</li>
+<li>Ở ô <strong>Trang chủ</strong>, chọn “Nhà có vườn, vườn có người”. Miw gọi trang theo tiêu đề bài.</li>
+<li>Bấm <strong>Lưu thay đổi</strong>.</li>
+</ol>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-reading.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-reading.webp" alt="Thẻ Đọc (1), Một trang cố định (2), ô Trang chủ (3) và Lưu thay đổi (4)" loading="lazy" width="887" height="260"></a></p>
+<p>Bấm <strong>Xem website</strong> ở thanh trên cùng.</p>
+<p><a class="shot" href="../../hinh/vi/build-a-home-page-view.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-view.webp" alt="Liên kết Xem website ở thanh trên cùng" loading="lazy" width="95" height="35"></a></p>
+<aside class="box result"><p class="box-name">Kết quả</p><p>Trang chủ mới hiện ra. So từ trên xuống với ảnh đề. Có đủ bốn khoảng, ba thẻ đứng cạnh nhau và ba bài mới. Tên bài trong danh sách tùy website của bạn.</p>
+</aside><p><a class="shot" href="../../hinh/vi/build-a-home-page-result.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/build-a-home-page-result.webp" alt="Trang chủ hoàn chỉnh trên website" loading="lazy" width="800" height="979"></a></p>
+<aside class="box try"><p class="box-name">Tự làm</p><p>Bấm hai nút trên trang chủ. <strong>Xem các khu vườn</strong> phải mở chuyên mục Sân vườn, <strong>Gửi thư</strong> phải mở trang Liên hệ. Muốn trở lại trang chủ cũ, vào thẻ <strong>Đọc</strong> và chọn lại lựa chọn trước đó.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../rebuild-a-post/"><small>Bài trước</small>Dựng lại bài Một mùa hè dưới mái hiên theo ảnh</a><a rel="next" href="../all-blocks/"><small>Bài tiếp</small>Tất cả khối</a></nav></main>
+<aside class="inside"><p>Trong bài này</p><ul><li class="h2"><a href="#tao-trang-tu-mau-co-san">Tạo trang từ mẫu có sẵn</a></li><li class="h2"><a href="#bo-hai-phan-khong-co-trong-anh-de">Bỏ hai phần không có trong ảnh đề</a></li><li class="h2"><a href="#viet-anh-bia">Viết ảnh bìa</a></li><li class="h2"><a href="#sua-ba-the-dung-canh-nhau">Sửa ba thẻ đứng cạnh nhau</a></li><li class="h2"><a href="#kiem-tra-danh-sach-bai-moi">Kiểm tra danh sách bài mới</a></li><li class="h2"><a href="#viet-loi-moi-o-dai-mau">Viết lời mời ở dải màu</a></li><li class="h2"><a href="#dang-trang">Đăng trang</a></li><li class="h2"><a href="#dat-lam-trang-chu">Đặt làm trang chủ</a></li></ul></aside>
+</div>
+</body>
+</html>

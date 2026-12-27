@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recreate A summer under the eaves from a picture · Miw Guide</title><meta name="description" content="Work down the page, put a photo below the introduction, add two headings and finish with a button that opens The alley garden.">
+<link rel="alternate" hreflang="vi" href="../../vi/rebuild-a-post/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my5ewey6">
+<script src="../../trang.js?my5ewey6" defer></script>
+</head>
+<body data-copy="Copy" data-copied="Copied" data-none="No page matches.">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Contents</button><a class="name" href="../introduction/"><img src="../../logo.svg" alt="" width="28" height="28">Miw Guide</a>
+<div class="find"><input type="search" placeholder="Search the guide" aria-label="Search the guide" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<a class="other" lang="vi" href="../../vi/rebuild-a-post/">Tiếng Việt</a></header>
+<div class="frame">
+<nav id="muc-luc" aria-label="Contents"><ol><li><p>Getting started</p><ol><li><a href="../introduction/">Get to know Miw and choose how to write</a></li><li><a href="../install/">Run the Nếp Nhà sample site on your computer</a></li><li><a href="../tour/">Find your way around the editor</a></li><li><a href="../first-post/">Write and publish your first post</a></li></ol></li><li><p>Writing</p><ol><li><a href="../text/">Organize a post with headings and format the text</a></li><li><a href="../lists-and-tables/">Make a list and a table</a></li><li><a href="../images/">Add photos, frame a shot and build a gallery</a></li><li><a href="../video/">Add a video from YouTube or the library</a></li><li><a href="../links-and-buttons/">Link text and fix a button that goes to the wrong place</a></li></ol></li><li><p>Styling</p><ol><li><a href="../block-style/">Highlight a paragraph and copy its style</a></li><li><a href="../size-and-spacing/">Drag a block to change its width, height or spacing</a></li><li><a href="../site-style/">Set colours, fonts and rounded corners across your site</a></li></ol></li><li><p>Layout</p><ol><li><a href="../page-anatomy/">Find out which parts of a page to build</a></li><li><a href="../columns/">Put a photo and text side by side in columns</a></li><li><a href="../grid/">Make a grid of equal, clickable cards</a></li><li><a href="../sections/">Build a cover, a coloured band and a row of figures</a></li><li><a href="../post-lists/">Build a post list that updates by category or tag</a></li><li><a href="../free-layout/">Drag a text box over the corner of a photo</a></li><li><a href="../screen-sizes/">Resize text and hide a divider on phones</a></li><li><a href="../patterns/">Save a coloured band to reuse across pages</a></li></ol></li><li><p>Projects</p><ol><li><a href="../rebuild-a-post/" aria-current="page">Recreate A summer under the eaves from a picture</a></li><li><a href="../build-a-home-page/">Build a home page for gardens and gardeners</a></li></ol></li><li><p>Reference</p><ol><li><a href="../all-blocks/">All blocks</a></li><li><a href="../all-styles/">All style attributes</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Recreate A summer under the eaves from a picture</h1><p class="lead">Work down the page, put a photo below the introduction, add two headings and finish with a button that opens The alley garden.</p>
+<p>Look at the picture below. Start with the largest words on the page. That’s your title. Now follow the left edge down the page. Look for each change from text to a picture, from a heading to plain text or from a paragraph to a list.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-goal.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-goal.webp" alt="The reference post, from the Gardens label to the Read more about the garden button" loading="lazy" width="557" height="692"></a></p>
+<p>Everything fits in <strong>one column</strong>. You’ll build eight blocks on the <a href="../install/">Nếp Nhà sample site</a>, in this order.</p>
+<ol>
+<li><strong>Title</strong>, <strong>Introduction</strong>, <strong>Image</strong>. The small line under the photo is part of the image block.</li>
+<li><strong>Heading 2</strong>, <strong>Paragraph</strong>. Both sentences belong in one paragraph.</li>
+<li><strong>Heading 2</strong>, <strong>List</strong>, <strong>Button</strong>. All three bullets belong in one list.</li>
+</ol>
+<p><a href="../page-anatomy/">The site adds</a> <strong>Gardens</strong> above the title when you choose a category. You’ll finish with a draft you can compare with the picture. Choose one way to work at each step.</p>
+<h2 id="put-the-title-on-a-blank-page">Put the title on a blank page <a class="anchor" href="#put-the-title-on-a-blank-page" aria-label="#">#</a></h2><p>On the <strong>Dashboard</strong>, click <strong>New post</strong>.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-start.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-start.webp" alt="New post on the Dashboard" loading="lazy" width="99" height="47"></a></p>
+<section class="way" data-way="ui"><p class="way-name">In the editor</p><p>In <strong>Design</strong>, click the first line and type “A summer under the eaves”. Leave the cursor at the end of the title. Save the empty line underneath for the photo.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-title.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-title.webp" alt="The title on the first line with a blank line below" loading="lazy" width="508" height="87"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>Click <strong>Source</strong>. Replace the starting code with the outline below. <code>Page</code> holds everything. <code>schemaVersion=&quot;1&quot;</code> tells Miw to use version 1 of its markup. <code>locale=&quot;en&quot;</code> sets the language to English.</p>
+<p><code>Article</code> holds the post. <code>category</code> selects Gardens by its ID on Nếp Nhà. <code>Heading</code> makes a heading. Use <code>level=&quot;1&quot;</code> for the post title.</p>
+<div class="code"><pre><code>&lt;<b>Page</b> <u>id</u>=<s>&quot;page&quot;</s> <u>schemaVersion</u>=<s>&quot;1&quot;</s> <u>locale</u>=<s>&quot;en&quot;</s>&gt;
+  &lt;<b>Article</b> <u>category</u>=<s>&quot;san-vuon&quot;</s>&gt;
+    &lt;<b>Heading</b> <u>level</u>=<s>&quot;1&quot;</s>&gt;A summer under the eaves&lt;/<b>Heading</b>&gt;
+  &lt;/<b>Article</b>&gt;
+&lt;/<b>Page</b>&gt;</code></pre></div><p>At each step, paste the next piece <strong>before</strong> <code>&lt;/Article&gt;</code>. It will appear below the last block you added.</p>
+</section><h2 id="add-the-introduction-below-the-title">Add the introduction below the title <a class="anchor" href="#add-the-introduction-below-the-title" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click <strong>Add block</strong> (1) and choose <strong>Introduction</strong> (2). Leave the panel open. You’ll use <strong>Image</strong> (3) next.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-add.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-add.webp" alt="Add block (1), Introduction (2) under Text and Image (3) under Media" loading="lazy" width="237" height="425"></a></p>
+<p>Type “The porch is only two metres deep, yet the whole family spends the summer there.” Click the blank line just below that sentence.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-line.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-line.webp" alt="The empty line below the introduction where the photo will go" loading="lazy" width="363" height="121"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p><code>Intro</code> gives the first sentence the site’s introduction style.</p>
+<div class="code"><pre><code>&lt;<b>Intro</b>&gt;The porch is only two metres deep, yet the whole family spends the summer there.&lt;/<b>Intro</b>&gt;</code></pre></div></section><h2 id="insert-the-photo-and-write-its-caption">Insert the photo and write its caption <a class="anchor" href="#insert-the-photo-and-write-its-caption" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click <strong>Image</strong> (3) in the open panel. Type <code>mai-hien.jpg</code> in <strong>Search images</strong>. Choose the two-storey house, then click <strong>Close</strong> in the block panel.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-photo.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-photo.webp" alt="The photo named mai-hien.jpg in the search results" loading="lazy" width="144" height="171"></a></p>
+<ol>
+<li>Click the small line below the photo. Select all the words on that line and type “The porch at five in the afternoon.”</li>
+<li>In the <strong>Block</strong> tab on the right, replace <strong>Alt text</strong> with “A porch overlooking the garden”. This describes the photo for people who can’t see it.</li>
+<li>Click the end of the caption below the photo. Press <strong>Enter</strong> once to leave the image block.</li>
+</ol>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-alt.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-alt.webp" alt="Alt text below Replace image" loading="lazy" width="205" height="128"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p><code>asset</code> is the library ID without the <code>.jpg</code> ending. <code>alt</code> describes the photo for readers who can’t see it. Nest <code>Caption</code> inside <code>Image</code> to place the caption directly under the photo.</p>
+<div class="code"><pre><code>&lt;<b>Image</b> <u>asset</u>=<s>&quot;mai-hien&quot;</s> <u>alt</u>=<s>&quot;A porch overlooking the garden&quot;</s>&gt;
+  &lt;<b>Caption</b>&gt;The porch at five in the afternoon.&lt;/<b>Caption</b>&gt;
+&lt;/<b>Image</b>&gt;</code></pre></div></section><h2 id="give-the-text-below-the-photo-two-headings">Give the text below the photo two headings <a class="anchor" href="#give-the-text-below-the-photo-two-headings" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><ol>
+<li>On the new line, type “Shade first, decoration later”. Open <strong>Block type</strong> on the toolbar where it says <strong>Paragraph</strong>. Choose <strong>Heading 2</strong>.</li>
+<li>Press <strong>End</strong>, then <strong>Enter</strong>. Keep the next two sentences together. Type “From three in the afternoon, vines screen out the western sun. We waited until we knew the coolest spot before buying a table and chairs.”</li>
+<li>Press <strong>Enter</strong>. Type “Three things to do before the heat arrives”. Choose <strong>Heading 2</strong> again. Press <strong>End</strong>, then <strong>Enter</strong>.</li>
+</ol>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-heading.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-heading.webp" alt="The Block type menu showing Heading 2 beside Bold" loading="lazy" width="205" height="44"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p><code>Heading</code> defaults to level 2 when you leave out <code>level</code>. Both headings have the same rank. One <code>Paragraph</code> between them holds both sentences.</p>
+<div class="code"><pre><code>&lt;<b>Heading</b>&gt;Shade first, decoration later&lt;/<b>Heading</b>&gt;
+&lt;<b>Paragraph</b>&gt;From three in the afternoon, vines screen out the western sun. We waited until we knew the coolest spot before buying a table and chairs.&lt;/<b>Paragraph</b>&gt;
+&lt;<b>Heading</b>&gt;Three things to do before the heat arrives&lt;/<b>Heading</b>&gt;</code></pre></div></section><h2 id="write-three-items-and-leave-the-list">Write three items and leave the list <a class="anchor" href="#write-three-items-and-leave-the-list" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click <strong>Bulleted list</strong> on the toolbar. Miw adds the dots for you.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-bullets.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-bullets.webp" alt="Bulleted list to the left of Numbered list" loading="lazy" width="116" height="42"></a></p>
+<p>Type these lines, pressing <strong>Enter</strong> once between items.</p>
+<ul>
+<li>Prune branches that block the breeze.</li>
+<li>Move chairs half a metre from the wall.</li>
+<li>Keep a large basin of water handy.</li>
+</ul>
+<p>After “handy.”, press <strong>Enter</strong> twice. The first press adds an empty item. The second starts a regular paragraph. Check that the blank line lines up with the left edge of the heading.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-list.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-list.webp" alt="Two headings below the caption, three bullets and an empty line at the left margin" loading="lazy" width="508" height="299"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p><code>List</code> creates a bulleted list. Use one <code>Item</code> for each task. Close <code>&lt;/List&gt;</code> after the third task so the button sits outside the list.</p>
+<div class="code"><pre><code>&lt;<b>List</b>&gt;
+  &lt;<b>Item</b>&gt;Prune branches that block the breeze.&lt;/<b>Item</b>&gt;
+  &lt;<b>Item</b>&gt;Move chairs half a metre from the wall.&lt;/<b>Item</b>&gt;
+  &lt;<b>Item</b>&gt;Keep a large basin of water handy.&lt;/<b>Item</b>&gt;
+&lt;/<b>List</b>&gt;</code></pre></div></section><h2 id="point-readers-to-the-garden-story">Point readers to the garden story <a class="anchor" href="#point-readers-to-the-garden-story" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>On the blank line, click <strong>Add block</strong>. Under <strong>Widgets</strong>, click <strong>Button</strong>, then <strong>Close</strong>. Type “Read more about the garden”.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-button.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-button.webp" alt="Button under Widgets" loading="lazy" width="232" height="101"></a></p>
+<p>In the <strong>Block</strong> tab, look under <strong>Destination</strong>. The current value <code>/</code> takes readers to the home page. Click <strong>Edit link</strong>.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-edit.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-edit.webp" alt="Edit link below the current destination, a slash" loading="lazy" width="205" height="84"></a></p>
+<p>In <strong>Search or enter URL</strong>, type “The alley garden”. Choose the result marked <strong>Post</strong> and click <strong>Update link</strong>. If the sample titles are in Vietnamese, search for “Khu vườn trong hẻm”.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-link.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-link.webp" alt="The alley garden marked as a Post in search results" loading="lazy" width="371" height="97"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p><code>Button</code> makes a button. <code>href</code> sets its destination. <code>content:</code> points to an existing post or page. The rest is the ID of <strong>The alley garden</strong>. The words between the tags appear on the button.</p>
+<div class="code"><pre><code>&lt;<b>Button</b> <u>href</u>=<s>&quot;content:khu-vuon-trong-hem&quot;</s>&gt;Read more about the garden&lt;/<b>Button</b>&gt;</code></pre></div></section><h2 id="choose-the-category-and-compare-your-draft">Choose the category and compare your draft <a class="anchor" href="#choose-the-category-and-compare-your-draft" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">In the editor</p><p>Click the <strong>Post</strong> tab (1) on the right. Set <strong>Language</strong> (2) to <strong>English</strong> and <strong>Category</strong> (3) to <strong>Gardens</strong>.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-category.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-category.webp" alt="Post tab (1), Language (2) and Category (3)" loading="lazy" width="215" height="249"></a></p>
+</section><section class="way" data-way="code"><p class="way-name">In code</p><p>Check for <code>locale=&quot;en&quot;</code> on <code>Page</code> and <code>category=&quot;san-vuon&quot;</code> on <code>Article</code>. Both are in the starting outline.</p>
+</section><p>Wait for <strong>Saved at</strong> and a time in the top bar. Click <strong>Preview</strong>.</p>
+<p><a class="shot" href="../../hinh/en/rebuild-a-post-preview.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-preview.webp" alt="Preview between the last save time and Publish" loading="lazy" width="233" height="45"></a></p>
+<aside class="box result"><p class="box-name">Result</p><p>Compare the two pictures from top to bottom. <strong>Gardens</strong> sits above the title. The caption is just below the photo. Both headings are the same size. The button lines up with the left margin, outside the list.</p>
+</aside><p><a class="shot" href="../../hinh/en/rebuild-a-post-result.webp" aria-label="Enlarge the picture"><img src="../../hinh/en/rebuild-a-post-result.webp" alt="The complete preview of A summer under the eaves" loading="lazy" width="557" height="692"></a></p>
+<aside class="box try"><p class="box-name">Try it</p><p>Click <strong>Back to editor</strong>. Place the cursor after “Prune branches that block the breeze.” Press <strong>Enter</strong> and type “Sweep the leaves off the porch.” Click <strong>Preview</strong>. Look for four bullets, with the new task second and the button still below the list.</p>
+</aside>
+<nav class="steps"><a rel="prev" href="../patterns/"><small>Previous</small>Save a coloured band to reuse across pages</a><a rel="next" href="../build-a-home-page/"><small>Next</small>Build a home page for gardens and gardeners</a></nav></main>
+<aside class="inside"><p>On this page</p><ul><li class="h2"><a href="#put-the-title-on-a-blank-page">Put the title on a blank page</a></li><li class="h2"><a href="#add-the-introduction-below-the-title">Add the introduction below the title</a></li><li class="h2"><a href="#insert-the-photo-and-write-its-caption">Insert the photo and write its caption</a></li><li class="h2"><a href="#give-the-text-below-the-photo-two-headings">Give the text below the photo two headings</a></li><li class="h2"><a href="#write-three-items-and-leave-the-list">Write three items and leave the list</a></li><li class="h2"><a href="#point-readers-to-the-garden-story">Point readers to the garden story</a></li><li class="h2"><a href="#choose-the-category-and-compare-your-draft">Choose the category and compare your draft</a></li></ul></aside>
+</div>
+</body>
+</html>
