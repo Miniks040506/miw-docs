@@ -2,59 +2,64 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chạy website trên máy chủ · Hướng dẫn Miw</title><meta name="description" content="Cài Miw lên máy chủ Linux với tên miền và HTTPS, mở website, gửi thư, sao lưu, phục hồi, cập nhật và dựng site thử.">
-<link rel="alternate" hreflang="en" href="../../en/run-a-site/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my6v1n04">
-<script src="../../trang.js?my6v1n04" defer></script>
+<title>Cài trên máy chủ: chi tiết và lựa chọn · Hướng dẫn Miw</title><meta name="description" content="Kiểm chữ ký bộ cài, các lựa chọn khi cài, cài cạnh Dokploy và các lệnh quản lý Miw trên máy chủ.">
+<link rel="alternate" hreflang="en" href="../../en/run-a-site/"><link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../trang.css?my736c8q">
+<script src="../../trang.js?my736c8q" defer></script><script src="../../luyen-tap.js?my736c8q" defer></script>
 </head>
-<body data-copy="Chép" data-copied="Đã chép" data-none="Không thấy bài nào khớp.">
+<body data-copy="Chép" data-copied="Đã chép" data-none="Không thấy bài nào khớp." data-done="Đã trả lời đúng hết" data-page="run-a-site">
 <a class="skip" href="#noi-dung">Tới nội dung</a>
 <header class="top"><button type="button" class="menu" aria-expanded="false" aria-controls="muc-luc">Mục lục</button><a class="name" href="../quick-start/"><img src="../../logo.svg" alt="" width="28" height="28">Hướng dẫn Miw</a>
 <div class="find"><input type="search" placeholder="Tìm trong hướng dẫn" aria-label="Tìm trong hướng dẫn" autocomplete="off"><kbd>/</kbd><ul hidden></ul></div>
+<nav class="quick" aria-label="Hướng dẫn Miw"><a href="../quick-start/">Bắt đầu nhanh</a><a href="../quiz/">Câu đố</a><a href="../exercises/">Bài tập</a></nav>
 <a class="other" lang="en" href="../../en/run-a-site/">English</a></header>
 <div class="frame">
-<nav id="muc-luc" aria-label="Mục lục"><ol><li><p>Bắt đầu</p><ol><li><a href="../quick-start/">Bắt đầu nhanh</a></li><li><a href="../introduction/">Làm quen với Miw và chọn cách viết</a></li><li><a href="../install/">Chạy trang tin Nếp Nhà trên máy của bạn</a></li><li><a href="../tour/">Tìm các nút soạn bài và sắp xếp màn viết</a></li><li><a href="../first-post/">Viết và đăng bài đầu tiên</a></li></ol></li><li><p>Viết nội dung</p><ol><li><a href="../text/">Chia bài thành từng mục và định dạng chữ</a></li><li><a href="../lists-and-tables/">Viết danh sách và lập bảng</a></li><li><a href="../images/">Chèn ảnh, chọn khung cắt và ghép bộ ảnh</a></li><li><a href="../video/">Thêm video từ YouTube hoặc thư viện</a></li><li><a href="../links-and-buttons/">Gắn liên kết vào chữ và sửa nút dẫn sai</a></li></ol></li><li><p>Làm đẹp</p><ol><li><a href="../block-style/">Làm nổi một đoạn văn rồi chép kiểu sang đoạn khác</a></li><li><a href="../size-and-spacing/">Kéo mép khối để đổi chiều rộng, chiều cao và khoảng cách</a></li><li><a href="../site-style/">Đổi màu, phông chữ và góc ảnh cho cả website</a></li></ol></li><li><p>Chia bố cục</p><ol><li><a href="../page-anatomy/">Nhận ra phần nào của trang bạn cần dựng</a></li><li><a href="../columns/">Chia cột để đặt ảnh và chữ cạnh nhau</a></li><li><a href="../grid/">Xếp các thẻ bằng nhau và cho phép bấm cả thẻ</a></li><li><a href="../sections/">Làm ảnh bìa, dải màu và hàng số liệu</a></li><li><a href="../post-lists/">Tạo danh sách bài tự cập nhật theo chuyên mục hoặc thẻ</a></li><li><a href="../free-layout/">Kéo chữ chồng lên một góc ảnh</a></li><li><a href="../screen-sizes/">Đổi cỡ chữ và ẩn đường kẻ trên điện thoại</a></li><li><a href="../patterns/">Lưu một dải màu để dùng lại trên nhiều trang</a></li></ol></li><li><p>Dựng cả website</p><ol><li><a href="../choose-a-layout/">Chọn bố cục cho trang Dịch vụ từ 12 hình mẫu</a></li><li><a href="../nested-layouts/">Đặt danh sách và hai thẻ vào cùng một hàng</a></li><li><a href="../plan-a-site/">Vẽ cây trang rồi dựng mảng Dịch vụ</a></li><li><a href="../page-templates/">Chọn khung cho trang Dịch vụ</a></li><li><a href="../menus/">Thêm Dịch vụ vào menu và đặt một mục con</a></li><li><a href="../header-and-footer/">Giữ menu trên cùng khi cuộn và chia chân trang thành cột</a></li><li><a href="../sidebar/">Giữ cột chuyên mục bên cạnh bài khi cuộn</a></li><li><a href="../page-with-side-menu/">Làm menu dọc dẫn tới từng mục trong trang</a></li><li><a href="../site-parts/">Sửa trang bài viết, chuyên mục, tìm kiếm và trang 404</a></li><li><a href="../categories-and-tags/">Xếp bài vào chuyên mục và gắn thẻ</a></li></ol></li><li><p>Thực hành</p><ol><li><a href="../rebuild-a-post/">Dựng lại bài Một mùa hè dưới mái hiên theo ảnh</a></li><li><a href="../build-a-home-page/">Dựng trang chủ Nhà có vườn, vườn có người theo ảnh</a></li><li><a href="../build-a-full-site/">Dựng trọn một website có menu và cột bên</a></li></ol></li><li><p>Quản lý website</p><ol><li><a href="../media-library/">Thư viện ảnh và tệp</a></li><li><a href="../people/">Thành viên và vai trò</a></li></ol></li><li><p>Đăng bài</p><ol><li><a href="../check-and-publish/">Kiểm tra, đăng và cập nhật bài</a></li><li><a href="../schedule/">Hẹn giờ đăng và xem lịch</a></li><li><a href="../review/">Gửi duyệt và duyệt bài</a></li><li><a href="../private-posts/">Bài riêng tư và bài có mật khẩu</a></li><li><a href="../search-and-sharing/">Tìm kiếm và chia sẻ</a></li><li><a href="../history/">Lịch sử và lấy lại bài</a></li></ol></li><li><p>Viết bằng mã</p><ol><li><a href="../code-basics/">Viết bài đầu tiên bằng mã và tự sửa ba lỗi</a></li><li><a href="../code-tools/">Tìm và sửa chữ trong mã của một trang</a></li><li><a href="../code-layout/">Dựng trang Dịch vụ bằng mã, từ một khung đến ba thẻ</a></li><li><a href="../code-recipes/">Làm sổ tay hiên nhà với 12 công thức chép được ngay</a></li><li><a href="../import-and-export/">Đưa nội dung vào và lấy nội dung ra</a></li></ol></li><li><p>Lệnh và máy chủ</p><ol><li><a href="../command-line/">Chạy và kiểm tra Miw bằng dòng lệnh</a></li><li><a href="../run-a-site/" aria-current="page">Chạy website trên máy chủ</a></li></ol></li><li><p>Tra cứu</p><ol><li><a href="../all-blocks/">Tất cả khối</a></li><li><a href="../all-styles/">Tất cả thuộc tính kiểu</a></li><li><a href="../shortcuts/">Phím tắt</a></li><li><a href="../troubleshooting/">Khi gặp lỗi</a></li><li><a href="../glossary/">Bảng từ</a></li></ol></li></ol></nav>
-<main id="noi-dung"><h1>Chạy website trên máy chủ</h1><p class="lead">Cài Miw lên máy chủ Linux với tên miền và HTTPS, mở website, gửi thư, sao lưu, phục hồi, cập nhật và dựng site thử.</p>
-<p>Bài này đưa Miw từ máy của bạn lên Internet. Bạn cần gõ vài lệnh trên máy chủ, không cần biết lập trình.</p>
-<aside class="box note"><p class="box-name">Lưu ý</p><p>Các lệnh ở đây đã được chạy thử trên Ubuntu 24.04 trong môi trường giả lập, kể cả máy có Dokploy. <strong>Chưa thử với máy chủ, tên miền, chứng chỉ và máy chủ thư thật.</strong> Bộ cài cũng chưa phát hành rộng rãi: bạn nhận tệp trực tiếp từ người quản lý Miw. Hãy tập trên máy chủ trống trước.</p>
-</aside><h2 id="can-co">Cần có <a class="anchor" href="#can-co" aria-label="#">#</a></h2><table>
+<nav id="muc-luc" aria-label="Mục lục"><ol><li><p>Bắt đầu</p><ol><li><a href="../quick-start/" data-page="quick-start" data-asks="4">Bắt đầu nhanh</a></li><li><a href="../introduction/" data-page="introduction" data-asks="2">Miw là gì</a></li><li><a href="../tour/" data-page="tour" data-asks="2">Màn viết</a></li><li><a href="../first-post/" data-page="first-post" data-asks="2">Bài đầu tiên</a></li><li><a href="../install/" data-page="install">Chạy thử trên máy</a></li></ol></li><li><p>Viết bài</p><ol><li><a href="../text/" data-page="text" data-asks="3">Chữ và tiêu đề</a></li><li><a href="../lists-and-tables/" data-page="lists-and-tables" data-asks="3">Danh sách, bảng</a></li><li><a href="../images/" data-page="images" data-asks="3">Ảnh</a></li><li><a href="../video/" data-page="video" data-asks="2">Video</a></li><li><a href="../links-and-buttons/" data-page="links-and-buttons" data-asks="3">Liên kết, nút</a></li></ol></li><li><p>Làm đẹp</p><ol><li><a href="../block-style/" data-page="block-style" data-asks="3">Màu, phông, viền</a></li><li><a href="../size-and-spacing/" data-page="size-and-spacing" data-asks="3">Kích thước</a></li><li><a href="../site-style/" data-page="site-style" data-asks="2">Kiểu cả website</a></li></ol></li><li><p>Bố cục</p><ol><li><a href="../page-anatomy/" data-page="page-anatomy" data-asks="2">Các phần của trang</a></li><li><a href="../columns/" data-page="columns" data-asks="3">Cột</a></li><li><a href="../grid/" data-page="grid" data-asks="3">Lưới</a></li><li><a href="../sections/" data-page="sections" data-asks="2">Vùng chứa</a></li><li><a href="../nested-layouts/" data-page="nested-layouts" data-asks="2">Khối lồng nhau</a></li><li><a href="../free-layout/" data-page="free-layout" data-asks="2">Đặt tự do</a></li><li><a href="../post-lists/" data-page="post-lists" data-asks="2">Danh sách bài</a></li><li><a href="../screen-sizes/" data-page="screen-sizes" data-asks="2">Cỡ màn hình</a></li><li><a href="../patterns/" data-page="patterns" data-asks="2">Mẫu lưu sẵn</a></li><li><a href="../choose-a-layout/" data-page="choose-a-layout" data-asks="2">12 bố cục mẫu</a></li></ol></li><li><p>Cả website</p><ol><li><a href="../plan-a-site/" data-page="plan-a-site" data-asks="2">Cây trang</a></li><li><a href="../page-templates/" data-page="page-templates" data-asks="2">Mẫu trang</a></li><li><a href="../menus/" data-page="menus" data-asks="2">Menu</a></li><li><a href="../header-and-footer/" data-page="header-and-footer" data-asks="2">Đầu và chân trang</a></li><li><a href="../sidebar/" data-page="sidebar" data-asks="2">Cột bên</a></li><li><a href="../page-with-side-menu/" data-page="page-with-side-menu" data-asks="2">Menu dọc trong trang</a></li><li><a href="../categories-and-tags/" data-page="categories-and-tags" data-asks="2">Chuyên mục, thẻ</a></li><li><a href="../site-parts/" data-page="site-parts" data-asks="2">Trang tự dựng</a></li></ol></li><li><p>Đăng bài</p><ol><li><a href="../check-and-publish/" data-page="check-and-publish" data-asks="2">Kiểm và đăng</a></li><li><a href="../schedule/" data-page="schedule" data-asks="2">Hẹn giờ</a></li><li><a href="../review/" data-page="review" data-asks="2">Duyệt bài</a></li><li><a href="../private-posts/" data-page="private-posts" data-asks="2">Riêng tư, mật khẩu</a></li><li><a href="../search-and-sharing/" data-page="search-and-sharing" data-asks="2">Google, mạng xã hội</a></li><li><a href="../history/" data-page="history" data-asks="2">Bản cũ, thùng rác</a></li></ol></li><li><p>Quản lý</p><ol><li><a href="../media-library/" data-page="media-library" data-asks="2">Thư viện ảnh</a></li><li><a href="../people/" data-page="people" data-asks="2">Thành viên</a></li><li><a href="../import-and-export/" data-page="import-and-export" data-asks="2">Xuất và nhập</a></li></ol></li><li><p>Viết bằng mã</p><ol><li><a href="../code-basics/" data-page="code-basics" data-asks="3">Mã cơ bản</a></li><li><a href="../code-tools/" data-page="code-tools" data-asks="2">Công cụ viết mã</a></li><li><a href="../code-layout/" data-page="code-layout" data-asks="2">Bố cục bằng mã</a></li><li><a href="../code-recipes/" data-page="code-recipes" data-asks="2">12 công thức</a></li></ol></li><li><p>Máy chủ</p><ol><li><a href="../run-a-site/" data-page="run-a-site" data-asks="2" aria-current="page">Cài đặt chi tiết</a></li><li><a href="../email/" data-page="email" data-asks="2">Gửi thư</a></li><li><a href="../backups/" data-page="backups" data-asks="2">Sao lưu</a></li><li><a href="../updates/" data-page="updates" data-asks="2">Cập nhật, site thử</a></li><li><a href="../command-line/" data-page="command-line">Lệnh trên máy mình</a></li></ol></li><li><p>Luyện tập</p><ol><li><a href="../quiz/" data-page="quiz">Câu đố</a></li><li><a href="../exercises/" data-page="exercises">Bài tập</a></li><li><a href="../rebuild-a-post/" data-page="rebuild-a-post">Dựng lại một bài</a></li><li><a href="../build-a-home-page/" data-page="build-a-home-page">Dựng trang chủ</a></li><li><a href="../build-a-full-site/" data-page="build-a-full-site">Dựng cả website</a></li></ol></li><li><p>Tra cứu</p><ol><li><a href="../all-blocks/" data-page="all-blocks">Mọi khối</a></li><li><a href="../all-styles/" data-page="all-styles">Mọi thuộc tính</a></li><li><a href="../shortcuts/" data-page="shortcuts">Phím tắt</a></li><li><a href="../troubleshooting/" data-page="troubleshooting">Gỡ rối</a></li><li><a href="../glossary/" data-page="glossary">Thuật ngữ</a></li></ol></li></ol></nav>
+<main id="noi-dung"><h1>Cài trên máy chủ: chi tiết và lựa chọn</h1><p class="lead">Kiểm chữ ký bộ cài, các lựa chọn khi cài, cài cạnh Dokploy và các lệnh quản lý Miw trên máy chủ.</p>
+<nav class="steps first"><a rel="prev" href="../code-recipes/"><small>Bài trước</small><span>12 công thức</span></a><a rel="next" href="../email/"><small>Bài tiếp</small><span>Gửi thư</span></a></nav>
+<p><a href="../quick-start/">Bắt đầu nhanh</a> đi đường ngắn nhất tới một website thật. Bài này dành cho lúc bạn cần kỹ hơn: kiểm bộ cài có đúng của Miw không, tập trước mà chưa đụng tên miền, hoặc cài lên máy đang chạy Dokploy.</p>
+<aside class="box note"><p class="box-name">Lưu ý</p><p>Các lệnh ở đây đã được chạy thử trên Ubuntu 24.04 trong môi trường giả lập, kể cả máy có Dokploy. <strong>Chưa thử với máy chủ, tên miền, chứng chỉ và máy chủ thư thật.</strong> Hãy tập trên máy chủ trống trước.</p>
+</aside><h2 id="may-chu-nao-cai-duoc">Máy chủ nào cài được <a class="anchor" href="#may-chu-nao-cai-duoc" aria-label="#">#</a></h2><table>
 <thead>
 <tr>
-<th>Thứ cần có</th>
-<th>Chi tiết</th>
+<th></th>
+<th>Cần</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Máy chủ</td>
-<td>Linux 64 bit, Ubuntu 24.04 hoặc Debian 12 trở lên, từ 1 GB bộ nhớ và 5 GB trống. Vào được bằng SSH và dùng được <code>sudo</code></td>
+<td>Hệ điều hành</td>
+<td>Ubuntu 24.04 hoặc Debian 12 trở lên, 64 bit</td>
 </tr>
 <tr>
-<td>Hai tên miền</td>
-<td>Một cho người đọc, ví dụ <code>example.com</code>. Một cho quản trị, ví dụ <code>admin.example.com</code></td>
+<td>Bộ xử lý</td>
+<td>Intel hoặc AMD. Máy ARM chưa cài được</td>
 </tr>
 <tr>
-<td>Ứng dụng xác thực</td>
-<td>Google Authenticator, Microsoft Authenticator hoặc 1Password trên điện thoại</td>
+<td>Bộ nhớ, ổ đĩa</td>
+<td>Từ 1 GB bộ nhớ và 5 GB trống</td>
 </tr>
 <tr>
-<td>Chỗ cất bí mật</td>
-<td>Trình quản lý mật khẩu, ở ngoài máy chủ</td>
+<td>Cổng</td>
+<td>80 và 443 còn trống, trừ khi máy đang chạy Dokploy</td>
+</tr>
+<tr>
+<td>Quyền</td>
+<td>Vào được bằng SSH và dùng được <code>sudo</code></td>
 </tr>
 </tbody>
 </table>
-<p>Ở nơi quản lý tên miền, thêm cho mỗi tên một bản ghi <strong>A</strong> với giá trị là địa chỉ IP của máy chủ. Máy chủ Windows không cài được.</p>
-<h2 id="cai-miw">Cài Miw <a class="anchor" href="#cai-miw" aria-label="#">#</a></h2><p>Bạn có ba tệp: <code>install.sh</code>, <code>miw-0.1.0-linux-x64.tar.gz</code> và tệp cùng tên có đuôi <code>.sig</code>. Chép cả ba lên máy chủ, rồi đứng ở thư mục chứa chúng.</p>
-<h3 id="1-kiem-chu-ky">1. Kiểm chữ ký <a class="anchor" href="#1-kiem-chu-ky" aria-label="#">#</a></h3><div class="code"><pre><code>bash install.sh --verify --package miw-0.1.0-linux-x64.tar.gz</code></pre></div><p>Lệnh in <code>Signature verified:</code> kèm mã khóa. Mã phải giống mã người gửi báo cho bạn qua một đường khác, ví dụ điện thoại. Khác thì dừng lại.</p>
-<h3 id="2-kiem-may-chu">2. Kiểm máy chủ <a class="anchor" href="#2-kiem-may-chu" aria-label="#">#</a></h3><p>Thay hai tên miền bằng tên của bạn. <code>--check</code> chỉ kiểm, không thay đổi gì:</p>
+<p>Máy chủ Windows không cài được. Các lệnh dưới đây chạy trong thư mục chứa ba tệp của bộ cài.</p>
+<h2 id="1-kiem-chu-ky">1. Kiểm chữ ký <a class="anchor" href="#1-kiem-chu-ky" aria-label="#">#</a></h2><div class="code"><pre><code>bash install.sh --verify --package miw-0.1.0-linux-x64.tar.gz</code></pre></div><p>Lệnh in <code>Signature verified:</code> kèm mã khóa. Mã phải giống mã người gửi báo cho bạn qua một đường khác, ví dụ điện thoại. Khác thì dừng lại.</p>
+<h2 id="2-kiem-may-chu">2. Kiểm máy chủ <a class="anchor" href="#2-kiem-may-chu" aria-label="#">#</a></h2><p>Thay hai tên miền bằng tên của bạn. <code>--check</code> chỉ kiểm, không thay đổi gì:</p>
 <div class="code"><pre><code>sudo bash install.sh --package miw-0.1.0-linux-x64.tar.gz --public example.com --admin admin.example.com --check</code></pre></div><p>Mỗi dòng <code>no</code> là một thứ phải sửa, kèm cách sửa.</p>
-<h3 id="3-cai">3. Cài <a class="anchor" href="#3-cai" aria-label="#">#</a></h3><p>Hết dòng <code>no</code> thì chạy lại lệnh trên mà bỏ <code>--check</code>:</p>
+<h2 id="3-cai">3. Cài <a class="anchor" href="#3-cai" aria-label="#">#</a></h2><p>Hết dòng <code>no</code> thì chạy lại lệnh trên mà bỏ <code>--check</code>:</p>
 <div class="code"><pre><code>sudo bash install.sh --package miw-0.1.0-linux-x64.tar.gz --public example.com --admin admin.example.com</code></pre></div><p>Máy chưa có Docker thì lệnh hỏi trước khi cài. Gõ <code>y</code>. Cuối cùng màn hình hiện hai thứ:</p>
 <ol>
 <li><strong>Recovery key</strong>, dòng bắt đầu bằng <code>AGE-SECRET-KEY-</code>. Cất ngay ở ngoài máy chủ. Khóa chỉ hiện một lần, mất khóa là không mở được bản sao lưu nào.</li>
 <li><strong>Liên kết tạo tài khoản chủ</strong>, dùng một lần trong 15 phút. Mở trong trình duyệt và làm theo màn hình.</li>
 </ol>
 <p>Hết 15 phút thì xin liên kết mới:</p>
-<div class="code"><pre><code>sudo miw owner invite</code></pre></div><h3 id="cac-lua-chon-khi-cai">Các lựa chọn khi cài <a class="anchor" href="#cac-lua-chon-khi-cai" aria-label="#">#</a></h3><table>
+<div class="code"><pre><code>sudo miw owner invite</code></pre></div><h2 id="cac-lua-chon-khi-cai">Các lựa chọn khi cài <a class="anchor" href="#cac-lua-chon-khi-cai" aria-label="#">#</a></h2><table>
 <thead>
 <tr>
 <th>Lựa chọn</th>
@@ -88,84 +93,8 @@
 </tr>
 </tbody>
 </table>
-<p>Máy đang chạy Dokploy dùng đúng lệnh này. Miw tự nhận ra, dùng chung cổng và HTTPS, không đụng tới website khác.</p>
-<h2 id="mo-website-cho-nguoi-doc">Mở website cho người đọc <a class="anchor" href="#mo-website-cho-nguoi-doc" aria-label="#">#</a></h2><section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Website mới còn đóng. Đăng nhập, bấm <strong>Cài đặt</strong> (1), bật <strong>Mở website cho người đọc</strong> (2), rồi <strong>Lưu thay đổi</strong> (3).</p>
-<p><a class="shot" href="../../hinh/vi/run-a-site-open.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/run-a-site-open.webp" alt="Cài đặt (1), Mở website cho người đọc (2) và Lưu thay đổi (3)" loading="lazy" width="907" height="567"></a></p>
-</section><aside class="box result"><p class="box-name">Kết quả</p><p>Mở tên miền của người đọc ở cửa sổ riêng tư. Bạn thấy trang chủ thay cho trang &quot;chưa mở&quot;.</p>
-</aside><h2 id="cai-may-chu-gui-thu">Cài máy chủ gửi thư <a class="anchor" href="#cai-may-chu-gui-thu" aria-label="#">#</a></h2><p>Chưa có phần này thì không gửi được lời mời và không ai tự lấy lại được mật khẩu.</p>
-<section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Trong <strong>Cài đặt</strong> → <strong>Email</strong>, điền thông tin nhà cung cấp thư đưa cho bạn (1). Nhập mật khẩu của bạn và lưu lại. Gõ địa chỉ của bạn vào <strong>Gửi thư thử tới</strong> (2) để kiểm.</p>
-<p><a class="shot" href="../../hinh/vi/run-a-site-email.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/run-a-site-email.webp" alt="Thông tin máy chủ gửi thư (1) và ô Gửi thư thử tới (2)" loading="lazy" width="907" height="567"></a></p>
-</section><table>
-<thead>
-<tr>
-<th>Ô</th>
-<th>Điền gì</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Địa chỉ máy chủ</strong></td>
-<td>Tên máy chủ SMTP, ví dụ <code>smtp.example.com</code></td>
-</tr>
-<tr>
-<td><strong>Cổng</strong>, <strong>Bảo mật kết nối</strong></td>
-<td>Thường là 587 với STARTTLS, hoặc 465 với TLS</td>
-</tr>
-<tr>
-<td><strong>Tài khoản</strong>, <strong>Mật khẩu ứng dụng</strong></td>
-<td>Nên tạo mật khẩu riêng cho ứng dụng, đừng dùng mật khẩu hộp thư</td>
-</tr>
-<tr>
-<td><strong>Tên người gửi</strong>, <strong>Địa chỉ người gửi</strong></td>
-<td>Dòng người nhận thấy</td>
-</tr>
-</tbody>
-</table>
-<h2 id="sao-luu">Sao lưu <a class="anchor" href="#sao-luu" aria-label="#">#</a></h2><p>Miw tự sao lưu mỗi ngày và mã hóa. Nó giữ 14 bản tự động và 14 bản bấm tay gần nhất.</p>
-<section class="way" data-way="ui"><p class="way-name">Bằng giao diện</p><p>Bấm <strong>Công cụ</strong> → <strong>Sao lưu</strong>. Bấm <strong>Sao lưu ngay</strong> (1) trước mỗi thay đổi lớn. Bấm <strong>Tải về</strong> (2) đều đặn, vì các bản nằm trên chính máy chủ này. Máy chủ hỏng thì chúng mất theo.</p>
-<p><a class="shot" href="../../hinh/vi/run-a-site-backup.webp" aria-label="Phóng to hình"><img src="../../hinh/vi/run-a-site-backup.webp" alt="Nút sao lưu ngay (1) và Tải về (2)" loading="lazy" width="907" height="567"></a></p>
-</section><section class="way" data-way="code"><p class="way-name">Bằng mã</p><p>Trên máy chủ:</p>
-<div class="code"><pre><code>sudo miw backup</code></pre></div></section><aside class="box note"><p class="box-name">Lưu ý</p><p>Bản sao lưu chỉ có ích khi bạn còn <strong>khóa phục hồi</strong>. Cất tệp sao lưu và khóa ở hai nơi khác nhau, đều ở ngoài máy chủ.</p>
-</aside><h2 id="phuc-hoi-tren-may-khac">Phục hồi trên máy khác <a class="anchor" href="#phuc-hoi-tren-may-khac" aria-label="#">#</a></h2><p>Hãy tập một lần trước khi cần thật.</p>
-<ol>
-<li>
-<p>Cài Miw trên một máy chủ <strong>trống</strong> như trên, thêm <code>--rehearsal</code> nếu chỉ tập. Đừng mở liên kết tạo chủ.</p>
-</li>
-<li>
-<p>Chép tệp sao lưu có đuôi <code>.age</code> lên máy đó.</p>
-</li>
-<li>
-<p>Chạy lệnh sau và dán khóa phục hồi khi được hỏi:</p>
-<div class="code"><pre><code>sudo miw restore ten-tep.tar.gz.age</code></pre></div></li>
-<li>
-<p>Đăng nhập bằng tài khoản, mật khẩu và ứng dụng xác thực như cũ.</p>
-</li>
-</ol>
-<p>Lệnh từ chối nếu máy đã có website, nên không ghi đè nhầm được. Muốn dùng máy tập làm website thật, trỏ hai tên miền về nó rồi chạy:</p>
-<div class="code"><pre><code>sudo miw setup --live</code></pre></div><h2 id="cap-nhat">Cập nhật <a class="anchor" href="#cap-nhat" aria-label="#">#</a></h2><p>Chép ba tệp của bản mới lên máy chủ và chạy lại đúng lệnh cài. Miw sao lưu trước, giữ nguyên dữ liệu và cài đặt.</p>
-<h2 id="thu-thay-doi-tren-mot-ban-rieng">Thử thay đổi trên một bản riêng <a class="anchor" href="#thu-thay-doi-tren-mot-ban-rieng" aria-label="#">#</a></h2><p>Site thử là bản sao riêng: phải đăng nhập mới xem được, không thư nào được gửi ra ngoài. Trỏ thêm một tên miền về máy chủ rồi chạy:</p>
-<div class="code"><pre><code>sudo miw staging create --domain preview.example.com</code></pre></div><table>
-<thead>
-<tr>
-<th>Lệnh</th>
-<th>Việc</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>sudo miw staging refresh</code></td>
-<td>Lấy lại nội dung mới nhất từ website thật, <strong>thay</strong> nội dung đang có trên site thử</td>
-</tr>
-<tr>
-<td><code>sudo miw staging letters</code></td>
-<td>Đọc các thư đã được giữ lại</td>
-</tr>
-<tr>
-<td><code>sudo miw staging remove</code></td>
-<td>Xóa site thử</td>
-</tr>
-</tbody>
-</table>
+<p>Ví dụ, tập cài trên một máy chủ trống mà chưa trỏ tên miền:</p>
+<div class="code"><pre><code>sudo bash install.sh --package miw-0.1.0-linux-x64.tar.gz --public example.com --admin admin.example.com --rehearsal</code></pre></div><h2 id="may-dang-chay-dokploy">Máy đang chạy Dokploy <a class="anchor" href="#may-dang-chay-dokploy" aria-label="#">#</a></h2><p>Dùng đúng lệnh cài ở trên. Miw tự nhận ra Dokploy, dùng chung cổng và HTTPS của nó, không đụng tới website khác. Miw không hiện trong danh sách dự án của Dokploy, bạn quản lý bằng lệnh <code>sudo miw</code>.</p>
 <h2 id="cac-lenh-hang-ngay">Các lệnh hằng ngày <a class="anchor" href="#cac-lenh-hang-ngay" aria-label="#">#</a></h2><table>
 <thead>
 <tr>
@@ -203,14 +132,13 @@
 <p>Bản chạy trên máy cá nhân dùng <code>miw.exe</code> với cách gọi khác, xem <a href="../command-line/">Chạy và kiểm tra Miw bằng dòng lệnh</a>.</p>
 <h2 id="khi-khong-nhu-y">Khi không như ý <a class="anchor" href="#khi-khong-nhu-y" aria-label="#">#</a></h2><ul>
 <li><strong>Trình duyệt báo chứng chỉ lỗi ngay sau khi cài.</strong> Chờ vài phút. Vẫn lỗi thì chạy <code>sudo miw logs caddy</code> và kiểm hai tên miền đã trỏ đúng chưa.</li>
-<li><strong>Có Dokploy mà không thấy Miw trong các dự án.</strong> Đúng như vậy. Miw chạy cạnh Dokploy, quản lý bằng lệnh <code>sudo miw</code>.</li>
-<li><strong>Sao lưu báo ảnh thiếu hoặc hỏng.</strong> Bản sao vẫn được giữ. Tải lại ảnh đó trong <strong>Thư viện</strong> rồi sao lưu lần nữa.</li>
+<li><strong>Chữ ký không khớp.</strong> Lệnh báo <code>The signature does not match</code> và không cài gì. Xóa tệp, tải hoặc xin lại bộ cài.</li>
 <li><strong>Muốn cài lại từ đầu.</strong> Chạy lại lệnh cài không xóa gì. Đừng xóa ổ dữ liệu (volume) của Docker, vì bài viết nằm trong đó.</li>
 </ul>
-<aside class="box try"><p class="box-name">Tự làm</p><p>Trên một máy chủ trống, cài với <code>--rehearsal</code>, phục hồi bản sao lưu mới nhất rồi đăng nhập. Làm được nghĩa là bản sao lưu và khóa của bạn dùng được thật.</p>
-</aside>
-<nav class="steps"><a rel="prev" href="../command-line/"><small>Bài trước</small>Chạy và kiểm tra Miw bằng dòng lệnh</a><a rel="next" href="../all-blocks/"><small>Bài tiếp</small>Tất cả khối</a></nav></main>
-<aside class="inside"><p>Trong bài này</p><ul><li class="h2"><a href="#can-co">Cần có</a></li><li class="h2"><a href="#cai-miw">Cài Miw</a></li><li class="h3"><a href="#1-kiem-chu-ky">1. Kiểm chữ ký</a></li><li class="h3"><a href="#2-kiem-may-chu">2. Kiểm máy chủ</a></li><li class="h3"><a href="#3-cai">3. Cài</a></li><li class="h3"><a href="#cac-lua-chon-khi-cai">Các lựa chọn khi cài</a></li><li class="h2"><a href="#mo-website-cho-nguoi-doc">Mở website cho người đọc</a></li><li class="h2"><a href="#cai-may-chu-gui-thu">Cài máy chủ gửi thư</a></li><li class="h2"><a href="#sao-luu">Sao lưu</a></li><li class="h2"><a href="#phuc-hoi-tren-may-khac">Phục hồi trên máy khác</a></li><li class="h2"><a href="#cap-nhat">Cập nhật</a></li><li class="h2"><a href="#thu-thay-doi-tren-mot-ban-rieng">Thử thay đổi trên một bản riêng</a></li><li class="h2"><a href="#cac-lenh-hang-ngay">Các lệnh hằng ngày</a></li><li class="h2"><a href="#khi-khong-nhu-y">Khi không như ý</a></li></ul></aside>
+<aside class="box try"><p class="box-name">Tự làm</p><p>Trên máy chủ, gõ <code>sudo miw status</code>. Bạn đã cài đúng nếu lệnh in ra số phiên bản và hai địa chỉ <code>https://</code> của bạn.</p>
+</aside><section class="drill"><h2 id="luyen-tap">Luyện tập <a class="anchor" href="#luyen-tap" aria-label="#">#</a></h2><p>Trả lời rồi bấm <b>Kiểm tra</b>. Sai thì thử lại, hoặc mở đáp án để xem vì sao.</p><div class="ask" role="group" aria-labelledby="hoi-run-a-site-0" data-lesson="run-a-site" data-n="0" data-kind="quiz"><p class="q" id="hoi-run-a-site-0"><b>1.</b> Lệnh nào cho biết Miw có đang chạy không?</p><label><input type="radio" name="run-a-site-0"><span><code>sudo miw stop</code></span></label><label><input type="radio" name="run-a-site-0"><span><code>sudo miw restart</code></span></label><label><input type="radio" name="run-a-site-0" data-right><span><code>sudo miw status</code></span></label><details><summary>Xem đáp án</summary><p><b><code>sudo miw status</code></b><br>Có lỗi thì đọc tiếp bằng <code>sudo miw logs</code>.</p></details></div><div class="ask" role="group" aria-labelledby="hoi-run-a-site-1" data-lesson="run-a-site" data-n="1" data-kind="quiz"><p class="q" id="hoi-run-a-site-1"><b>2.</b> <code>--rehearsal</code> dùng khi nào?</p><label><input type="radio" name="run-a-site-1" data-right><span>Khi tập cài, chưa có tên miền thật</span></label><label><input type="radio" name="run-a-site-1"><span>Khi cài lên website thật</span></label><label><input type="radio" name="run-a-site-1"><span>Khi muốn gỡ Miw</span></label><details><summary>Xem đáp án</summary><p><b>Khi tập cài, chưa có tên miền thật</b><br>Bản tập tự ký chứng chỉ và giữ mọi thư lại, không gửi ra ngoài.</p></details></div></section>
+<nav class="steps last"><a rel="prev" href="../code-recipes/"><small>Bài trước</small><span>12 công thức</span></a><a rel="next" href="../email/"><small>Bài tiếp</small><span>Gửi thư</span></a></nav></main>
+<aside class="inside"><p>Trong bài này</p><ul><li class="h2"><a href="#may-chu-nao-cai-duoc">Máy chủ nào cài được</a></li><li class="h2"><a href="#1-kiem-chu-ky">1. Kiểm chữ ký</a></li><li class="h2"><a href="#2-kiem-may-chu">2. Kiểm máy chủ</a></li><li class="h2"><a href="#3-cai">3. Cài</a></li><li class="h2"><a href="#cac-lua-chon-khi-cai">Các lựa chọn khi cài</a></li><li class="h2"><a href="#may-dang-chay-dokploy">Máy đang chạy Dokploy</a></li><li class="h2"><a href="#cac-lenh-hang-ngay">Các lệnh hằng ngày</a></li><li class="h2"><a href="#khi-khong-nhu-y">Khi không như ý</a></li><li class="h2"><a href="#luyen-tap">Luyện tập</a></li></ul></aside>
 </div>
 </body>
 </html>

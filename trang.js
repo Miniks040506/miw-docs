@@ -43,7 +43,7 @@ function choose(way) {
 }
 choose(recall())
 
-for (const box of all('.code')) {
+for (const box of all('.code:not(.ask .code)')) {
   const button = document.createElement('button')
   Object.assign(button, { type: 'button', className: 'copy', textContent: copy })
   button.onclick = async () => {
